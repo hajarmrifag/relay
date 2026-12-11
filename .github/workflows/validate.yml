@@ -1,0 +1,25 @@
+name: Validate pinned MoRoOp audit
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: requirements.lock.txt
+      - run: make setup
+      - run: make lint
+      - run: make download
+      - run: make reproduce
+      - run: make test
+      - name: Check deterministic measured reports
+        run: git diff --exit-code -- 'reports/*.csv' 'reports/*.json' DATA_DICTIONARY.md docs/DATA_AUDIT.md

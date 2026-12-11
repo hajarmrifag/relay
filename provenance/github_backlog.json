@@ -1,0 +1,96 @@
+{
+  "repository": "hajarmrifag/relay",
+  "milestones": [
+    {
+      "number": 1,
+      "title": "Phase 01 \u2014 Evidence and review gate",
+      "html_url": "https://github.com/hajarmrifag/relay/milestone/1",
+      "state": "open"
+    },
+    {
+      "number": 2,
+      "title": "Phase 02 \u2014 Proposed work after review",
+      "html_url": "https://github.com/hajarmrifag/relay/milestone/2",
+      "state": "open"
+    }
+  ],
+  "issues": [
+    {
+      "number": 1,
+      "state": "CLOSED",
+      "title": "Verify sources and pin the primary dataset",
+      "url": "https://github.com/hajarmrifag/relay/issues/1",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
+    },
+    {
+      "number": 2,
+      "state": "CLOSED",
+      "title": "Audit all Parquet tables and recorded operational disruptions",
+      "url": "https://github.com/hajarmrifag/relay/issues/2",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
+    },
+    {
+      "number": 3,
+      "state": "CLOSED",
+      "title": "Audit reference-time leakage and define temporal access rules",
+      "url": "https://github.com/hajarmrifag/relay/issues/3",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
+    },
+    {
+      "number": 4,
+      "state": "OPEN",
+      "title": "Document evidence-based scope and architecture",
+      "url": "https://github.com/hajarmrifag/relay/issues/4",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
+    },
+    {
+      "number": 5,
+      "state": "OPEN",
+      "title": "Phase 01 review gate: approve supported scope and resolve limitations",
+      "url": "https://github.com/hajarmrifag/relay/issues/5",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
+    },
+    {
+      "number": 6,
+      "state": "OPEN",
+      "title": "Specify event-time replay and uncertain state handling",
+      "url": "https://github.com/hajarmrifag/relay/issues/6",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    },
+    {
+      "number": 7,
+      "state": "OPEN",
+      "title": "Define and evaluate evidence-based incident rules",
+      "url": "https://github.com/hajarmrifag/relay/issues/7",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    },
+    {
+      "number": 8,
+      "state": "OPEN",
+      "title": "Design a minimal evidence store and incident API",
+      "url": "https://github.com/hajarmrifag/relay/issues/8",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    },
+    {
+      "number": 9,
+      "state": "OPEN",
+      "title": "Resolve upstream documentation and lifecycle discrepancies",
+      "url": "https://github.com/hajarmrifag/relay/issues/9",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    },
+    {
+      "number": 10,
+      "state": "OPEN",
+      "title": "Investigate CODECO as a separate future adapter",
+      "url": "https://github.com/hajarmrifag/relay/issues/10",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    },
+    {
+      "number": 11,
+      "state": "OPEN",
+      "title": "Plan leakage-safe evaluation and portfolio claims",
+      "url": "https://github.com/hajarmrifag/relay/issues/11",
+      "milestone": "Phase 02 \u2014 Proposed work after review"
+    }
+  ]
+}

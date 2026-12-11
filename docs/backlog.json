@@ -1,0 +1,63 @@
+{
+  "milestones": {
+    "Phase 01 \u2014 Evidence and review gate": "Source verification, reproducible audit, measured figures, scope and architecture. Stops at human review.",
+    "Phase 02 \u2014 Proposed work after review": "Unimplemented proposals; requires Phase 01 review before work begins."
+  },
+  "issues": [
+    {
+      "title": "Verify sources and pin the primary dataset",
+      "milestone": "Phase 01 \u2014 Evidence and review gate",
+      "body": "Acceptance: verify KTH latest record, HF refs, paper and toolkit; preserve attribution and redistribution terms; download the archive, verify published MD5 and SHA-256; keep all raw data out of Git. Evidence: provenance/, DATA_SOURCES.md, scripts/download_data.py. Incremental commits c38c08d and 1e0e2ae establish scope and pin the release."
+    },
+    {
+      "title": "Audit all Parquet tables and recorded operational disruptions",
+      "milestone": "Phase 01 \u2014 Evidence and review gate",
+      "body": "Acceptance: count and inspect every schema; test JSON, nulls, duplicates, timestamps, dependency DAGs and referential integrity; reconcile event logs with final snapshots; publish deterministic reports and figures. Record uncertainty and actual incidents. No invented retries or benchmark scores."
+    },
+    {
+      "title": "Audit reference-time leakage and define temporal access rules",
+      "milestone": "Phase 01 \u2014 Evidence and review gate",
+      "body": "Acceptance: quantify records after the inclusive 2026-07-31T23:00:00Z QA reference time; document final-state leakage; test cutoff boundaries and conservative feature projection; separate benchmark labels from operational evidence."
+    },
+    {
+      "title": "Document evidence-based scope and architecture",
+      "milestone": "Phase 01 \u2014 Evidence and review gate",
+      "body": "Acceptance: README, data dictionary, audit, scope and architecture grounded in measured data; incident detectability matrix; distinguish observed robot signals from generated workloads and label gaps. No frontend, chatbot or backend implementation."
+    },
+    {
+      "title": "Phase 01 review gate: approve supported scope and resolve limitations",
+      "milestone": "Phase 01 \u2014 Evidence and review gate",
+      "body": "Human review required before Phase 02. Review DATA_SOURCES.md, DATA_DICTIONARY.md, docs/DATA_AUDIT.md, docs/PROJECT_SCOPE.md, docs/ARCHITECTURE_PROPOSAL.md and test results. Decide how to handle two missing terminal dispatch events, sparse timeout evidence, irregular observations, unproven clock alignment and unavailable independent ground truth. Phase 01 milestone remains open until review."
+    },
+    {
+      "title": "Specify event-time replay and uncertain state handling",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "PROPOSAL ONLY; blocked on Phase 01 review. Design deterministic operation replay with stable timestamp ties, explicit unknown state for missing terminal events, and provenance on every transition. Never copy final snapshot outcomes into earlier replay times. Define observed_time separately from embedded controller time."
+    },
+    {
+      "title": "Define and evaluate evidence-based incident rules",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "PROPOSAL ONLY; blocked on review. Start with timeout events, reported obstacles, dispatcher controls and diagnostic status transitions. Pre-register thresholds and episode gap policy; manually adjudicate evidence records independently of rules. No predictive claims from eight timeouts or same-field label circularity."
+    },
+    {
+      "title": "Design a minimal evidence store and incident API",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "PROPOSAL ONLY; blocked on review. Prefer immutable Parquet plus embedded analytical SQL, with dataset version/shift/entity/source-file/source-row keys. Add SQLite or Postgres only when required for incident annotations. Do not introduce streaming infrastructure until a real live input exists."
+    },
+    {
+      "title": "Resolve upstream documentation and lifecycle discrepancies",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "Investigate without contacting authors automatically: dataset card lists nonexistent dispatch job_id; two successful charging operations lack terminal events; paper references 1.0.1 and toolkit v1.0.0 while actual toolkit Git tag is 1.0.0. Clarify QA descriptor methodology and curation criteria. Record upstream responses only if contact is separately authorized."
+    },
+    {
+      "title": "Investigate CODECO as a separate future adapter",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "PROPOSAL ONLY. Verify Zenodo 19694579 and Eclipse manufacturing-amr access, actual downloadable data, schema, licences and provenance. Keep namespace and metrics separate from MoRoOp. Zenodo currently lists README.html only; do not claim that robot telemetry has been downloaded or audited."
+    },
+    {
+      "title": "Plan leakage-safe evaluation and portfolio claims",
+      "milestone": "Phase 02 \u2014 Proposed work after review",
+      "body": "PROPOSAL ONLY; blocked on review. Separate shifts chronologically; avoid random row splits and near-duplicate windows; reserve QA gold/trap/expected-response fields for evaluation. Report label provenance, denominators, censoring and confidence limits. No results until deterministic evaluation is executed."
+    }
+  ]
+}

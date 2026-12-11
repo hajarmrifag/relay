@@ -1,0 +1,46 @@
+{
+  "verified_at": "2026-12-11T07:07:02.207999+00:00",
+  "note": "Authenticated CLI/Git metadata succeeded after the initial unauthenticated rate-limit errors recorded in source_capture.json. Licence text obtained through GitHub connector.",
+  "files": [
+    {
+      "path": "toolkit_tags.json",
+      "url": "https://api.github.com/repos/JaFeKl/moroop-dataset-toolkit/tags",
+      "sha256": "9194db3c531e111071351c2cac368bb02f859ac632ee923e15d154c7f7913129"
+    },
+    {
+      "path": "toolkit_releases.json",
+      "url": "https://api.github.com/repos/JaFeKl/moroop-dataset-toolkit/releases",
+      "sha256": "a896d58e4de0a2c2a4e2e678ae3c9c5bc223873f0f8156b14c77e780adc34a00"
+    },
+    {
+      "path": "toolkit_zenodo.json",
+      "url": "https://zenodo.org/api/records/22809725",
+      "sha256": "1770ad9df98f97df16631d2d7b31296db6fb4d96a10afa515cb04ad967a2f350"
+    },
+    {
+      "path": "hf_dataset.json",
+      "url": "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp",
+      "sha256": "20223af5c2ff4b8b6100c361fb3aab8f48750863fcaa50bc5f124d9ab0442938"
+    },
+    {
+      "path": "hf_refs.json",
+      "url": "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp/refs",
+      "sha256": "1a7209e1ce5c73dc5333a72978c5b8b7ea080251c58a8ad1cd7d6fafe490f072"
+    },
+    {
+      "path": "kth_record.json",
+      "url": "https://datarepository.kth.se/api/records/sng0b-6s915",
+      "sha256": "ddf3dd8530e654335ef88a826266221eb5c131c8365d03141018aacc739abc3b"
+    },
+    {
+      "path": "kth_latest.json",
+      "url": "https://datarepository.kth.se/api/records/sng0b-6s915/versions/latest",
+      "sha256": "ddf3dd8530e654335ef88a826266221eb5c131c8365d03141018aacc739abc3b"
+    },
+    {
+      "path": "TOOLKIT_LICENSE.txt",
+      "url": "https://github.com/JaFeKl/moroop-dataset-toolkit/blob/2529c9d3dddde3165f5f622db1161e2cf80e56f0/LICENSE",
+      "sha256": "cc511db022064d0216914dfa43c243a0e688d3b95b254628d4d16a54a7945b96"
+    }
+  ]
+}
