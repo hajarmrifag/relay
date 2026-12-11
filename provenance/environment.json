@@ -1,0 +1,11 @@
+{
+  "platform": "macOS-26.5-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7",
+  "workspace_initial_state": "empty Git repository on main; no remotes or existing project files",
+  "tools": {
+    "git --version": "git version 2.50.1 (Apple Git-155)",
+    "gh --version": "gh version 2.100.0 (2026-09-03)\nhttps://github.com/cli/cli/releases/tag/v2.100.0",
+    "sw_vers": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5\nBuildVersion:\t\t25F71",
+    "uname -m": "arm64"
+  }
+}

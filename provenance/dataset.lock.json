@@ -1,0 +1,16 @@
+{
+  "dataset": "MoRoOp",
+  "version": "1.1.0",
+  "record": "sng0b-6s915",
+  "doi": "10.71775/kth.sng0b-6s915",
+  "url": "https://datarepository.kth.se/api/records/sng0b-6s915/files/MoRoOp_V_1_1_0.zip/content",
+  "archive_name": "MoRoOp_V_1_1_0.zip",
+  "bytes": 14897417,
+  "checksums": {
+    "md5": "4cc78f7bb32241fdb7288f585659f8cb",
+    "sha256": "67aeb79377cafc5f5691af1e2e0aa617ebd632d1203b16cf8456156d045f6c1d"
+  },
+  "hf_main_commit": "f453772c9d209988df2f171bb3e5a5f3443d9fa5",
+  "hf_release_branch_commit": "9153865e034a7fdd68d374d4851f42f639cfa0e8",
+  "reference_time_inclusive": "2026-07-31T23:00:00Z"
+}

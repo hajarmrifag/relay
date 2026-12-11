@@ -1,0 +1,8 @@
+{
+  "repository": "JaFeKl/moroop-dataset-toolkit",
+  "commit": "2529c9d3dddde3165f5f622db1161e2cf80e56f0",
+  "license": "MIT",
+  "license_blob": "5e59014a672d3ddd25627d95c4288bd3ab810430",
+  "paper_declared_release": "v1.0.0",
+  "note": "Current commit and license verified through GitHub connector. Release/tag endpoint access is recorded separately; do not assume paper release equals current head."
+}

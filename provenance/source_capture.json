@@ -1,0 +1,41 @@
+[
+  {
+    "path": "hf_dataset.json",
+    "url": "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp",
+    "sha256": "20223af5c2ff4b8b6100c361fb3aab8f48750863fcaa50bc5f124d9ab0442938",
+    "retrieved_at": "2026-12-11T06:48:41.391914+00:00"
+  },
+  {
+    "path": "hf_refs.json",
+    "url": "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp/refs",
+    "sha256": "1a7209e1ce5c73dc5333a72978c5b8b7ea080251c58a8ad1cd7d6fafe490f072",
+    "retrieved_at": "2026-12-11T06:48:44.577445+00:00"
+  },
+  {
+    "path": "kth_record.json",
+    "url": "https://datarepository.kth.se/api/records/sng0b-6s915",
+    "sha256": "ddf3dd8530e654335ef88a826266221eb5c131c8365d03141018aacc739abc3b",
+    "retrieved_at": "2026-12-11T06:48:59.095667+00:00"
+  },
+  {
+    "path": "kth_latest.json",
+    "url": "https://datarepository.kth.se/api/records/sng0b-6s915/versions/latest",
+    "sha256": "ddf3dd8530e654335ef88a826266221eb5c131c8365d03141018aacc739abc3b",
+    "retrieved_at": "2026-12-11T06:49:11.691363+00:00"
+  },
+  {
+    "path": "toolkit_repository.json",
+    "url": "https://api.github.com/repos/JaFeKl/moroop-dataset-toolkit",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "path": "toolkit_tags.json",
+    "url": "https://api.github.com/repos/JaFeKl/moroop-dataset-toolkit/tags",
+    "error": "HTTP Error 403: rate limit exceeded"
+  },
+  {
+    "path": "toolkit_releases.json",
+    "url": "https://api.github.com/repos/JaFeKl/moroop-dataset-toolkit/releases",
+    "error": "HTTP Error 403: rate limit exceeded"
+  }
+]
