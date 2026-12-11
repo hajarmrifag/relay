@@ -290,7 +290,7 @@ The scripts use deterministic parsing, joins, arithmetic and comparisons. `repor
     Path("docs/DATA_AUDIT.md").write_text(audit)
     if Path("provenance/github_backlog.json").exists():
         backlog = json.load(open("provenance/github_backlog.json"))
-        text = "# GitHub milestones and backlog\n\nPhase 01 is implemented locally and published incrementally. The review gate remains open; proposed Phase 02 issues are not implementation authorization. The issue definitions are in `docs/backlog.json`; `scripts/sync_backlog.py` idempotently creates missing milestones/issues without closing the review gate.\n\n"
+        text = "# GitHub milestones and backlog\n\nPhase 01 was reviewed and approved for the defined Phase 02 engine scope. Phase 02 implementation and deferred work are tracked in the milestones below; the Phase 02 review gate remains open. The recorded issue definitions are in `docs/backlog.json`. `scripts/sync_backlog.py` refreshes this snapshot read-only; it does not create, rename or close issues.\n\n"
         for m in backlog["milestones"]:
             text += f"- [{m['title']}]({m['html_url']})\n"
         text += "\n" + mdtable(

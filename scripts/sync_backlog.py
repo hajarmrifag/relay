@@ -1,4 +1,4 @@
-"""Idempotently create the authorized RELAY milestones and issue backlog via gh."""
+"""Refresh GitHub backlog evidence read-only; never recreate renamed issues or milestones."""
 
 import json
 import subprocess
@@ -11,25 +11,9 @@ def gh(*args):
     return subprocess.check_output(["gh", *args], text=True).strip()
 
 
-def api(path, method=None, **fields):
-    args = ["api", path]
-    if method:
-        args += ["--method", method]
-    for k, v in fields.items():
-        args += ["-f", f"{k}={v}"]
-    return json.loads(gh(*args))
-
-
 if __name__ == "__main__":
-    definitions = json.loads(Path("docs/backlog.json").read_text())
-    milestones = api(f"repos/{REPO}/milestones?state=all&per_page=100")
-    ms = {m["title"]: m for m in milestones}
-    for title, description in definitions["milestones"].items():
-        if title not in ms:
-            ms[title] = api(
-                f"repos/{REPO}/milestones", "POST", title=title, description=description
-            )
-    existing = json.loads(
+    milestones = json.loads(gh("api", f"repos/{REPO}/milestones?state=all&per_page=100"))
+    issues = json.loads(
         gh(
             "issue",
             "list",
@@ -40,49 +24,48 @@ if __name__ == "__main__":
             "--limit",
             "100",
             "--json",
-            "number,title,url,state",
+            "number,title,url,state,body,milestone",
         )
     )
-    by_title = {i["title"]: i for i in existing}
-    records = []
-    for item in definitions["issues"]:
-        if item["title"] not in by_title:
-            # Pass body directly as one subprocess argument; no shell interpolation.
-            url = gh(
-                "issue",
-                "create",
-                "--repo",
-                REPO,
-                "--title",
-                item["title"],
-                "--body",
-                item["body"],
-                "--milestone",
-                item["milestone"],
-            )
-            by_title[item["title"]] = {
-                "title": item["title"],
-                "url": url,
-                "number": int(url.rsplit("/", 1)[1]),
-                "state": "OPEN",
+    if len(issues) >= 100 or len(milestones) >= 100:
+        raise SystemExit(
+            "Backlog snapshot pagination limit reached; extend pagination before reporting completeness."
+        )
+    issues.sort(key=lambda item: item["number"])
+    records = [
+        {k: i[k] for k in ["number", "title", "url", "state"]}
+        | {"milestone": i["milestone"]["title"] if i["milestone"] else "Unassigned"}
+        for i in issues
+    ]
+    snapshot = {
+        "repository": REPO,
+        "milestones": [
+            {k: m[k] for k in ["number", "title", "html_url", "state"]} for m in milestones
+        ],
+        "issues": records,
+    }
+    Path("provenance/github_backlog.json").write_text(json.dumps(snapshot, indent=2) + "\n")
+    definitions = {
+        "milestones": {m["title"]: m["description"] for m in milestones},
+        "issues": [
+            {
+                "number": i["number"],
+                "title": i["title"],
+                "body": i["body"],
+                "state": i["state"],
+                "milestone": i["milestone"]["title"] if i["milestone"] else None,
             }
-        records.append({**by_title[item["title"]], "milestone": item["milestone"]})
-    Path("provenance/github_backlog.json").write_text(
+            for i in issues
+        ],
+    }
+    Path("docs/backlog.json").write_text(json.dumps(definitions, indent=2) + "\n")
+    print(
         json.dumps(
             {
                 "repository": REPO,
-                "milestones": [
-                    {k: m[k] for k in ["number", "title", "html_url", "state"]} for m in ms.values()
-                ],
-                "issues": records,
-            },
-            indent=2,
-        )
-        + "\n"
-    )
-    print(
-        json.dumps(
-            {"repository": REPO, "milestones": len(ms), "issues": len(records)},
-            indent=2,
+                "milestones": len(milestones),
+                "issues": len(records),
+                "mutations": 0,
+            }
         )
     )
