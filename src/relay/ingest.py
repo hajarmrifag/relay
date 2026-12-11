@@ -317,7 +317,22 @@ def ingest(
                 conn.close()
             if stage.exists():
                 shutil.rmtree(stage)
-            event("ingest_aborted", error_type=type(exc).__name__, published=False)
+            try:
+                advanced = (
+                    json.loads((store / "current.json").read_text())["generation"] == generation
+                )
+            except OSError, ValueError, KeyError:
+                advanced = False
+            event("ingest_aborted", error_type=type(exc).__name__, published=advanced)
+            if advanced:
+                raise RelayError(
+                    "PUBLICATION_UNCERTAIN",
+                    "The complete generation is visible, but publication durability was not confirmed.",
+                    "Inspect current.json and re-run verified ingestion. Never delete the visible generation or infer a rollback from this error.",
+                    generation=generation,
+                    detail=str(exc),
+                    published=True,
+                ) from exc
             if isinstance(exc, (RelayError, KeyboardInterrupt, SystemExit)):
                 raise
             raise RelayError(

@@ -161,6 +161,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     handler = logging.StreamHandler(sys.stderr)
     handler.setFormatter(logging.Formatter("%(message)s"))
     log = logging.getLogger("relay")
+    previous_handlers, previous_level = log.handlers[:], log.level
     log.handlers = [handler]
     log.setLevel(logging.INFO)
     try:
@@ -203,6 +204,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         )
         sys.stderr.write(json.dumps({"event": "command_failed", "error": error.as_dict()}) + "\n")
         return 2
+    finally:
+        log.handlers = previous_handlers
+        log.setLevel(previous_level)
+        handler.close()
 
 
 if __name__ == "__main__":

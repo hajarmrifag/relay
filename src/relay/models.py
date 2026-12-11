@@ -35,6 +35,25 @@ class EvidenceRef:
     transform_version: str
     fragment: str | None = None  # e.g. diagnostics.statuses[3]
 
+    def __post_init__(self) -> None:
+        if type(self.source_row) is not int or self.source_row < 0:
+            raise ValueError("source_row must be a nonnegative zero-based integer")
+        if len(self.file_sha256) != 64 or any(
+            c not in "0123456789abcdef" for c in self.file_sha256
+        ):
+            raise ValueError("file_sha256 must be a lowercase SHA-256 hex digest")
+        if not all(
+            isinstance(v, str) and v
+            for v in (
+                self.dataset,
+                self.version,
+                self.table,
+                self.source_id,
+                self.transform_version,
+            )
+        ):
+            raise ValueError("evidence identity fields must be nonempty strings")
+
 
 @dataclass(frozen=True)
 class Datum(Generic[T]):
