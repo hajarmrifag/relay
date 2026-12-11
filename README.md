@@ -36,6 +36,7 @@ A documented case on **31 July 2026** has `GoalObstructed` observations during o
 - [Complete audit, measured statistics and incident records](docs/DATA_AUDIT.md)
 - [Supported incident categories, evaluation limits and scope](docs/PROJECT_SCOPE.md)
 - [Architecture proposal](docs/ARCHITECTURE_PROPOSAL.md)
+- [Phase 01 review handoff and limitations](docs/PHASE01_REVIEW.md)
 - [GitHub milestones and backlog](docs/BACKLOG.md)
 - [Machine-readable reports](reports/) and [generated PNG/SVG figures](figures/)
 

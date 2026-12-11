@@ -10,7 +10,7 @@ Phase 01 is implemented locally and published incrementally. The review gate rem
 | [1: Verify sources and pin the primary dataset](https://github.com/hajarmrifag/relay/issues/1) | Phase 01 — Evidence and review gate | CLOSED |
 | [2: Audit all Parquet tables and recorded operational disruptions](https://github.com/hajarmrifag/relay/issues/2) | Phase 01 — Evidence and review gate | CLOSED |
 | [3: Audit reference-time leakage and define temporal access rules](https://github.com/hajarmrifag/relay/issues/3) | Phase 01 — Evidence and review gate | CLOSED |
-| [4: Document evidence-based scope and architecture](https://github.com/hajarmrifag/relay/issues/4) | Phase 01 — Evidence and review gate | OPEN |
+| [4: Document evidence-based scope and architecture](https://github.com/hajarmrifag/relay/issues/4) | Phase 01 — Evidence and review gate | CLOSED |
 | [5: Phase 01 review gate: approve supported scope and resolve limitations](https://github.com/hajarmrifag/relay/issues/5) | Phase 01 — Evidence and review gate | OPEN |
 | [6: Specify event-time replay and uncertain state handling](https://github.com/hajarmrifag/relay/issues/6) | Phase 02 — Proposed work after review | OPEN |
 | [7: Define and evaluate evidence-based incident rules](https://github.com/hajarmrifag/relay/issues/7) | Phase 02 — Proposed work after review | OPEN |

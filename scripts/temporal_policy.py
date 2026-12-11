@@ -3,7 +3,7 @@
 import pandas as pd
 
 CREATION_FIELDS = {
-    "jobs": ("id", "created_at", "payload", "release_date", "due_date", "operations"),
+    "jobs": ("id", "created_at", "payload", "release_date", "due_date"),
     "operations": ("id", "created_at", "payload", "priority", "job_id"),
 }
 FINAL_FIELDS = frozenset(
@@ -26,5 +26,5 @@ def observations_as_of(frame, cutoff):
 
 
 def creation_features(frame, table):
-    """Conservative projection: excludes dependencies until revision timing is proven."""
+    """Project specified request fields; exclude final membership and dependency revisions."""
     return frame.loc[:, list(CREATION_FIELDS[table])].copy()

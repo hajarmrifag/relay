@@ -242,3 +242,7 @@ def test_final_snapshot_fields_cannot_be_creation_features(root, name):
     assert (
         "dependencies" not in features.columns
     )  # final dependency revisions have not been proven immutable
+
+    assert (
+        "operations" not in features.columns
+    )  # final job membership is not a proven early feature

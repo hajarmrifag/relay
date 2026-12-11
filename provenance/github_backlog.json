@@ -38,7 +38,7 @@
     },
     {
       "number": 4,
-      "state": "OPEN",
+      "state": "CLOSED",
       "title": "Document evidence-based scope and architecture",
       "url": "https://github.com/hajarmrifag/relay/issues/4",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
