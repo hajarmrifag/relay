@@ -1,0 +1,27 @@
+{
+  "dispatch_events": {
+    "distinct_ids": 19352,
+    "duplicate_ids_across_release": 0,
+    "rows": 19352
+  },
+  "jobs": {
+    "distinct_ids": 1382,
+    "duplicate_ids_across_release": 0,
+    "rows": 1382
+  },
+  "operations": {
+    "distinct_ids": 4815,
+    "duplicate_ids_across_release": 0,
+    "rows": 4815
+  },
+  "robot_state_cleaned": {
+    "distinct_ids": 137427,
+    "duplicate_ids_across_release": 0,
+    "rows": 137427
+  },
+  "robot_state_raw": {
+    "distinct_ids": 140386,
+    "duplicate_ids_across_release": 0,
+    "rows": 140386
+  }
+}
