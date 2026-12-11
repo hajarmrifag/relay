@@ -44,6 +44,8 @@ class Datum(Generic[T]):
     observed_at: datetime | None = None
 
     def __post_init__(self) -> None:
+        if self.status == Availability.OBSERVED and self.value is None:
+            raise ValueError("Observed values cannot be null; use missing or unknown explicitly")
         if self.status != Availability.OBSERVED and self.value is not None:
             raise ValueError("Unavailable/unknown/missing/not-applicable values must be null")
         if not self.reason:
