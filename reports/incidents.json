@@ -1,0 +1,698 @@
+[
+  {
+    "finish_time": "2026-07-27T19:10:04.370000+00:00",
+    "id": "1f686cec-b37a-4ce0-b833-bfa9bf558291",
+    "outcome": "FAILURE",
+    "shift": "2026_07_27_evening",
+    "start_time": "2026-07-27T19:03:16.100000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-27T19:08:26.290000+00:00",
+    "id": "26515ac5-cdb6-4001-aca2-5ecc89466bdf",
+    "job_id": "1f686cec-b37a-4ce0-b833-bfa9bf558291",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_27_evening",
+    "start_time": "2026-07-27T19:03:26.190000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-27T18:10:11.070000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "c5ff867f-8ab9-42ce-a7a3-8afceb9b4c8c",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1,\"reasoning\":\"request_callback_exception\",\"decision_data\":{\"error\":\"\"}}",
+    "operation_id": "b21a506e-7336-44f5-ab78-d7122d38ab56",
+    "shift": "2026_07_27_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-27T19:08:26.299820Z\"}]",
+    "created_at": "2026-07-27T19:08:26.300000+00:00",
+    "event_type": "operation_failed",
+    "id": "800f9074-9985-483a-82e5-38bf05bb6dfa",
+    "meta_data": "{\"elapsed_time\":300.105959470995,\"timeout_seconds\":300}",
+    "operation_id": "26515ac5-cdb6-4001-aca2-5ecc89466bdf",
+    "shift": "2026_07_27_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-27T21:22:38.130000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "fa1ca04e-f9f6-4ffd-ae7a-b29f6439cb78",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "31e66bba-7f97-4422-ba3e-69e78026b272",
+    "shift": "2026_07_27_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-27T06:29:04.120000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "0e01847d-b7ff-471f-9c54-5e8296a0e31b",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "46c8f500-eca3-4856-aee1-a79b265379a2",
+    "shift": "2026_07_27_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-27T07:49:04.130000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "515ef9a7-61d3-4224-8515-271163bf0c5b",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "cbc555be-5c07-46c2-891a-4ac92f4834e7",
+    "shift": "2026_07_27_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T19:52:32.400000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "36c48487-467b-49eb-93ed-3edc9a50372e",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1,\"reasoning\":\"request_callback_exception\",\"decision_data\":{\"error\":\"\"}}",
+    "operation_id": "c0128149-9cfd-4aee-ae83-822b027b6ab1",
+    "shift": "2026_07_28_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T20:38:28.160000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "67ec3c9d-f73d-4ad5-bff6-d976a8f223f6",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "3e775ee4-0c19-4730-ac65-420f3bf12913",
+    "shift": "2026_07_28_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T20:42:06.150000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "0e9aff49-e2a0-44a7-9c67-ebdcf641bf88",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "dd4f7e4e-e674-4e21-8cae-a149352564a9",
+    "shift": "2026_07_28_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T06:02:54.200000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "d3e5d235-0ef7-4d70-9596-699643beac7a",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "00cf89f9-4e2c-4696-9a16-bf292f304779",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T07:20:28.130000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "06071e61-92e7-429d-8c21-d03d9f6cad43",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "d8636b17-1673-4af3-a138-9f64bc5b6a59",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T07:27:33.200000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "eb215bd3-5d53-4711-81b8-a057d52d706d",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "64cb7b21-0307-4840-939b-9b1e5fe43648",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T07:52:03.210000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "721be727-6b90-44ae-9a7a-08fffc2acb06",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "7079fe44-5002-4bc6-8b86-5d7268812f5f",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T11:37:10.890000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "6da75fa5-66ee-47ac-a50d-a85f843dbaca",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1,\"reasoning\":\"request_callback_exception\",\"decision_data\":{\"error\":\"\"}}",
+    "operation_id": "030ed5e7-ff47-4ed1-a754-29c607ed77d8",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-28T13:50:36.120000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "d41b4cc1-5895-4c3d-8acf-d7ac9d321934",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "db0dfe08-7348-4d7a-8e1c-7329a1301a05",
+    "shift": "2026_07_28_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "finish_time": "2026-07-29T17:22:32.230000+00:00",
+    "id": "a603b193-8e5c-4204-ab80-b99700d89602",
+    "outcome": "FAILURE",
+    "shift": "2026_07_29_evening",
+    "start_time": "2026-07-29T17:15:16.500000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-29T17:22:32.200000+00:00",
+    "id": "3e9c170b-7920-4afa-aa47-d5b0b1ac3026",
+    "job_id": "a603b193-8e5c-4204-ab80-b99700d89602",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_29_evening",
+    "start_time": "2026-07-29T17:17:32.160000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T16:04:25.130000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "5b56d994-7ef6-4fba-9f9f-503e3b247af4",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "dd4dc490-7cc3-4692-86c8-8c3ecde1e9c9",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-29T17:22:32.205977Z\"}]",
+    "created_at": "2026-07-29T17:22:32.200000+00:00",
+    "event_type": "operation_failed",
+    "id": "de834ba8-4c8a-4d68-a638-b9e9e973aa2b",
+    "meta_data": "{\"elapsed_time\":300.0447868880001,\"timeout_seconds\":300}",
+    "operation_id": "3e9c170b-7920-4afa-aa47-d5b0b1ac3026",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T17:46:59.170000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "63df585b-bf39-4199-a695-ac3b8d2a65b0",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "80b55fdb-1ec3-4c70-ae85-b073f6402078",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T23:10:04.120000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "7fc37192-0ef8-4a99-b437-a08d59ce36f8",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "a63f2fe4-7001-40b4-a4cf-27f6a768022e",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T23:12:21.190000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "1941cf24-6a07-4264-b491-0db1f6628f18",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "7522a13f-cda9-4f57-b3ce-f8de560de3ab",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T23:18:26.180000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "398bdf4f-e836-4fd1-a37e-6b63ad071601",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "c9cbafda-91d9-4435-b140-ab16c4b27387",
+    "shift": "2026_07_29_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T09:08:33.150000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "7f2d147e-f1b9-465a-ace0-8c6bc14a7b25",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "2ee84da8-8f58-4c14-9d8d-5c41bf976814",
+    "shift": "2026_07_29_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T13:47:05.170000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "903647e7-092f-43bc-b137-fa9b9595e4cb",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "31c81cb0-2c45-4a5b-ba03-f840cd0323f8",
+    "shift": "2026_07_29_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-29T13:47:06.180000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "587c04b4-afb1-489e-86ba-2534bb5fe48b",
+    "meta_data": "{\"retry_count\":2,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "31c81cb0-2c45-4a5b-ba03-f840cd0323f8",
+    "shift": "2026_07_29_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "finish_time": "2026-07-30T06:10:04.140000+00:00",
+    "id": "8d621ccf-bb42-4a43-ba96-e883ab273d6c",
+    "outcome": "FAILURE",
+    "shift": "2026_07_30_morning",
+    "start_time": "2026-07-30T06:02:04.800000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-30T07:12:49.250000+00:00",
+    "id": "4474172c-fb96-4072-9bf4-8bd7d64ce863",
+    "outcome": "FAILURE",
+    "shift": "2026_07_30_morning",
+    "start_time": "2026-07-30T06:16:01.590000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-30T06:07:04.990000+00:00",
+    "id": "47e448e9-3a5e-4096-baaf-fd5148f59409",
+    "job_id": "8d621ccf-bb42-4a43-ba96-e883ab273d6c",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_30_morning",
+    "start_time": "2026-07-30T06:02:04.790000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "finish_time": "2026-07-30T06:21:10.990000+00:00",
+    "id": "f3e63001-ca44-4669-a601-4468aa59b2fb",
+    "job_id": "4474172c-fb96-4072-9bf4-8bd7d64ce863",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_30_morning",
+    "start_time": "2026-07-30T06:16:10.870000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:01:27.430000+00:00",
+    "event_type": "operation_dispatcher_stopped",
+    "id": "9e88f9bb-fc8b-443b-afcd-42240c84bac6",
+    "meta_data": "{}",
+    "operation_id": null,
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:01:31.550000+00:00",
+    "event_type": "operation_dispatcher_started",
+    "id": "6664d198-5aa9-4174-911f-303fe7189230",
+    "meta_data": "{}",
+    "operation_id": null,
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:01:31.740000+00:00",
+    "event_type": "operation_dispatcher_paused",
+    "id": "428107fe-d3b3-47e6-b035-5e9bcb881f1b",
+    "meta_data": "{}",
+    "operation_id": null,
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-30T06:07:04.990096Z\"}]",
+    "created_at": "2026-07-30T06:07:04.990000+00:00",
+    "event_type": "operation_failed",
+    "id": "ef029721-be85-422e-acb8-168819ad5cf8",
+    "meta_data": "{\"elapsed_time\":300.19229526096024,\"timeout_seconds\":300}",
+    "operation_id": "47e448e9-3a5e-4096-baaf-fd5148f59409",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:12:59.180000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "af230a30-5ac4-4735-9351-94e154f3f861",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "b295fbe1-9d6c-47af-8234-37b77f8547ab",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-30T06:21:10.990649Z\"}]",
+    "created_at": "2026-07-30T06:21:10.990000+00:00",
+    "event_type": "operation_failed",
+    "id": "df88da28-6c98-4cbb-9a8a-42ccd635fdc5",
+    "meta_data": "{\"elapsed_time\":300.11506234499393,\"timeout_seconds\":300}",
+    "operation_id": "f3e63001-ca44-4669-a601-4468aa59b2fb",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:11.160000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "9c9ca0a7-05a1-4734-a1e4-d89df785cf19",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "f8380af1-f974-4e2f-bded-6e7627a2e1e8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:12.200000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "5c8c2900-56e6-470e-b1e1-77c252bf6c4f",
+    "meta_data": "{\"retry_count\":2,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "f8380af1-f974-4e2f-bded-6e7627a2e1e8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:13.190000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "28f41bae-0024-43c8-8076-29cf52ab2b45",
+    "meta_data": "{\"retry_count\":3,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "f8380af1-f974-4e2f-bded-6e7627a2e1e8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:14.200000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "c5fc843b-7d9d-4589-98d5-928a531ac063",
+    "meta_data": "{\"retry_count\":4,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "f8380af1-f974-4e2f-bded-6e7627a2e1e8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:15.230000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "79d95fb0-5233-4913-ab58-9b1bc0b1ecf7",
+    "meta_data": "{\"retry_count\":5,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "f8380af1-f974-4e2f-bded-6e7627a2e1e8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T06:21:15.240000+00:00",
+    "event_type": "operation_dispatcher_paused",
+    "id": "c0c647f9-7414-428a-9937-dc569dcc0823",
+    "meta_data": "{}",
+    "operation_id": null,
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T08:16:16.200000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "870639bc-e165-42ad-b7f2-b29a97572dc9",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "88773e79-cc2f-4fda-9429-66b0f6adbabe",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T09:01:37.120000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "4d082259-c529-4aa7-b0c8-c21a140cdcac",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "cf42fc91-e64c-4bf1-b1ff-0ed94f4c9fa8",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-30T13:00:55.120000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "9e73e955-bf3d-4782-85fb-0540547014d6",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "88daf747-ebba-4be6-88c6-8baeb18545c1",
+    "shift": "2026_07_30_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "finish_time": "2026-07-31T17:49:32.230000+00:00",
+    "id": "a4cf0be0-f26c-400d-bf1f-0900ea84f2fd",
+    "outcome": "FAILURE",
+    "shift": "2026_07_31_evening",
+    "start_time": "2026-07-31T17:41:55.230000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-31T17:48:52.650000+00:00",
+    "id": "13ee6aa0-8bdb-41b1-bb06-6fb2a464bb80",
+    "job_id": "a4cf0be0-f26c-400d-bf1f-0900ea84f2fd",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_31_evening",
+    "start_time": "2026-07-31T17:43:52.580000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T17:05:31.150000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "ff6e4f02-840e-42c2-a95b-1fa3640facb8",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "98b36c17-04c1-46bb-973b-ab441c17a041",
+    "shift": "2026_07_31_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-31T17:48:52.654857Z\"}]",
+    "created_at": "2026-07-31T17:48:52.650000+00:00",
+    "event_type": "operation_failed",
+    "id": "86408864-a305-4294-88eb-d47a82356841",
+    "meta_data": "{\"elapsed_time\":300.06666976300767,\"timeout_seconds\":300}",
+    "operation_id": "13ee6aa0-8bdb-41b1-bb06-6fb2a464bb80",
+    "shift": "2026_07_31_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T19:32:02.150000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "8edaaf13-2fb2-4d91-8960-77b145abacde",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "29bad2c8-2c16-4fc0-8719-2bedcf33bd16",
+    "shift": "2026_07_31_evening",
+    "table": "dispatch_events"
+  },
+  {
+    "finish_time": "2026-07-31T10:06:42.080000+00:00",
+    "id": "071242f6-82cc-4ff1-ae6e-a9633779bf37",
+    "outcome": "FAILURE",
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T09:59:13.680000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-31T12:18:24.700000+00:00",
+    "id": "62ea8a95-71f1-45a9-8cec-57f2671cb750",
+    "outcome": "FAILURE",
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T12:11:13.150000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-31T12:27:53.050000+00:00",
+    "id": "b16cb124-7dd9-4efb-82bb-b4d902ce6e14",
+    "outcome": "FAILURE",
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T12:18:25.410000+00:00",
+    "state": "COMPLETED",
+    "table": "jobs",
+    "termination_reason": "NONE"
+  },
+  {
+    "finish_time": "2026-07-31T10:06:00.520000+00:00",
+    "id": "9d1d6baf-426e-4150-9497-b2c86dfb9c42",
+    "job_id": "071242f6-82cc-4ff1-ae6e-a9633779bf37",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T10:01:00.370000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "finish_time": "2026-07-31T12:18:24.690000+00:00",
+    "id": "05645a41-e504-4aad-82c9-103e064c9a77",
+    "job_id": "62ea8a95-71f1-45a9-8cec-57f2671cb750",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T12:13:24.650000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "finish_time": "2026-07-31T12:23:25.520000+00:00",
+    "id": "a0d6009d-6aea-4d3d-9f73-641f28711fdc",
+    "job_id": "b16cb124-7dd9-4efb-82bb-b4d902ce6e14",
+    "outcome": "FAILURE",
+    "retry_count": 0,
+    "shift": "2026_07_31_morning",
+    "start_time": "2026-07-31T12:18:25.400000+00:00",
+    "state": "COMPLETED",
+    "table": "operations",
+    "termination_reason": "TIMEOUT"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T09:46:21.180000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "c4d7032d-0b58-4fe3-818f-8b8e48714fbf",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "bf540044-4e94-436d-8395-b5d488b29340",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-31T10:06:00.521810Z\"}]",
+    "created_at": "2026-07-31T10:06:00.520000+00:00",
+    "event_type": "operation_failed",
+    "id": "1b210a80-b287-4c70-b525-135462676be9",
+    "meta_data": "{\"elapsed_time\":300.141778677993,\"timeout_seconds\":300}",
+    "operation_id": "9d1d6baf-426e-4150-9497-b2c86dfb9c42",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-31T12:18:24.692119Z\"}]",
+    "created_at": "2026-07-31T12:18:24.690000+00:00",
+    "event_type": "operation_failed",
+    "id": "7f00b597-04c9-48e2-bdbb-b3af996b9e7d",
+    "meta_data": "{\"elapsed_time\":300.0395058859722,\"timeout_seconds\":300}",
+    "operation_id": "05645a41-e504-4aad-82c9-103e064c9a77",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[{\"field\":\"state\",\"old_value\":\"RUNNING\",\"new_value\":\"COMPLETED\"},{\"field\":\"outcome\",\"old_value\":\"NONE\",\"new_value\":\"FAILURE\"},{\"field\":\"termination_reason\",\"old_value\":\"NONE\",\"new_value\":\"TIMEOUT\"},{\"field\":\"finish_time\",\"old_value\":null,\"new_value\":\"2026-07-31T12:23:25.523828Z\"}]",
+    "created_at": "2026-07-31T12:23:25.520000+00:00",
+    "event_type": "operation_failed",
+    "id": "82a3ac17-e69c-4f58-81e9-7de5e0fa84b2",
+    "meta_data": "{\"elapsed_time\":300.11364097101614,\"timeout_seconds\":300}",
+    "operation_id": "a0d6009d-6aea-4d3d-9f73-641f28711fdc",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:25.830000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "90b24afe-ce53-4ce0-9c12-e8622f03d071",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "18ce6d3a-07d8-44ca-8995-9bfb1ff1be2f",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:26.880000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "432f7738-7f0b-4735-ba8f-cfe4a312662d",
+    "meta_data": "{\"retry_count\":2,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "18ce6d3a-07d8-44ca-8995-9bfb1ff1be2f",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:28.110000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "99c77a25-87d6-4f77-b334-d367a2c2c08f",
+    "meta_data": "{\"retry_count\":3,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "18ce6d3a-07d8-44ca-8995-9bfb1ff1be2f",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:28.900000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "e72d216c-41fa-4148-8195-09974445cb13",
+    "meta_data": "{\"retry_count\":4,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "18ce6d3a-07d8-44ca-8995-9bfb1ff1be2f",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:29.720000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "0a45fee0-7152-48fb-ba2b-2520c8788d65",
+    "meta_data": "{\"retry_count\":5,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "18ce6d3a-07d8-44ca-8995-9bfb1ff1be2f",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T12:23:29.730000+00:00",
+    "event_type": "operation_dispatcher_paused",
+    "id": "9a27a8e2-564d-4ccc-a483-ad26d1bdb08f",
+    "meta_data": "{}",
+    "operation_id": null,
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  },
+  {
+    "changes": "[]",
+    "created_at": "2026-07-31T13:09:22.210000+00:00",
+    "event_type": "operation_start_denied",
+    "id": "afb3c65d-33e7-4fb3-b94e-9f46e81c62cf",
+    "meta_data": "{\"retry_count\":1,\"max_retries\":5,\"cooldown_seconds\":1}",
+    "operation_id": "75ef5940-f113-4862-acb4-0161a5989c87",
+    "shift": "2026_07_31_morning",
+    "table": "dispatch_events"
+  }
+]

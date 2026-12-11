@@ -1,0 +1,14 @@
+[
+  {
+    "path": ".local/sources/paper.pdf",
+    "url": "https://arxiv.org/pdf/2610.02428v1",
+    "sha256": "2f2de90946e138a9653cac126cbf10a23ed186143bcd24835cf985e385553e74",
+    "bytes": 1774853
+  },
+  {
+    "path": ".local/sources/hf_README.md",
+    "url": "https://huggingface.co/datasets/Self-Organizing-Production-Logistics/MoRoOp/resolve/f453772c9d209988df2f171bb3e5a5f3443d9fa5/README.md",
+    "sha256": "2ad6f754d60c0b53c22303801923ae8392c1dd5514facdd3df6ef9e9ceb837e5",
+    "bytes": 9784
+  }
+]

@@ -4,5 +4,11 @@
   "license": "MIT",
   "license_blob": "5e59014a672d3ddd25627d95c4288bd3ab810430",
   "paper_declared_release": "v1.0.0",
-  "note": "Current commit and license verified through GitHub connector. Release/tag endpoint access is recorded separately; do not assume paper release equals current head."
+  "note": "git ls-remote verified HEAD and only advertised tag 1.0.0. Paper calls this v1.0.0; exact Git tag omits v. Toolkit examples default to dataset 1.0.1. Not executed or vendored.",
+  "verified_git_tag": "1.0.0",
+  "tag_commit": "9d2478f7c7e51636723d2e98b3699fb2988f7a65",
+  "zenodo_version_record": "22809726",
+  "zenodo_version_doi": "10.5281/zenodo.22809726",
+  "verified_release_tag": "1.0.0",
+  "release_url": "https://github.com/JaFeKl/moroop-dataset-toolkit/releases/tag/1.0.0"
 }

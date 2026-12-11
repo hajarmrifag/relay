@@ -1,0 +1,13 @@
+{
+  "status": "not_completed",
+  "canonical_download": "KTH 1.1.0 archive; validated against published MD5 and locked SHA-256",
+  "attempted_endpoints": [
+    "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp/tree/f453772c9d209988df2f171bb3e5a5f3443d9fa5?recursive=true",
+    "https://huggingface.co/api/datasets/Self-Organizing-Production-Logistics/MoRoOp/tree/9153865e034a7fdd68d374d4851f42f639cfa0e8?recursive=true"
+  ],
+  "errors": [
+    "IncompleteRead on main tree",
+    "RemoteDisconnected on release branch tree"
+  ],
+  "conclusion": "Mirror byte identity was not established. KTH download and audit are unaffected."
+}

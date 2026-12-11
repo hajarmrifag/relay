@@ -1,0 +1,28 @@
+shift,job_type,rows,missing_due,missing_release
+2026_07_27_evening,charging,3,3,3
+2026_07_27_evening,empty_box_refill,36,36,36
+2026_07_27_evening,kit supply,115,0,0
+2026_07_27_morning,charging,2,2,2
+2026_07_27_morning,empty_box_refill,37,37,37
+2026_07_27_morning,kit supply,115,0,0
+2026_07_28_evening,charging,4,4,4
+2026_07_28_evening,empty_box_refill,35,35,35
+2026_07_28_evening,kit supply,116,0,0
+2026_07_28_morning,charging,4,4,4
+2026_07_28_morning,empty_box_refill,36,36,36
+2026_07_28_morning,kit supply,116,0,0
+2026_07_29_evening,charging,3,3,3
+2026_07_29_evening,empty_box_refill,36,36,36
+2026_07_29_evening,kit supply,116,0,0
+2026_07_29_morning,charging,1,1,1
+2026_07_29_morning,empty_box_refill,38,38,38
+2026_07_29_morning,kit supply,116,0,0
+2026_07_30_morning,charging,4,4,4
+2026_07_30_morning,empty_box_refill,30,30,30
+2026_07_30_morning,kit supply,114,0,0
+2026_07_31_evening,charging,3,3,3
+2026_07_31_evening,empty_box_refill,35,35,35
+2026_07_31_evening,kit supply,115,0,0
+2026_07_31_morning,charging,1,1,1
+2026_07_31_morning,empty_box_refill,36,36,36
+2026_07_31_morning,kit supply,115,0,0

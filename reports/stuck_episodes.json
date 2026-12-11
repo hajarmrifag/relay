@@ -1,0 +1,1080 @@
+[
+  {
+    "active_operation_ids": [
+      "36da6caa-2971-4a14-9914-e636a252c0dd"
+    ],
+    "first_id": 23893,
+    "first_observed": "2026-07-27T20:23:44.290000+00:00",
+    "last_id": 23893,
+    "last_observed": "2026-07-27T20:23:44.290000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "active_operation_ids": [
+      "1c178e5a-da6a-4f65-ae42-8d075ddc1660"
+    ],
+    "first_id": 28306,
+    "first_observed": "2026-07-27T22:40:48.440000+00:00",
+    "last_id": 28306,
+    "last_observed": "2026-07-27T22:40:48.440000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "active_operation_ids": [
+      "d5968813-a2cb-4291-83d3-8a13f8671308"
+    ],
+    "first_id": 30934,
+    "first_observed": "2026-07-28T00:02:21.150000+00:00",
+    "last_id": 30934,
+    "last_observed": "2026-07-28T00:02:21.150000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "active_operation_ids": [
+      "2354648e-24bd-4534-83bb-0ea9531308e8"
+    ],
+    "first_id": 4887,
+    "first_observed": "2026-07-27T08:30:42.590000+00:00",
+    "last_id": 4894,
+    "last_observed": "2026-07-27T08:30:49.290000+00:00",
+    "max_internal_gap_seconds": 1.26,
+    "observations": 8,
+    "observed_span_seconds": 6.7,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "46242061-ca1f-4c78-9948-486665fc4936"
+    ],
+    "first_id": 5372,
+    "first_observed": "2026-07-27T08:45:33.310000+00:00",
+    "last_id": 5372,
+    "last_observed": "2026-07-27T08:45:33.310000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "c5f7f153-80c3-4b38-a329-5f4f1777afa3"
+    ],
+    "first_id": 10517,
+    "first_observed": "2026-07-27T11:25:01.390000+00:00",
+    "last_id": 10517,
+    "last_observed": "2026-07-27T11:25:01.390000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "c5f7f153-80c3-4b38-a329-5f4f1777afa3"
+    ],
+    "first_id": 10526,
+    "first_observed": "2026-07-27T11:25:16.560000+00:00",
+    "last_id": 10532,
+    "last_observed": "2026-07-27T11:25:22.490000+00:00",
+    "max_internal_gap_seconds": 1.28,
+    "observations": 7,
+    "observed_span_seconds": 5.93,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "56cfe96c-1711-4a5b-9e62-cc5096d0e11e"
+    ],
+    "first_id": 11267,
+    "first_observed": "2026-07-27T11:49:11.390000+00:00",
+    "last_id": 11273,
+    "last_observed": "2026-07-27T11:49:17.280000+00:00",
+    "max_internal_gap_seconds": 1.12,
+    "observations": 7,
+    "observed_span_seconds": 5.89,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f69f097f-3f72-48d1-a31c-75ad43bfec29"
+    ],
+    "first_id": 11432,
+    "first_observed": "2026-07-27T11:54:36.180000+00:00",
+    "last_id": 11432,
+    "last_observed": "2026-07-27T11:54:36.180000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "4341bc01-b8f8-4cb5-8677-640ad15a4381"
+    ],
+    "first_id": 11681,
+    "first_observed": "2026-07-27T12:01:52.520000+00:00",
+    "last_id": 11681,
+    "last_observed": "2026-07-27T12:01:52.520000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "9c1ca80b-f65d-44ba-94dc-c7c75409defe"
+    ],
+    "first_id": 12158,
+    "first_observed": "2026-07-27T12:16:29.510000+00:00",
+    "last_id": 12164,
+    "last_observed": "2026-07-27T12:16:35.360000+00:00",
+    "max_internal_gap_seconds": 1.25,
+    "observations": 7,
+    "observed_span_seconds": 5.85,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "154ddcf1-30fa-43b1-9f0e-c8a6f7fcf0bf"
+    ],
+    "first_id": 14678,
+    "first_observed": "2026-07-27T13:36:25.390000+00:00",
+    "last_id": 14678,
+    "last_observed": "2026-07-27T13:36:25.390000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "154ddcf1-30fa-43b1-9f0e-c8a6f7fcf0bf"
+    ],
+    "first_id": 14696,
+    "first_observed": "2026-07-27T13:36:53.230000+00:00",
+    "last_id": 14696,
+    "last_observed": "2026-07-27T13:36:53.230000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f9fc5b89-e5aa-4274-a410-af1b97480ade"
+    ],
+    "first_id": 15529,
+    "first_observed": "2026-07-27T14:06:51.210000+00:00",
+    "last_id": 15529,
+    "last_observed": "2026-07-27T14:06:51.210000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f9fc5b89-e5aa-4274-a410-af1b97480ade"
+    ],
+    "first_id": 15542,
+    "first_observed": "2026-07-27T14:07:07.700000+00:00",
+    "last_id": 15542,
+    "last_observed": "2026-07-27T14:07:07.700000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "active_operation_ids": [
+      "48f3c0fa-e404-4af9-bc0d-acf4f09f27ec"
+    ],
+    "first_id": 46889,
+    "first_observed": "2026-07-28T16:00:52.570000+00:00",
+    "last_id": 46889,
+    "last_observed": "2026-07-28T16:00:52.570000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "141f2339-29c2-468c-a776-14da5c804b0b"
+    ],
+    "first_id": 50554,
+    "first_observed": "2026-07-28T17:53:41.290000+00:00",
+    "last_id": 50560,
+    "last_observed": "2026-07-28T17:53:47.260000+00:00",
+    "max_internal_gap_seconds": 1.12,
+    "observations": 7,
+    "observed_span_seconds": 5.97,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "ecd52246-1cc7-41c9-8395-e8060bd97dfb"
+    ],
+    "first_id": 51307,
+    "first_observed": "2026-07-28T18:17:57.410000+00:00",
+    "last_id": 51313,
+    "last_observed": "2026-07-28T18:18:03.520000+00:00",
+    "max_internal_gap_seconds": 1.4,
+    "observations": 7,
+    "observed_span_seconds": 6.11,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "4f67f9b8-b45b-453a-aefc-3a67c0db911e"
+    ],
+    "first_id": 54619,
+    "first_observed": "2026-07-28T20:00:19.560000+00:00",
+    "last_id": 54620,
+    "last_observed": "2026-07-28T20:00:24.190000+00:00",
+    "max_internal_gap_seconds": 4.63,
+    "observations": 2,
+    "observed_span_seconds": 4.63,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "846ca7db-4858-4071-a92b-a42164fae563"
+    ],
+    "first_id": 57844,
+    "first_observed": "2026-07-28T21:40:22.520000+00:00",
+    "last_id": 57844,
+    "last_observed": "2026-07-28T21:40:22.520000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "6d6f1dbf-582e-4464-aadf-4f29cc4ef2d8"
+    ],
+    "first_id": 61178,
+    "first_observed": "2026-07-28T23:24:43.400000+00:00",
+    "last_id": 61178,
+    "last_observed": "2026-07-28T23:24:43.400000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "1f1874b3-0a22-4fdf-a502-eabfcd263a4e"
+    ],
+    "first_id": 62410,
+    "first_observed": "2026-07-29T00:05:09.410000+00:00",
+    "last_id": 62410,
+    "last_observed": "2026-07-29T00:05:09.410000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "active_operation_ids": [
+      "e909f9e4-8795-4c44-a5c8-b5b629ec3d76"
+    ],
+    "first_id": 31013,
+    "first_observed": "2026-07-28T06:02:04.480000+00:00",
+    "last_id": 31013,
+    "last_observed": "2026-07-28T06:02:04.480000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "8bf3323a-33ff-4c79-aa69-1fd212c21e01"
+    ],
+    "first_id": 31931,
+    "first_observed": "2026-07-28T06:29:53.670000+00:00",
+    "last_id": 31931,
+    "last_observed": "2026-07-28T06:29:53.670000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "1c519203-4bbc-4221-a655-a6b2b3be1fbb"
+    ],
+    "first_id": 32632,
+    "first_observed": "2026-07-28T06:52:04.650000+00:00",
+    "last_id": 32638,
+    "last_observed": "2026-07-28T06:52:10.390000+00:00",
+    "max_internal_gap_seconds": 1.25,
+    "observations": 7,
+    "observed_span_seconds": 5.74,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f18c75c5-1101-4f01-a8e6-64b0a9d30ee2"
+    ],
+    "first_id": 32724,
+    "first_observed": "2026-07-28T06:55:37.220000+00:00",
+    "last_id": 32724,
+    "last_observed": "2026-07-28T06:55:37.220000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "45933617-5ff1-40bb-adb1-68fa3cee1794"
+    ],
+    "first_id": 35021,
+    "first_observed": "2026-07-28T08:07:07.420000+00:00",
+    "last_id": 35026,
+    "last_observed": "2026-07-28T08:07:12.520000+00:00",
+    "max_internal_gap_seconds": 1.25,
+    "observations": 6,
+    "observed_span_seconds": 5.1,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "24f64a97-d4ec-41e3-8fdf-12decd4d5ab8"
+    ],
+    "first_id": 35892,
+    "first_observed": "2026-07-28T08:33:04.390000+00:00",
+    "last_id": 35898,
+    "last_observed": "2026-07-28T08:33:10.420000+00:00",
+    "max_internal_gap_seconds": 1.25,
+    "observations": 7,
+    "observed_span_seconds": 6.03,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "af9808d1-bb96-4149-8b15-dd54e4ed23fd"
+    ],
+    "first_id": 39261,
+    "first_observed": "2026-07-28T10:17:16.420000+00:00",
+    "last_id": 39262,
+    "last_observed": "2026-07-28T10:17:20.350000+00:00",
+    "max_internal_gap_seconds": 3.93,
+    "observations": 2,
+    "observed_span_seconds": 3.93,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "e00bb30a-0207-4dd8-983b-5e9b6601c644"
+    ],
+    "first_id": 40590,
+    "first_observed": "2026-07-28T10:55:56.410000+00:00",
+    "last_id": 40591,
+    "last_observed": "2026-07-28T10:56:01.250000+00:00",
+    "max_internal_gap_seconds": 4.84,
+    "observations": 2,
+    "observed_span_seconds": 4.84,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "055e79c9-9192-4378-bac1-88cfc847324a"
+    ],
+    "first_id": 41126,
+    "first_observed": "2026-07-28T11:19:41.280000+00:00",
+    "last_id": 41126,
+    "last_observed": "2026-07-28T11:19:41.280000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "43261d0a-04fc-4a60-b771-35d6b3a8ec23"
+    ],
+    "first_id": 43349,
+    "first_observed": "2026-07-28T12:20:51.480000+00:00",
+    "last_id": 43354,
+    "last_observed": "2026-07-28T12:20:56.300000+00:00",
+    "max_internal_gap_seconds": 1.01,
+    "observations": 6,
+    "observed_span_seconds": 4.82,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "df00d8e6-8f37-4ec3-8ee1-339a88b9f7fc"
+    ],
+    "first_id": 43720,
+    "first_observed": "2026-07-28T12:31:41.220000+00:00",
+    "last_id": 43720,
+    "last_observed": "2026-07-28T12:31:41.220000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "ab03746e-eaba-4703-8f81-d3e72e1d9e7a"
+    ],
+    "first_id": 43812,
+    "first_observed": "2026-07-28T12:42:53.480000+00:00",
+    "last_id": 43812,
+    "last_observed": "2026-07-28T12:42:53.480000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "5c3e3cfa-5069-440e-9f74-a6b06a96fa2d"
+    ],
+    "first_id": 44354,
+    "first_observed": "2026-07-28T12:56:19.460000+00:00",
+    "last_id": 44359,
+    "last_observed": "2026-07-28T12:56:24.240000+00:00",
+    "max_internal_gap_seconds": 1.28,
+    "observations": 6,
+    "observed_span_seconds": 4.78,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "8d7083db-96bd-44ce-863c-ff097dcee035"
+    ],
+    "first_id": 45755,
+    "first_observed": "2026-07-28T13:36:01.280000+00:00",
+    "last_id": 45760,
+    "last_observed": "2026-07-28T13:36:06.400000+00:00",
+    "max_internal_gap_seconds": 1.26,
+    "observations": 6,
+    "observed_span_seconds": 5.12,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f22c0146-75f7-4228-928e-d53189876ad7"
+    ],
+    "first_id": 46571,
+    "first_observed": "2026-07-28T13:59:32.240000+00:00",
+    "last_id": 46572,
+    "last_observed": "2026-07-28T13:59:40.200000+00:00",
+    "max_internal_gap_seconds": 7.96,
+    "observations": 2,
+    "observed_span_seconds": 7.96,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "f22c0146-75f7-4228-928e-d53189876ad7"
+    ],
+    "first_id": 46589,
+    "first_observed": "2026-07-28T13:59:59.430000+00:00",
+    "last_id": 46589,
+    "last_observed": "2026-07-28T13:59:59.430000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "9dc762cd-ebb5-4b0a-9895-e5b300ad01d5"
+    ],
+    "first_id": 46843,
+    "first_observed": "2026-07-28T14:15:25.540000+00:00",
+    "last_id": 46843,
+    "last_observed": "2026-07-28T14:15:25.540000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "active_operation_ids": [
+      "c9e5112e-c073-4310-83f9-f0c6d90de7bf"
+    ],
+    "first_id": 80649,
+    "first_observed": "2026-07-29T17:26:34.180000+00:00",
+    "last_id": 80654,
+    "last_observed": "2026-07-29T17:26:39.210000+00:00",
+    "max_internal_gap_seconds": 1.75,
+    "observations": 6,
+    "observed_span_seconds": 5.03,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "194b6447-a743-4b5f-87e2-7b4080dcccda"
+    ],
+    "first_id": 80955,
+    "first_observed": "2026-07-29T17:33:53.350000+00:00",
+    "last_id": 80960,
+    "last_observed": "2026-07-29T17:33:58.370000+00:00",
+    "max_internal_gap_seconds": 1.03,
+    "observations": 6,
+    "observed_span_seconds": 5.02,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "6da8c886-c9ee-4a34-907b-1d5dce03fbae"
+    ],
+    "first_id": 89331,
+    "first_observed": "2026-07-29T21:54:50.820000+00:00",
+    "last_id": 89331,
+    "last_observed": "2026-07-29T21:54:50.820000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "81f856b8-6353-42ee-9c0c-adbdbda93062"
+    ],
+    "first_id": 92393,
+    "first_observed": "2026-07-29T23:29:47.340000+00:00",
+    "last_id": 92393,
+    "last_observed": "2026-07-29T23:29:47.340000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "bf2609c6-7266-4d87-9bee-a7a2333a2ef8"
+    ],
+    "first_id": 93444,
+    "first_observed": "2026-07-30T00:05:14.560000+00:00",
+    "last_id": 93444,
+    "last_observed": "2026-07-30T00:05:14.560000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "bf2609c6-7266-4d87-9bee-a7a2333a2ef8"
+    ],
+    "first_id": 93446,
+    "first_observed": "2026-07-30T00:05:18.360000+00:00",
+    "last_id": 93447,
+    "last_observed": "2026-07-30T00:05:20.290000+00:00",
+    "max_internal_gap_seconds": 1.9300000000000002,
+    "observations": 2,
+    "observed_span_seconds": 1.9300000000000002,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "active_operation_ids": [
+      "dee71f20-9611-45b8-a2c6-b8e89ce45785"
+    ],
+    "first_id": 68096,
+    "first_observed": "2026-07-29T08:56:34.300000+00:00",
+    "last_id": 68097,
+    "last_observed": "2026-07-29T08:56:35.700000+00:00",
+    "max_internal_gap_seconds": 1.4,
+    "observations": 2,
+    "observed_span_seconds": 1.4,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_29_morning"
+  },
+  {
+    "active_operation_ids": [
+      "71eca428-5b8b-4885-97bb-ffc3c360831b"
+    ],
+    "first_id": 69869,
+    "first_observed": "2026-07-29T09:50:51.550000+00:00",
+    "last_id": 69869,
+    "last_observed": "2026-07-29T09:50:51.550000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_29_morning"
+  },
+  {
+    "active_operation_ids": [
+      "47e448e9-3a5e-4096-baaf-fd5148f59409"
+    ],
+    "first_id": 93496,
+    "first_observed": "2026-07-30T06:05:19.310000+00:00",
+    "last_id": 93496,
+    "last_observed": "2026-07-30T06:05:19.310000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "1df51e65-a779-4d91-b4f5-25c9c505c70c"
+    ],
+    "first_id": 94495,
+    "first_observed": "2026-07-30T07:24:55.510000+00:00",
+    "last_id": 94501,
+    "last_observed": "2026-07-30T07:25:01.550000+00:00",
+    "max_internal_gap_seconds": 1.29,
+    "observations": 7,
+    "observed_span_seconds": 6.04,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "2d5d15c1-fed5-4c6a-9287-b76ec0f970ed"
+    ],
+    "first_id": 98258,
+    "first_observed": "2026-07-30T08:59:28.340000+00:00",
+    "last_id": 98258,
+    "last_observed": "2026-07-30T08:59:28.340000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "320f17e3-9edf-4050-8295-41a80674de60"
+    ],
+    "first_id": 98974,
+    "first_observed": "2026-07-30T09:17:28.380000+00:00",
+    "last_id": 98974,
+    "last_observed": "2026-07-30T09:17:28.380000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "253b5ff3-52d5-4221-8352-a04ac84557ae"
+    ],
+    "first_id": 99279,
+    "first_observed": "2026-07-30T09:24:53.340000+00:00",
+    "last_id": 99279,
+    "last_observed": "2026-07-30T09:24:53.340000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "08ab9172-5ed2-473e-bdfe-95f7d260c306"
+    ],
+    "first_id": 99478,
+    "first_observed": "2026-07-30T09:29:43.420000+00:00",
+    "last_id": 99479,
+    "last_observed": "2026-07-30T09:29:47.280000+00:00",
+    "max_internal_gap_seconds": 3.86,
+    "observations": 2,
+    "observed_span_seconds": 3.86,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "aa63587c-7d0a-441e-a8a5-bb17b0216ac3"
+    ],
+    "first_id": 100187,
+    "first_observed": "2026-07-30T09:50:01.480000+00:00",
+    "last_id": 100187,
+    "last_observed": "2026-07-30T09:50:01.480000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "8359c215-d449-4227-b2c3-12d7357e4e35"
+    ],
+    "first_id": 100586,
+    "first_observed": "2026-07-30T10:02:26.380000+00:00",
+    "last_id": 100586,
+    "last_observed": "2026-07-30T10:02:26.380000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "8359c215-d449-4227-b2c3-12d7357e4e35"
+    ],
+    "first_id": 100589,
+    "first_observed": "2026-07-30T10:02:32.230000+00:00",
+    "last_id": 100593,
+    "last_observed": "2026-07-30T10:02:36.500000+00:00",
+    "max_internal_gap_seconds": 1.27,
+    "observations": 5,
+    "observed_span_seconds": 4.27,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "8359c215-d449-4227-b2c3-12d7357e4e35"
+    ],
+    "first_id": 100604,
+    "first_observed": "2026-07-30T10:02:48.410000+00:00",
+    "last_id": 100610,
+    "last_observed": "2026-07-30T10:02:54.440000+00:00",
+    "max_internal_gap_seconds": 1.27,
+    "observations": 7,
+    "observed_span_seconds": 6.03,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "87d34979-f25d-41d7-98a1-6e24547c35f1"
+    ],
+    "first_id": 101641,
+    "first_observed": "2026-07-30T10:33:58.210000+00:00",
+    "last_id": 101641,
+    "last_observed": "2026-07-30T10:33:58.210000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "692ebb5e-6c91-47df-913c-5a5443fd86cf"
+    ],
+    "first_id": 101864,
+    "first_observed": "2026-07-30T10:48:29.150000+00:00",
+    "last_id": 101871,
+    "last_observed": "2026-07-30T10:48:36.720000+00:00",
+    "max_internal_gap_seconds": 1.4,
+    "observations": 8,
+    "observed_span_seconds": 7.57,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "9518f09f-cb83-41eb-8b35-12b8f70fb414"
+    ],
+    "first_id": 102990,
+    "first_observed": "2026-07-30T11:16:25.250000+00:00",
+    "last_id": 102997,
+    "last_observed": "2026-07-30T11:16:32.180000+00:00",
+    "max_internal_gap_seconds": 1.25,
+    "observations": 8,
+    "observed_span_seconds": 6.93,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "d0c583b0-976c-461f-a142-dab8be46e5c2"
+    ],
+    "first_id": 103980,
+    "first_observed": "2026-07-30T11:47:26.390000+00:00",
+    "last_id": 103980,
+    "last_observed": "2026-07-30T11:47:26.390000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "106a9d63-80ec-4ea4-b3f8-e5f98a2a04c1"
+    ],
+    "first_id": 104795,
+    "first_observed": "2026-07-30T12:10:54.430000+00:00",
+    "last_id": 104795,
+    "last_observed": "2026-07-30T12:10:54.430000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "a0507e5f-8d22-41e7-be2b-e9f519d246d7"
+    ],
+    "first_id": 107958,
+    "first_observed": "2026-07-30T13:46:09.230000+00:00",
+    "last_id": 107958,
+    "last_observed": "2026-07-30T13:46:09.230000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "ea9c6286-43f1-448a-ae51-a2e18d4ed784"
+    ],
+    "first_id": 108036,
+    "first_observed": "2026-07-30T13:57:38.210000+00:00",
+    "last_id": 108036,
+    "last_observed": "2026-07-30T13:57:38.210000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "active_operation_ids": [
+      "12ee1d93-d0ab-4894-adfc-ae2e9d321313"
+    ],
+    "first_id": 136019,
+    "first_observed": "2026-07-31T21:52:32.170000+00:00",
+    "last_id": 136019,
+    "last_observed": "2026-07-31T21:52:32.170000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "active_operation_ids": [
+      "af1036b2-e40d-4b23-844e-5787d1d3acdf"
+    ],
+    "first_id": 137019,
+    "first_observed": "2026-07-31T22:27:27.740000+00:00",
+    "last_id": 137024,
+    "last_observed": "2026-07-31T22:27:32.420000+00:00",
+    "max_internal_gap_seconds": 1.05,
+    "observations": 6,
+    "observed_span_seconds": 4.68,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "active_operation_ids": [
+      "55256bc4-449c-4586-8dae-4c5f75076e90"
+    ],
+    "first_id": 139515,
+    "first_observed": "2026-07-31T23:37:34.490000+00:00",
+    "last_id": 139515,
+    "last_observed": "2026-07-31T23:37:34.490000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "active_operation_ids": [
+      "eeb2a54d-3416-4ad6-ab81-bfbd560f9a36"
+    ],
+    "first_id": 140380,
+    "first_observed": "2026-08-01T00:09:36.230000+00:00",
+    "last_id": 140381,
+    "last_observed": "2026-08-01T00:09:41.150000+00:00",
+    "max_internal_gap_seconds": 4.92,
+    "observations": 2,
+    "observed_span_seconds": 4.92,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "active_operation_ids": [
+      "bdc9904f-d38d-4fba-b6f1-18646ebea40c"
+    ],
+    "first_id": 111029,
+    "first_observed": "2026-07-31T07:15:41.600000+00:00",
+    "last_id": 111034,
+    "last_observed": "2026-07-31T07:15:46.390000+00:00",
+    "max_internal_gap_seconds": 1.28,
+    "observations": 6,
+    "observed_span_seconds": 4.79,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "6cde83a9-de84-49be-854a-497b989c7b66"
+    ],
+    "first_id": 114840,
+    "first_observed": "2026-07-31T09:05:53.750000+00:00",
+    "last_id": 114840,
+    "last_observed": "2026-07-31T09:05:53.750000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "d14b68d9-5855-4ace-b23e-bfb6c6db73cf"
+    ],
+    "first_id": 117229,
+    "first_observed": "2026-07-31T10:20:33.470000+00:00",
+    "last_id": 117229,
+    "last_observed": "2026-07-31T10:20:33.470000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "a0d6009d-6aea-4d3d-9f73-641f28711fdc"
+    ],
+    "first_id": 121131,
+    "first_observed": "2026-07-31T12:18:37.410000+00:00",
+    "last_id": 121134,
+    "last_observed": "2026-07-31T12:21:30.790000+00:00",
+    "max_internal_gap_seconds": 86.3,
+    "observations": 4,
+    "observed_span_seconds": 173.38,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "a0d6009d-6aea-4d3d-9f73-641f28711fdc"
+    ],
+    "first_id": 121153,
+    "first_observed": "2026-07-31T12:23:11.370000+00:00",
+    "last_id": 121153,
+    "last_observed": "2026-07-31T12:23:11.370000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "6b934c31-807f-4e38-aa6e-e3c87949f0ac"
+    ],
+    "first_id": 122654,
+    "first_observed": "2026-07-31T13:06:56.750000+00:00",
+    "last_id": 122654,
+    "last_observed": "2026-07-31T13:06:56.750000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "b9af84f6-6ec1-4c2c-9d29-d106f13f3fbc"
+    ],
+    "first_id": 124173,
+    "first_observed": "2026-07-31T13:52:25.200000+00:00",
+    "last_id": 124173,
+    "last_observed": "2026-07-31T13:52:25.200000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "GoalObstructed",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "41f5607a-9793-42f0-9e2d-e8e16535de5b"
+    ],
+    "first_id": 124430,
+    "first_observed": "2026-07-31T14:00:58.490000+00:00",
+    "last_id": 124430,
+    "last_observed": "2026-07-31T14:00:58.490000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "active_operation_ids": [
+      "41f5607a-9793-42f0-9e2d-e8e16535de5b"
+    ],
+    "first_id": 124448,
+    "first_observed": "2026-07-31T14:01:25.300000+00:00",
+    "last_id": 124448,
+    "last_observed": "2026-07-31T14:01:25.300000+00:00",
+    "max_internal_gap_seconds": null,
+    "observations": 1,
+    "observed_span_seconds": 0.0,
+    "reason": "ObstacleInTheWay",
+    "shift": "2026_07_31_morning"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "job_types": {
+    "charging": 25,
+    "empty_box_refill": 319,
+    "kit supply": 1038
+  },
+  "missing_terminal_events": 2,
+  "quality_aggregates": {
+    "cleaned": {
+      "invalid_soc_rows": 0,
+      "missing_current_position": 0,
+      "nonfinite_motion_rows": 0,
+      "rows": 137427,
+      "zero_position_rows": 0
+    },
+    "raw": {
+      "invalid_soc_rows": 81,
+      "missing_current_position": 2826,
+      "nonfinite_motion_rows": 0,
+      "rows": 140386,
+      "zero_position_rows": 0
+    },
+    "removed": {
+      "invalid_soc_rows": 81,
+      "missing_current_position": 2826,
+      "nonfinite_motion_rows": 0,
+      "rows": 2959,
+      "zero_position_rows": 0
+    }
+  }
+}

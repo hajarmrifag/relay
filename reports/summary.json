@@ -1,0 +1,1823 @@
+{
+  "cutoff": "2026-07-31T23:00:00+00:00",
+  "dependency_summary": {
+    "cross_job": 55,
+    "edges": 3488,
+    "finish_to_start_violations": 0,
+    "missing": 0,
+    "types": {
+      "FINISH_TO_START": 3488
+    }
+  },
+  "json_parse_errors": [],
+  "parquet_files": 47,
+  "qa": {
+    "answer_type": {
+      "confirmation": 40,
+      "entity": 40,
+      "explanation": 40,
+      "quantity": 40,
+      "temporal": 40
+    },
+    "answerable": {
+      "False": 100,
+      "True": 100
+    },
+    "difficulty": {
+      "high": 40,
+      "low": 20,
+      "medium": 40,
+      "nan": 100
+    },
+    "duplicate_question_variants": 0,
+    "topic": {
+      "battery": 25,
+      "charging": 33,
+      "delays": 30,
+      "dispatcher": 22,
+      "jobs": 44,
+      "navigation": 35,
+      "other": 11
+    },
+    "unanswerable_category": {
+      "A1": 16,
+      "A2": 14,
+      "A3": 14,
+      "B1": 14,
+      "B2": 14,
+      "C1": 14,
+      "D1": 14,
+      "nan": 100
+    },
+    "variants": 200
+  },
+  "referential_integrity": [
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_27_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_27_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_27_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_27_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_28_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_28_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_28_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_28_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_29_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_29_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_29_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_29_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_30_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_30_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_31_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_31_evening"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "operation_job",
+      "shift": "2026_07_31_morning"
+    },
+    {
+      "missing_count": 0,
+      "missing_ids": [],
+      "relationship": "event_operation",
+      "shift": "2026_07_31_morning"
+    }
+  ],
+  "schema_variants": {
+    "dispatch_events": 1,
+    "jobs": 1,
+    "kits": 1,
+    "operations": 1,
+    "qa": 1,
+    "robot_state_cleaned": 1,
+    "robot_state_raw": 1
+  },
+  "shifts": {
+    "2026_07_27_evening": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 79,
+            "min": 63,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 98,
+            "min": 79,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 86,
+            "min": 36,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 97,
+            "min": 79,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.57,
+          "0.5": 1.03,
+          "0.9": 1.7639999999999965,
+          "0.99": 23.414399999999297,
+          "1": 116.28
+        },
+        "greater_than_1s": 9297,
+        "greater_than_5s": 1012,
+        "intervals": 15037,
+        "next_goal_after_recorded": 2,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1685,
+        "Navigating": 13353
+      },
+      "cleaned_stuck_reason": {
+        "None": 15035,
+        "ObstacleInTheWay": 3
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.0012170000000000236,
+        "0.5": 0.004798500000000001,
+        "0.9": 0.008634099999999999,
+        "0.99": 0.009704109999999995,
+        "1": 0.009894
+      },
+      "events": {
+        "operation_added": 535,
+        "operation_completed": 534,
+        "operation_dispatcher_resumed": 1,
+        "operation_failed": 1,
+        "operation_start_denied": 2,
+        "operation_start_requested": 537,
+        "operation_started": 535
+      },
+      "jobs_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 153
+      },
+      "jobs_state": {
+        "COMPLETED": 154
+      },
+      "jobs_termination_reason": {
+        "NONE": 154
+      },
+      "late_successful_jobs": 18,
+      "lateness_seconds": {
+        "0": -149.92,
+        "0.5": -116.18,
+        "0.9": 172.9170000000001,
+        "0.99": 498.37520000000006,
+        "1": 580.99
+      },
+      "operations_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 534
+      },
+      "operations_state": {
+        "COMPLETED": 535
+      },
+      "operations_termination_reason": {
+        "NONE": 534,
+        "TIMEOUT": 1
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 79,
+            "min": 63,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 245,
+            "min": 79,
+            "outside_0_100": 1
+          },
+          "tl_charge_state": {
+            "max": 255,
+            "min": 36,
+            "outside_0_100": 6
+          },
+          "tr_charge_state": {
+            "max": 255,
+            "min": 79,
+            "outside_0_100": 2
+          }
+        },
+        "gap_seconds": {
+          "0": 0.57,
+          "0.5": 1.02,
+          "0.9": 1.493000000000011,
+          "0.99": 22.305599999999902,
+          "1": 116.28
+        },
+        "greater_than_1s": 9139,
+        "greater_than_5s": 1009,
+        "intervals": 15388,
+        "next_goal_after_recorded": 2,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1729,
+        "Navigating": 13660
+      },
+      "raw_stuck_reason": {
+        "None": 15386,
+        "ObstacleInTheWay": 3
+      },
+      "removed_robot_rows": 351,
+      "removed_stuck_reason": {
+        "None": 351
+      },
+      "retry_count": {
+        "0": 535
+      },
+      "successful_jobs_with_due_date": 114,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_27_morning": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 80,
+            "min": 52,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 98,
+            "min": 66,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 93,
+            "min": 37,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 98,
+            "min": 67,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.94,
+          "0.9": 1.76,
+          "0.99": 24.055999999999965,
+          "1": 124.75
+        },
+        "greater_than_1s": 5145,
+        "greater_than_5s": 1018,
+        "intervals": 15193,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1743,
+        "Navigating": 13451
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 4,
+        "None": 15157,
+        "ObstacleInTheWay": 33
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.03350799999999998,
+        "0.5": 0.004395,
+        "0.9": 0.0085255,
+        "0.99": 0.009731740000000001,
+        "1": 0.009914
+      },
+      "events": {
+        "operation_added": 536,
+        "operation_completed": 536,
+        "operation_dispatcher_resumed": 1,
+        "operation_start_denied": 2,
+        "operation_start_requested": 538,
+        "operation_started": 536
+      },
+      "jobs_outcome": {
+        "SUCCESS": 154
+      },
+      "jobs_state": {
+        "COMPLETED": 154
+      },
+      "jobs_termination_reason": {
+        "NONE": 154
+      },
+      "late_successful_jobs": 6,
+      "lateness_seconds": {
+        "0": -151.14,
+        "0.5": -120.93,
+        "0.9": -66.886,
+        "0.99": 533.6798,
+        "1": 627.25
+      },
+      "operations_outcome": {
+        "SUCCESS": 536
+      },
+      "operations_state": {
+        "COMPLETED": 536
+      },
+      "operations_termination_reason": {
+        "NONE": 536
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 244,
+            "min": 52,
+            "outside_0_100": 1
+          },
+          "br_charge_state": {
+            "max": 255,
+            "min": 66,
+            "outside_0_100": 5
+          },
+          "tl_charge_state": {
+            "max": 255,
+            "min": 37,
+            "outside_0_100": 3
+          },
+          "tr_charge_state": {
+            "max": 255,
+            "min": 67,
+            "outside_0_100": 5
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.94,
+          "0.9": 1.49,
+          "0.99": 23.377700000000058,
+          "1": 124.75
+        },
+        "greater_than_1s": 4916,
+        "greater_than_5s": 1014,
+        "intervals": 15548,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1789,
+        "Navigating": 13760
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 4,
+        "None": 15512,
+        "ObstacleInTheWay": 33
+      },
+      "removed_robot_rows": 355,
+      "removed_stuck_reason": {
+        "None": 355
+      },
+      "retry_count": {
+        "0": 536
+      },
+      "successful_jobs_with_due_date": 115,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_28_evening": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 80,
+            "min": 63,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 98,
+            "min": 80,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 82,
+            "min": 37,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 97,
+            "min": 80,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.56,
+          "0.5": 1.01,
+          "0.9": 1.72,
+          "0.99": 23.71,
+          "1": 100.02
+        },
+        "greater_than_1s": 8211,
+        "greater_than_5s": 1017,
+        "intervals": 15251,
+        "next_goal_after_recorded": 2,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1703,
+        "Navigating": 13549
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 1,
+        "None": 15232,
+        "ObstacleInTheWay": 19
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.0016690000000000316,
+        "0.5": 0.0048015,
+        "0.9": 0.008718,
+        "0.99": 0.009674499999999999,
+        "1": 0.009886
+      },
+      "events": {
+        "operation_added": 538,
+        "operation_completed": 538,
+        "operation_dispatcher_resumed": 1,
+        "operation_start_denied": 3,
+        "operation_start_requested": 541,
+        "operation_started": 538
+      },
+      "jobs_outcome": {
+        "SUCCESS": 155
+      },
+      "jobs_state": {
+        "COMPLETED": 155
+      },
+      "jobs_termination_reason": {
+        "NONE": 155
+      },
+      "late_successful_jobs": 28,
+      "lateness_seconds": {
+        "0": -151.47,
+        "0.5": -106.425,
+        "0.9": 359.86,
+        "0.99": 602.9964999999995,
+        "1": 635.54
+      },
+      "operations_outcome": {
+        "SUCCESS": 538
+      },
+      "operations_state": {
+        "COMPLETED": 538
+      },
+      "operations_termination_reason": {
+        "NONE": 538
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 255,
+            "min": 63,
+            "outside_0_100": 1
+          },
+          "br_charge_state": {
+            "max": 250,
+            "min": 80,
+            "outside_0_100": 1
+          },
+          "tl_charge_state": {
+            "max": 226,
+            "min": 37,
+            "outside_0_100": 1
+          },
+          "tr_charge_state": {
+            "max": 255,
+            "min": 80,
+            "outside_0_100": 6
+          }
+        },
+        "gap_seconds": {
+          "0": 0.56,
+          "0.5": 1.01,
+          "0.9": 1.52,
+          "0.99": 23.279200000000127,
+          "1": 100.02
+        },
+        "greater_than_1s": 8053,
+        "greater_than_5s": 1010,
+        "intervals": 15565,
+        "next_goal_after_recorded": 2,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1748,
+        "Navigating": 13818
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 1,
+        "None": 15546,
+        "ObstacleInTheWay": 19
+      },
+      "removed_robot_rows": 314,
+      "removed_stuck_reason": {
+        "None": 314
+      },
+      "retry_count": {
+        "0": 538
+      },
+      "successful_jobs_with_due_date": 116,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_28_morning": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 78,
+            "min": 58,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 95,
+            "min": 74,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 84,
+            "min": 35,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 94,
+            "min": 74,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.94,
+          "0.9": 1.8089999999999964,
+          "0.99": 22.549799999999994,
+          "1": 98.84
+        },
+        "greater_than_1s": 5312,
+        "greater_than_5s": 1066,
+        "intervals": 15552,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1766,
+        "Navigating": 13785,
+        "Waiting": 2
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 7,
+        "None": 15501,
+        "ObstacleInTheWay": 45
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.006129999999999969,
+        "0.5": 0.004496,
+        "0.9": 0.008248,
+        "0.99": 0.00976052,
+        "1": 0.009926
+      },
+      "events": {
+        "operation_added": 540,
+        "operation_completed": 540,
+        "operation_dispatcher_resumed": 1,
+        "operation_start_denied": 6,
+        "operation_start_requested": 546,
+        "operation_started": 540
+      },
+      "jobs_outcome": {
+        "SUCCESS": 156
+      },
+      "jobs_state": {
+        "COMPLETED": 156
+      },
+      "jobs_termination_reason": {
+        "NONE": 156
+      },
+      "late_successful_jobs": 22,
+      "lateness_seconds": {
+        "0": -150.3,
+        "0.5": -109.725,
+        "0.9": 267.47,
+        "0.99": 558.8340000000001,
+        "1": 574.43
+      },
+      "operations_outcome": {
+        "SUCCESS": 540
+      },
+      "operations_state": {
+        "COMPLETED": 540
+      },
+      "operations_termination_reason": {
+        "NONE": 540
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 244,
+            "min": 58,
+            "outside_0_100": 1
+          },
+          "br_charge_state": {
+            "max": 255,
+            "min": 74,
+            "outside_0_100": 4
+          },
+          "tl_charge_state": {
+            "max": 84,
+            "min": 35,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 255,
+            "min": 74,
+            "outside_0_100": 2
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.94,
+          "0.9": 1.56,
+          "0.99": 22.408999999999924,
+          "1": 98.84
+        },
+        "greater_than_1s": 5092,
+        "greater_than_5s": 1061,
+        "intervals": 15911,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1811,
+        "Navigating": 14099,
+        "Waiting": 2
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 7,
+        "None": 15860,
+        "ObstacleInTheWay": 45
+      },
+      "removed_robot_rows": 359,
+      "removed_stuck_reason": {
+        "None": 359
+      },
+      "retry_count": {
+        "0": 540
+      },
+      "successful_jobs_with_due_date": 116,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_29_evening": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 78,
+            "min": 57,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 98,
+            "min": 73,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 88,
+            "min": 37,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 97,
+            "min": 73,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.56,
+          "0.5": 1.01,
+          "0.9": 1.7,
+          "0.99": 24.183600000000006,
+          "1": 122.99
+        },
+        "greater_than_1s": 8361,
+        "greater_than_5s": 1012,
+        "intervals": 15167,
+        "next_goal_after_recorded": 5,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1673,
+        "Navigating": 13495
+      },
+      "cleaned_stuck_reason": {
+        "None": 15151,
+        "ObstacleInTheWay": 17
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.007912999999999948,
+        "0.5": 0.004586,
+        "0.9": 0.0086759,
+        "0.99": 0.00971315,
+        "1": 0.009961
+      },
+      "events": {
+        "operation_added": 539,
+        "operation_completed": 538,
+        "operation_dispatcher_resumed": 1,
+        "operation_failed": 1,
+        "operation_start_denied": 5,
+        "operation_start_requested": 544,
+        "operation_started": 539
+      },
+      "jobs_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 154
+      },
+      "jobs_state": {
+        "COMPLETED": 155
+      },
+      "jobs_termination_reason": {
+        "NONE": 155
+      },
+      "late_successful_jobs": 20,
+      "lateness_seconds": {
+        "0": -148.62,
+        "0.5": -114.74,
+        "0.9": 223.16400000000073,
+        "0.99": 615.078,
+        "1": 650.84
+      },
+      "operations_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 538
+      },
+      "operations_state": {
+        "COMPLETED": 539
+      },
+      "operations_termination_reason": {
+        "NONE": 538,
+        "TIMEOUT": 1
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 254,
+            "min": 57,
+            "outside_0_100": 1
+          },
+          "br_charge_state": {
+            "max": 254,
+            "min": 73,
+            "outside_0_100": 5
+          },
+          "tl_charge_state": {
+            "max": 88,
+            "min": 37,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 250,
+            "min": 73,
+            "outside_0_100": 1
+          }
+        },
+        "gap_seconds": {
+          "0": 0.56,
+          "0.5": 1.01,
+          "0.9": 1.48,
+          "0.99": 23.914400000000022,
+          "1": 122.99
+        },
+        "greater_than_1s": 8201,
+        "greater_than_5s": 1009,
+        "intervals": 15490,
+        "next_goal_after_recorded": 5,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1711,
+        "Navigating": 13780
+      },
+      "raw_stuck_reason": {
+        "None": 15474,
+        "ObstacleInTheWay": 17
+      },
+      "removed_robot_rows": 323,
+      "removed_stuck_reason": {
+        "None": 323
+      },
+      "retry_count": {
+        "0": 539
+      },
+      "successful_jobs_with_due_date": 115,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_29_morning": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 80,
+            "min": 51,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 100,
+            "min": 65,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 98,
+            "min": 40,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 99,
+            "min": 67,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.93,
+          "0.9": 1.55,
+          "0.99": 23.126000000000023,
+          "1": 120.71
+        },
+        "greater_than_1s": 5304,
+        "greater_than_5s": 955,
+        "intervals": 15181,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1652,
+        "Navigating": 13530
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 3,
+        "None": 15179
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.013577999999999979,
+        "0.5": 0.00435,
+        "0.9": 0.008452,
+        "0.99": 0.009724400000000001,
+        "1": 0.00994
+      },
+      "events": {
+        "operation_added": 541,
+        "operation_completed": 540,
+        "operation_dispatcher_resumed": 1,
+        "operation_start_denied": 3,
+        "operation_start_requested": 544,
+        "operation_started": 541
+      },
+      "jobs_outcome": {
+        "SUCCESS": 155
+      },
+      "jobs_state": {
+        "COMPLETED": 155
+      },
+      "jobs_termination_reason": {
+        "NONE": 155
+      },
+      "late_successful_jobs": 0,
+      "lateness_seconds": {
+        "0": -152.53,
+        "0.5": -123.975,
+        "0.9": -81.27000000000001,
+        "0.99": -63.994,
+        "1": -62.12
+      },
+      "operations_outcome": {
+        "SUCCESS": 541
+      },
+      "operations_state": {
+        "COMPLETED": 541
+      },
+      "operations_termination_reason": {
+        "NONE": 541
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 255,
+            "min": 51,
+            "outside_0_100": 4
+          },
+          "br_charge_state": {
+            "max": 255,
+            "min": 65,
+            "outside_0_100": 2
+          },
+          "tl_charge_state": {
+            "max": 98,
+            "min": 40,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 253,
+            "min": 67,
+            "outside_0_100": 1
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.93,
+          "0.9": 1.4,
+          "0.99": 22.534799999999958,
+          "1": 120.71
+        },
+        "greater_than_1s": 5047,
+        "greater_than_5s": 953,
+        "intervals": 15545,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1684,
+        "Navigating": 13862
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 3,
+        "None": 15543
+      },
+      "removed_robot_rows": 364,
+      "removed_stuck_reason": {
+        "None": 364
+      },
+      "retry_count": {
+        "0": 541
+      },
+      "successful_jobs_with_due_date": 116,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_30_morning": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 75,
+            "min": 55,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 91,
+            "min": 72,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 82,
+            "min": 36,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 91,
+            "min": 72,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.49,
+          "0.5": 0.91,
+          "0.9": 1.8810000000000036,
+          "0.99": 23.340999999999987,
+          "1": 189.99
+        },
+        "greater_than_1s": 5328,
+        "greater_than_5s": 995,
+        "intervals": 14710,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1575,
+        "Initializing": 3,
+        "Navigating": 13121,
+        "Nonautonomous": 10,
+        "Paused": 2
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 9,
+        "None": 14663,
+        "ObstacleInTheWay": 39
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_paused": 2,
+        "operation_dispatcher_resumed": 2,
+        "operation_dispatcher_started": 1,
+        "operation_dispatcher_stopped": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.009870000000000045,
+        "0.5": 0.004196,
+        "0.9": 0.0085504,
+        "0.99": 0.009754239999999999,
+        "1": 0.00989
+      },
+      "events": {
+        "operation_added": 520,
+        "operation_completed": 517,
+        "operation_dispatcher_paused": 2,
+        "operation_dispatcher_resumed": 2,
+        "operation_dispatcher_started": 1,
+        "operation_dispatcher_stopped": 1,
+        "operation_failed": 2,
+        "operation_start_denied": 9,
+        "operation_start_requested": 529,
+        "operation_started": 520
+      },
+      "jobs_outcome": {
+        "FAILURE": 2,
+        "SUCCESS": 146
+      },
+      "jobs_state": {
+        "COMPLETED": 148
+      },
+      "jobs_termination_reason": {
+        "NONE": 148
+      },
+      "late_successful_jobs": 67,
+      "lateness_seconds": {
+        "0": -144.53,
+        "0.5": 197.70499999999998,
+        "0.9": 2305.390000000002,
+        "0.99": 2933.2022,
+        "1": 3020.63
+      },
+      "operations_outcome": {
+        "FAILURE": 2,
+        "SUCCESS": 518
+      },
+      "operations_state": {
+        "COMPLETED": 520
+      },
+      "operations_termination_reason": {
+        "NONE": 518,
+        "TIMEOUT": 2
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 255,
+            "min": 55,
+            "outside_0_100": 3
+          },
+          "br_charge_state": {
+            "max": 255,
+            "min": 72,
+            "outside_0_100": 7
+          },
+          "tl_charge_state": {
+            "max": 255,
+            "min": 36,
+            "outside_0_100": 1
+          },
+          "tr_charge_state": {
+            "max": 255,
+            "min": 72,
+            "outside_0_100": 3
+          }
+        },
+        "gap_seconds": {
+          "0": 0.49,
+          "0.5": 0.91,
+          "0.9": 1.53,
+          "0.99": 22.994099999999978,
+          "1": 189.99
+        },
+        "greater_than_1s": 5122,
+        "greater_than_5s": 994,
+        "intervals": 15052,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1612,
+        "Initializing": 3,
+        "Navigating": 13426,
+        "Nonautonomous": 10,
+        "Paused": 2
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 9,
+        "None": 15005,
+        "ObstacleInTheWay": 39
+      },
+      "removed_robot_rows": 342,
+      "removed_stuck_reason": {
+        "None": 342
+      },
+      "retry_count": {
+        "0": 520
+      },
+      "successful_jobs_with_due_date": 112,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_31_evening": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 77,
+            "min": 56,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 98,
+            "min": 73,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 88,
+            "min": 36,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 97,
+            "min": 73,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.55,
+          "0.5": 1.02,
+          "0.9": 1.49,
+          "0.99": 23.947999999999993,
+          "1": 122.98
+        },
+        "greater_than_1s": 9549,
+        "greater_than_5s": 979,
+        "intervals": 15693,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1543,
+        "Navigating": 14151
+      },
+      "cleaned_stuck_reason": {
+        "None": 15684,
+        "ObstacleInTheWay": 10
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 280
+        },
+        "jobs": {
+          "created_after": 21,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 21
+        },
+        "operations": {
+          "created_after": 70,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 70
+        },
+        "robot_state_raw": {
+          "created_after": 2197
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_resumed": 1
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.0031210000000000404,
+        "0.5": 0.0046675,
+        "0.9": 0.0087175,
+        "0.99": 0.009739349999999997,
+        "1": 0.009943
+      },
+      "events": {
+        "operation_added": 533,
+        "operation_completed": 532,
+        "operation_dispatcher_resumed": 1,
+        "operation_failed": 1,
+        "operation_start_denied": 2,
+        "operation_start_requested": 535,
+        "operation_started": 533
+      },
+      "jobs_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 152
+      },
+      "jobs_state": {
+        "COMPLETED": 153
+      },
+      "jobs_termination_reason": {
+        "NONE": 153
+      },
+      "late_successful_jobs": 20,
+      "lateness_seconds": {
+        "0": -141.65,
+        "0.5": -110.685,
+        "0.9": 285.75800000000004,
+        "0.99": 573.3543000000002,
+        "1": 585.63
+      },
+      "operations_outcome": {
+        "FAILURE": 1,
+        "SUCCESS": 532
+      },
+      "operations_state": {
+        "COMPLETED": 533
+      },
+      "operations_termination_reason": {
+        "NONE": 532,
+        "TIMEOUT": 1
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 253,
+            "min": 56,
+            "outside_0_100": 3
+          },
+          "br_charge_state": {
+            "max": 254,
+            "min": 73,
+            "outside_0_100": 1
+          },
+          "tl_charge_state": {
+            "max": 255,
+            "min": 36,
+            "outside_0_100": 2
+          },
+          "tr_charge_state": {
+            "max": 254,
+            "min": 73,
+            "outside_0_100": 1
+          }
+        },
+        "gap_seconds": {
+          "0": 0.55,
+          "0.5": 1.02,
+          "0.9": 1.42,
+          "0.99": 23.721999999999827,
+          "1": 122.98
+        },
+        "greater_than_1s": 9426,
+        "greater_than_5s": 978,
+        "intervals": 15930,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1551,
+        "Navigating": 14380
+      },
+      "raw_stuck_reason": {
+        "None": 15921,
+        "ObstacleInTheWay": 10
+      },
+      "removed_robot_rows": 237,
+      "removed_stuck_reason": {
+        "None": 237
+      },
+      "retry_count": {
+        "0": 533
+      },
+      "successful_jobs_with_due_date": 114,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    },
+    "2026_07_31_morning": {
+      "cleaned_changed_rows": 0,
+      "cleaned_missing_raw_ids": 0,
+      "cleaned_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 78,
+            "min": 49,
+            "outside_0_100": 0
+          },
+          "br_charge_state": {
+            "max": 99,
+            "min": 65,
+            "outside_0_100": 0
+          },
+          "tl_charge_state": {
+            "max": 98,
+            "min": 39,
+            "outside_0_100": 0
+          },
+          "tr_charge_state": {
+            "max": 98,
+            "min": 65,
+            "outside_0_100": 0
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.95,
+          "0.9": 1.5899999999999999,
+          "0.99": 20.287000000000006,
+          "1": 127.1
+        },
+        "greater_than_1s": 6018,
+        "greater_than_5s": 954,
+        "intervals": 15634,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "cleaned_states": {
+        "Idle": 1561,
+        "Navigating": 14074
+      },
+      "cleaned_stuck_reason": {
+        "GoalObstructed": 9,
+        "None": 15618,
+        "ObstacleInTheWay": 8
+      },
+      "cutoff": {
+        "dispatch_events": {
+          "created_after": 0
+        },
+        "jobs": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "operations": {
+          "created_after": 0,
+          "created_by_cutoff_finished_after": 0,
+          "finish_after": 0
+        },
+        "robot_state_raw": {
+          "created_after": 0
+        }
+      },
+      "dependency_cycle_or_downstream_nodes": 0,
+      "dispatcher_null_operation_ids": {
+        "operation_dispatcher_paused": 1,
+        "operation_dispatcher_resumed": 2
+      },
+      "embedded_lifecycle_time_minus_event_seconds": {
+        "0": -0.007537000000000016,
+        "0.5": 0.004661500000000001,
+        "0.9": 0.008535,
+        "0.99": 0.009687,
+        "1": 0.009885
+      },
+      "events": {
+        "operation_added": 533,
+        "operation_completed": 530,
+        "operation_dispatcher_paused": 1,
+        "operation_dispatcher_resumed": 2,
+        "operation_failed": 3,
+        "operation_start_denied": 7,
+        "operation_start_requested": 540,
+        "operation_started": 533
+      },
+      "jobs_outcome": {
+        "FAILURE": 3,
+        "SUCCESS": 149
+      },
+      "jobs_state": {
+        "COMPLETED": 152
+      },
+      "jobs_termination_reason": {
+        "NONE": 152
+      },
+      "late_successful_jobs": 9,
+      "lateness_seconds": {
+        "0": -149.94,
+        "0.5": -108.935,
+        "0.9": -25.815999999999995,
+        "0.99": 260.22120000000007,
+        "1": 376.68
+      },
+      "operations_outcome": {
+        "FAILURE": 3,
+        "SUCCESS": 530
+      },
+      "operations_state": {
+        "COMPLETED": 533
+      },
+      "operations_termination_reason": {
+        "NONE": 530,
+        "TIMEOUT": 3
+      },
+      "raw_sampling": {
+        "charge_range": {
+          "bl_charge_state": {
+            "max": 255,
+            "min": 49,
+            "outside_0_100": 1
+          },
+          "br_charge_state": {
+            "max": 254,
+            "min": 65,
+            "outside_0_100": 3
+          },
+          "tl_charge_state": {
+            "max": 253,
+            "min": 39,
+            "outside_0_100": 2
+          },
+          "tr_charge_state": {
+            "max": 253,
+            "min": 65,
+            "outside_0_100": 1
+          }
+        },
+        "gap_seconds": {
+          "0": 0.5,
+          "0.5": 0.94,
+          "0.9": 1.47,
+          "0.99": 20.126500000000032,
+          "1": 127.1
+        },
+        "greater_than_1s": 5869,
+        "greater_than_5s": 954,
+        "intervals": 15948,
+        "next_goal_after_recorded": 0,
+        "nonpositive": 0,
+        "uptime_decreases": 0
+      },
+      "raw_states": {
+        "Idle": 1580,
+        "Navigating": 14369
+      },
+      "raw_stuck_reason": {
+        "GoalObstructed": 9,
+        "None": 15932,
+        "ObstacleInTheWay": 8
+      },
+      "removed_robot_rows": 314,
+      "removed_stuck_reason": {
+        "None": 314
+      },
+      "retry_count": {
+        "0": 533
+      },
+      "successful_jobs_with_due_date": 112,
+      "time_checks": {
+        "jobs": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        },
+        "operations": {
+          "completed_missing_finish": 0,
+          "finish_before_start": 0,
+          "start_before_created": 0
+        }
+      }
+    }
+  },
+  "totals": {
+    "dispatch_events": 19352,
+    "jobs": 1382,
+    "kits": 88,
+    "operations": 4815,
+    "qa": 200,
+    "robot_state_cleaned": 137427,
+    "robot_state_raw": 140386
+  }
+}

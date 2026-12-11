@@ -1,0 +1,501 @@
+shift,table,name,level,message,status_count,observation_count
+2026_07_27_evening,raw,/Devices/Camera,Warning,Frequency too high.,284,284
+2026_07_27_evening,raw,/Devices,Warning,Warning,303,303
+2026_07_27_evening,raw,/Network/MQTT client,Error,Disconnected,1,1
+2026_07_27_evening,raw,/Network,Error,Error,1,1
+2026_07_27_evening,raw,/Devices/Camera,Warning,Frequency too low.,19,19
+2026_07_27_evening,raw,/Wheels/BL,Warning,Lidar: Calibrating,6,6
+2026_07_27_evening,raw,/Wheels,Warning,Warning,84,84
+2026_07_27_evening,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,11,11
+2026_07_27_evening,raw,/Wheels/FL,Error,Lidar: Calibrating,6,6
+2026_07_27_evening,raw,/Wheels,Error,Error,8,8
+2026_07_27_evening,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,12,12
+2026_07_27_evening,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_evening,raw,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",2,2
+2026_07_27_evening,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,12,12
+2026_07_27_evening,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_27_evening,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,11,11
+2026_07_27_evening,raw,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_27_evening,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,18,18
+2026_07_27_evening,raw,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_27_evening,raw,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",13,13
+2026_07_27_evening,raw,/Navigation,Warning,Warning,13,13
+2026_07_27_evening,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,3,3
+2026_07_27_evening,raw,/Navigation,Error,Error,3,3
+2026_07_27_evening,raw,/Wheels/BR,Warning,Lidar: Calibrating,2,2
+2026_07_27_evening,raw,/Wheels/BR,Error,Lidar: Calibrating,2,2
+2026_07_27_evening,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_evening,raw,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_27_evening,cleaned,/Devices/Camera,Warning,Frequency too high.,279,279
+2026_07_27_evening,cleaned,/Devices,Warning,Warning,298,298
+2026_07_27_evening,cleaned,/Network/MQTT client,Error,Disconnected,1,1
+2026_07_27_evening,cleaned,/Network,Error,Error,1,1
+2026_07_27_evening,cleaned,/Devices/Camera,Warning,Frequency too low.,19,19
+2026_07_27_evening,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,6,6
+2026_07_27_evening,cleaned,/Wheels,Warning,Warning,83,83
+2026_07_27_evening,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,11,11
+2026_07_27_evening,cleaned,/Wheels/FL,Error,Lidar: Calibrating,6,6
+2026_07_27_evening,cleaned,/Wheels,Error,Error,8,8
+2026_07_27_evening,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,12,12
+2026_07_27_evening,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_evening,cleaned,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",2,2
+2026_07_27_evening,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,12,12
+2026_07_27_evening,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_27_evening,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,11,11
+2026_07_27_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,7,7
+2026_07_27_evening,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,18,18
+2026_07_27_evening,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_27_evening,cleaned,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",13,13
+2026_07_27_evening,cleaned,/Navigation,Warning,Warning,13,13
+2026_07_27_evening,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,3,3
+2026_07_27_evening,cleaned,/Navigation,Error,Error,3,3
+2026_07_27_evening,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,2,2
+2026_07_27_evening,cleaned,/Wheels/BR,Error,Lidar: Calibrating,2,2
+2026_07_27_evening,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_27_morning,raw,/Devices/Camera,Warning,Frequency too low.,27,27
+2026_07_27_morning,raw,/Devices,Warning,Warning,303,303
+2026_07_27_morning,raw,/Devices/Camera,Warning,Frequency too high.,273,273
+2026_07_27_morning,raw,/Wheels/BL,Warning,Lidar: Calibrating,12,12
+2026_07_27_morning,raw,/Wheels,Warning,Warning,97,97
+2026_07_27_morning,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,20,20
+2026_07_27_morning,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,17,17
+2026_07_27_morning,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,10,10
+2026_07_27_morning,raw,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_27_morning,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,16,16
+2026_07_27_morning,raw,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_27_morning,raw,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_27_morning,raw,/Wheels,Error,Error,9,9
+2026_07_27_morning,raw,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_27_morning,raw,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_27_morning,raw,/Wheels/BR,Error,Lidar: Calibrating,4,4
+2026_07_27_morning,raw,/Devices/Joystick,Warning,,3,3
+2026_07_27_morning,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_morning,raw,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_27_morning,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_27_morning,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_27_morning,raw,/Wheels/FL,Warning,Low frequency: Tacho,1,1
+2026_07_27_morning,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,5,5
+2026_07_27_morning,raw,/Navigation,Error,Error,5,5
+2026_07_27_morning,cleaned,/Devices/Camera,Warning,Frequency too low.,27,27
+2026_07_27_morning,cleaned,/Devices,Warning,Warning,298,298
+2026_07_27_morning,cleaned,/Devices/Camera,Warning,Frequency too high.,268,268
+2026_07_27_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,12,12
+2026_07_27_morning,cleaned,/Wheels,Warning,Warning,97,97
+2026_07_27_morning,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,20,20
+2026_07_27_morning,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,17,17
+2026_07_27_morning,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,10,10
+2026_07_27_morning,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_27_morning,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,16,16
+2026_07_27_morning,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_27_morning,cleaned,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_27_morning,cleaned,/Wheels,Error,Error,9,9
+2026_07_27_morning,cleaned,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_27_morning,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_27_morning,cleaned,/Wheels/BR,Error,Lidar: Calibrating,4,4
+2026_07_27_morning,cleaned,/Devices/Joystick,Warning,,3,3
+2026_07_27_morning,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_27_morning,cleaned,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_27_morning,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_27_morning,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_27_morning,cleaned,/Wheels/FL,Warning,Low frequency: Tacho,1,1
+2026_07_27_morning,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,5,5
+2026_07_27_morning,cleaned,/Navigation,Error,Error,5,5
+2026_07_28_evening,raw,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_28_evening,raw,/Wheels,Error,Error,10,10
+2026_07_28_evening,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,25,25
+2026_07_28_evening,raw,/Wheels,Warning,Warning,103,103
+2026_07_28_evening,raw,/Devices/Camera,Warning,Frequency too high.,107,107
+2026_07_28_evening,raw,/Devices,Warning,Warning,119,119
+2026_07_28_evening,raw,/Wheels/BL,Warning,Lidar: Calibrating,11,11
+2026_07_28_evening,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,19,19
+2026_07_28_evening,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_28_evening,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,11,11
+2026_07_28_evening,raw,/Localization/Perception,Warning,Restarting localization system. ,1,1
+2026_07_28_evening,raw,/Localization,Warning,Warning,1,1
+2026_07_28_evening,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,9,9
+2026_07_28_evening,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,raw,/Wheels/FR,Warning,Lidar: Calibrating,12,12
+2026_07_28_evening,raw,/Devices/Camera,Warning,Frequency too low.,12,12
+2026_07_28_evening,raw,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_28_evening,raw,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_28_evening,raw,/Wheels/BR,Warning,Lidar: Calibrating,1,1
+2026_07_28_evening,raw,/Wheels/BR,Error,Lidar: Calibrating,1,1
+2026_07_28_evening,raw,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_28_evening,raw,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_28_evening,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,6,6
+2026_07_28_evening,raw,/Navigation,Error,Error,6,6
+2026_07_28_evening,raw,/Wheels/FL,Error,Lidar: Waiting for scans,1,1
+2026_07_28_evening,raw,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_28_evening,raw,/Wheels/BR,Error,Lidar: Waiting for scans,2,2
+2026_07_28_evening,cleaned,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_28_evening,cleaned,/Wheels,Error,Error,10,10
+2026_07_28_evening,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,25,25
+2026_07_28_evening,cleaned,/Wheels,Warning,Warning,101,101
+2026_07_28_evening,cleaned,/Devices/Camera,Warning,Frequency too high.,102,102
+2026_07_28_evening,cleaned,/Devices,Warning,Warning,114,114
+2026_07_28_evening,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,11,11
+2026_07_28_evening,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,18,18
+2026_07_28_evening,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_28_evening,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,11,11
+2026_07_28_evening,cleaned,/Localization/Perception,Warning,Restarting localization system. ,1,1
+2026_07_28_evening,cleaned,/Localization,Warning,Warning,1,1
+2026_07_28_evening,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,9,9
+2026_07_28_evening,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,11,11
+2026_07_28_evening,cleaned,/Devices/Camera,Warning,Frequency too low.,12,12
+2026_07_28_evening,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_28_evening,cleaned,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_28_evening,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,1,1
+2026_07_28_evening,cleaned,/Wheels/BR,Error,Lidar: Calibrating,1,1
+2026_07_28_evening,cleaned,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_28_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_28_evening,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,6,6
+2026_07_28_evening,cleaned,/Navigation,Error,Error,6,6
+2026_07_28_evening,cleaned,/Wheels/FL,Error,Lidar: Waiting for scans,1,1
+2026_07_28_evening,cleaned,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_28_evening,cleaned,/Wheels/BR,Error,Lidar: Waiting for scans,2,2
+2026_07_28_morning,raw,/Wheels/BL,Warning,Lidar: Calibrating,17,17
+2026_07_28_morning,raw,/Wheels,Warning,Warning,124,124
+2026_07_28_morning,raw,/Wheels/BL,Warning,Lidar: Calibration failed,5,5
+2026_07_28_morning,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,24,24
+2026_07_28_morning,raw,/Wheels/FL,Warning,Lidar: Calibrating,5,5
+2026_07_28_morning,raw,/Wheels/FL,Error,Lidar: Calibrating,7,7
+2026_07_28_morning,raw,/Wheels,Error,Error,14,14
+2026_07_28_morning,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,19,19
+2026_07_28_morning,raw,/Wheels/BR,Error,Lidar: Waiting for scans,2,2
+2026_07_28_morning,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,15,15
+2026_07_28_morning,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,15,15
+2026_07_28_morning,raw,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_28_morning,raw,/Localization/Perception,Warning,Restarting localization system. ,1,1
+2026_07_28_morning,raw,/Localization,Warning,Warning,1,1
+2026_07_28_morning,raw,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_28_morning,raw,/Wheels/BR,Error,Lidar: Calibrating,4,4
+2026_07_28_morning,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_morning,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,12,12
+2026_07_28_morning,raw,/Network/Reserve node,Error,Server Error: 14,1,1
+2026_07_28_morning,raw,/Network,Error,Error,1,1
+2026_07_28_morning,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_28_morning,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_28_morning,raw,/System/Clock,Error,Not synchronized,26,26
+2026_07_28_morning,raw,/System,Error,Error,26,26
+2026_07_28_morning,raw,/Devices/Camera,Warning,Frequency too high.,119,119
+2026_07_28_morning,raw,/Devices,Warning,Warning,133,133
+2026_07_28_morning,raw,/Devices/Camera,Warning,Frequency too low.,13,13
+2026_07_28_morning,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,7,7
+2026_07_28_morning,raw,/Navigation,Error,Error,7,7
+2026_07_28_morning,raw,/Wheels/BL,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,raw,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,raw,/Wheels/FL,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,raw,/Wheels/FR,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,raw,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_28_morning,raw,/Devices/Joystick,Warning,,1,1
+2026_07_28_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,17,17
+2026_07_28_morning,cleaned,/Wheels,Warning,Warning,123,123
+2026_07_28_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibration failed,5,5
+2026_07_28_morning,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,24,24
+2026_07_28_morning,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,4,4
+2026_07_28_morning,cleaned,/Wheels/FL,Error,Lidar: Calibrating,7,7
+2026_07_28_morning,cleaned,/Wheels,Error,Error,13,13
+2026_07_28_morning,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,19,19
+2026_07_28_morning,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,15,15
+2026_07_28_morning,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,15,15
+2026_07_28_morning,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_28_morning,cleaned,/Localization/Perception,Warning,Restarting localization system. ,1,1
+2026_07_28_morning,cleaned,/Localization,Warning,Warning,1,1
+2026_07_28_morning,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_28_morning,cleaned,/Wheels/BR,Error,Lidar: Calibrating,4,4
+2026_07_28_morning,cleaned,/Wheels/BR,Error,Lidar: Waiting for scans,1,1
+2026_07_28_morning,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_28_morning,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,12,12
+2026_07_28_morning,cleaned,/Network/Reserve node,Error,Server Error: 14,1,1
+2026_07_28_morning,cleaned,/Network,Error,Error,1,1
+2026_07_28_morning,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_28_morning,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,6,6
+2026_07_28_morning,cleaned,/System/Clock,Error,Not synchronized,26,26
+2026_07_28_morning,cleaned,/System,Error,Error,26,26
+2026_07_28_morning,cleaned,/Devices/Camera,Warning,Frequency too high.,116,116
+2026_07_28_morning,cleaned,/Devices,Warning,Warning,130,130
+2026_07_28_morning,cleaned,/Devices/Camera,Warning,Frequency too low.,13,13
+2026_07_28_morning,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,7,7
+2026_07_28_morning,cleaned,/Navigation,Error,Error,7,7
+2026_07_28_morning,cleaned,/Wheels/BL,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,cleaned,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,cleaned,/Wheels/FL,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,cleaned,/Wheels/FR,Error,Power Input: Not Charging.,1,1
+2026_07_28_morning,cleaned,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_28_morning,cleaned,/Devices/Joystick,Warning,,1,1
+2026_07_29_evening,raw,/Wheels/BL,Stale,Missing data,1,1
+2026_07_29_evening,raw,/Wheels,Error,Error,20,20
+2026_07_29_evening,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,20,20
+2026_07_29_evening,raw,/Wheels,Warning,Warning,119,119
+2026_07_29_evening,raw,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_29_evening,raw,/Wheels/BR,Error,Lidar: Calibrating,6,6
+2026_07_29_evening,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,16,16
+2026_07_29_evening,raw,/Wheels/FL,Error,Lidar: Waiting for scans,1,1
+2026_07_29_evening,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,18,18
+2026_07_29_evening,raw,/Wheels/FR,Warning,Lidar: Calibrating,13,13
+2026_07_29_evening,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,27,27
+2026_07_29_evening,raw,/Devices/Camera,Warning,Frequency too high.,165,165
+2026_07_29_evening,raw,/Devices,Warning,Warning,186,186
+2026_07_29_evening,raw,/Devices/Camera,Warning,Frequency too low.,20,20
+2026_07_29_evening,raw,/Wheels/BL,Warning,Lidar: Calibrating,11,11
+2026_07_29_evening,raw,/Wheels/FL,Error,Lidar: Calibrating,8,8
+2026_07_29_evening,raw,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",11,11
+2026_07_29_evening,raw,/Navigation,Warning,Warning,11,11
+2026_07_29_evening,raw,/Wheels/FL,Error,Lidar: Calibration failed,2,2
+2026_07_29_evening,raw,/Wheels/FL,Warning,Lidar: Calibrating,4,4
+2026_07_29_evening,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_29_evening,raw,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,7,7
+2026_07_29_evening,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_29_evening,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,9,9
+2026_07_29_evening,raw,/Wheels/FL,Error,"Lidar: Calibrating, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,raw,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,raw,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%.,5700,5700
+2026_07_29_evening,raw,/Localization,Warning,Warning,5700,5700
+2026_07_29_evening,raw,/Wheels/BR,Error,Lidar: Waiting for scans,1,1
+2026_07_29_evening,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,4,4
+2026_07_29_evening,raw,/Navigation,Error,Error,4,4
+2026_07_29_evening,raw,/Devices/Joystick,Warning,,1,1
+2026_07_29_evening,cleaned,/Wheels/BL,Stale,Missing data,1,1
+2026_07_29_evening,cleaned,/Wheels,Error,Error,19,19
+2026_07_29_evening,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,20,20
+2026_07_29_evening,cleaned,/Wheels,Warning,Warning,117,117
+2026_07_29_evening,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,4,4
+2026_07_29_evening,cleaned,/Wheels/BR,Error,Lidar: Calibrating,5,5
+2026_07_29_evening,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,16,16
+2026_07_29_evening,cleaned,/Wheels/FL,Error,Lidar: Waiting for scans,1,1
+2026_07_29_evening,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,18,18
+2026_07_29_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,13,13
+2026_07_29_evening,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,25,25
+2026_07_29_evening,cleaned,/Devices/Camera,Warning,Frequency too high.,161,161
+2026_07_29_evening,cleaned,/Devices,Warning,Warning,182,182
+2026_07_29_evening,cleaned,/Devices/Camera,Warning,Frequency too low.,20,20
+2026_07_29_evening,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,11,11
+2026_07_29_evening,cleaned,/Wheels/FL,Error,Lidar: Calibrating,8,8
+2026_07_29_evening,cleaned,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",11,11
+2026_07_29_evening,cleaned,/Navigation,Warning,Warning,11,11
+2026_07_29_evening,cleaned,/Wheels/FL,Error,Lidar: Calibration failed,2,2
+2026_07_29_evening,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,4,4
+2026_07_29_evening,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_29_evening,cleaned,/Wheels/BR,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,7,7
+2026_07_29_evening,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,10,10
+2026_07_29_evening,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,9,9
+2026_07_29_evening,cleaned,/Wheels/FL,Error,"Lidar: Calibrating, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,cleaned,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_29_evening,cleaned,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%.,5570,5570
+2026_07_29_evening,cleaned,/Localization,Warning,Warning,5570,5570
+2026_07_29_evening,cleaned,/Wheels/BR,Error,Lidar: Waiting for scans,1,1
+2026_07_29_evening,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,4,4
+2026_07_29_evening,cleaned,/Navigation,Error,Error,4,4
+2026_07_29_evening,cleaned,/Devices/Joystick,Warning,,1,1
+2026_07_29_morning,raw,/Wheels/BL,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,raw,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,raw,/Wheels/FL,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,raw,/Wheels,Error,Error,17,17
+2026_07_29_morning,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,17,17
+2026_07_29_morning,raw,/Wheels,Warning,Warning,77,77
+2026_07_29_morning,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,13,13
+2026_07_29_morning,raw,/Wheels/BR,Error,Lidar: Calibrating,2,2
+2026_07_29_morning,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,19,19
+2026_07_29_morning,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,11,11
+2026_07_29_morning,raw,/Wheels/FL,Error,Lidar: Calibration failed,2,2
+2026_07_29_morning,raw,/Wheels/BR,Error,Lidar: Waiting for scans,5,5
+2026_07_29_morning,raw,/Wheels/FR,Warning,Lidar: Calibrating,11,11
+2026_07_29_morning,raw,/Wheels/BL,Warning,Lidar: Calibrating,12,12
+2026_07_29_morning,raw,/Wheels/FL,Warning,Lidar: Calibrating,4,4
+2026_07_29_morning,raw,/Wheels/FL,Error,Lidar: Calibrating,7,7
+2026_07_29_morning,raw,/Devices/Camera,Warning,Frequency too low.,21,21
+2026_07_29_morning,raw,/Devices,Warning,Warning,163,163
+2026_07_29_morning,raw,/Devices/Camera,Warning,Frequency too high.,141,141
+2026_07_29_morning,raw,/Devices/Joystick,Warning,,1,1
+2026_07_29_morning,cleaned,/Wheels/BL,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,cleaned,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,cleaned,/Wheels/FL,Error,Power Input: Not Charging.,1,1
+2026_07_29_morning,cleaned,/Wheels,Error,Error,17,17
+2026_07_29_morning,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,17,17
+2026_07_29_morning,cleaned,/Wheels,Warning,Warning,76,76
+2026_07_29_morning,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,13,13
+2026_07_29_morning,cleaned,/Wheels/BR,Error,Lidar: Calibrating,2,2
+2026_07_29_morning,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,19,19
+2026_07_29_morning,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,11,11
+2026_07_29_morning,cleaned,/Wheels/FL,Error,Lidar: Calibration failed,2,2
+2026_07_29_morning,cleaned,/Wheels/BR,Error,Lidar: Waiting for scans,5,5
+2026_07_29_morning,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,11,11
+2026_07_29_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,11,11
+2026_07_29_morning,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,4,4
+2026_07_29_morning,cleaned,/Wheels/FL,Error,Lidar: Calibrating,7,7
+2026_07_29_morning,cleaned,/Devices/Camera,Warning,Frequency too low.,21,21
+2026_07_29_morning,cleaned,/Devices,Warning,Warning,162,162
+2026_07_29_morning,cleaned,/Devices/Camera,Warning,Frequency too high.,140,140
+2026_07_29_morning,cleaned,/Devices/Joystick,Warning,,1,1
+2026_07_30_morning,raw,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%.,395,395
+2026_07_30_morning,raw,/Localization,Warning,Warning,489,489
+2026_07_30_morning,raw,/Wheels/BL,Error,Power Input: Not Charging.,3,3
+2026_07_30_morning,raw,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_30_morning,raw,/Wheels/FL,Error,Power Input: Not Charging.,2,2
+2026_07_30_morning,raw,/Wheels,Error,Error,12,12
+2026_07_30_morning,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,5,5
+2026_07_30_morning,raw,/Navigation,Error,Error,5,5
+2026_07_30_morning,raw,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%. Restarting localization system. ,1,1
+2026_07_30_morning,raw,/Localization/Perception,Warning,Restarting localization system. ,3,3
+2026_07_30_morning,raw,/Localization/Perception,Warning,Drive to localize: 0%. ,84,84
+2026_07_30_morning,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,19,19
+2026_07_30_morning,raw,/Wheels,Warning,Warning,91,91
+2026_07_30_morning,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,16,16
+2026_07_30_morning,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,17,17
+2026_07_30_morning,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,15,15
+2026_07_30_morning,raw,/Localization/Perception,Warning,New OOB calibration is recommended for improved performance.,6,6
+2026_07_30_morning,raw,/Wheels/BL,Warning,Lidar: Calibrating,8,8
+2026_07_30_morning,raw,/Wheels/FL,Error,Lidar: Calibrating,6,6
+2026_07_30_morning,raw,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_30_morning,raw,/Devices/Joystick,Warning,,3,3
+2026_07_30_morning,raw,/Devices,Warning,Warning,44,44
+2026_07_30_morning,raw,/Wheels/FL,Warning,Lidar: Calibrating,5,5
+2026_07_30_morning,raw,/Wheels/BR,Warning,Lidar: Calibrating,3,3
+2026_07_30_morning,raw,/Wheels/BR,Error,Lidar: Calibrating,3,3
+2026_07_30_morning,raw,/Devices/Camera,Warning,Frequency too high.,41,41
+2026_07_30_morning,cleaned,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%.,385,385
+2026_07_30_morning,cleaned,/Localization,Warning,Warning,478,478
+2026_07_30_morning,cleaned,/Wheels/BL,Error,Power Input: Not Charging.,3,3
+2026_07_30_morning,cleaned,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_30_morning,cleaned,/Wheels/FL,Error,Power Input: Not Charging.,2,2
+2026_07_30_morning,cleaned,/Wheels,Error,Error,12,12
+2026_07_30_morning,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,5,5
+2026_07_30_morning,cleaned,/Navigation,Error,Error,5,5
+2026_07_30_morning,cleaned,/Localization/Perception,Warning,SSD usage above 80%. RGo will stop at 90%. Restarting localization system. ,1,1
+2026_07_30_morning,cleaned,/Localization/Perception,Warning,Restarting localization system. ,3,3
+2026_07_30_morning,cleaned,/Localization/Perception,Warning,Drive to localize: 0%. ,83,83
+2026_07_30_morning,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,19,19
+2026_07_30_morning,cleaned,/Wheels,Warning,Warning,89,89
+2026_07_30_morning,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,14,14
+2026_07_30_morning,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,17,17
+2026_07_30_morning,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,15,15
+2026_07_30_morning,cleaned,/Localization/Perception,Warning,New OOB calibration is recommended for improved performance.,6,6
+2026_07_30_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,8,8
+2026_07_30_morning,cleaned,/Wheels/FL,Error,Lidar: Calibrating,6,6
+2026_07_30_morning,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,8,8
+2026_07_30_morning,cleaned,/Devices/Joystick,Warning,,3,3
+2026_07_30_morning,cleaned,/Devices,Warning,Warning,42,42
+2026_07_30_morning,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,5,5
+2026_07_30_morning,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,3,3
+2026_07_30_morning,cleaned,/Wheels/BR,Error,Lidar: Calibrating,3,3
+2026_07_30_morning,cleaned,/Devices/Camera,Warning,Frequency too high.,39,39
+2026_07_31_evening,raw,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_31_evening,raw,/Wheels,Error,Error,21,21
+2026_07_31_evening,raw,/Devices/Camera,Warning,Frequency too high.,488,488
+2026_07_31_evening,raw,/Devices,Warning,Warning,532,532
+2026_07_31_evening,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,16,16
+2026_07_31_evening,raw,/Wheels,Warning,Warning,90,90
+2026_07_31_evening,raw,/Wheels/BR,Error,Lidar: Calibrating,6,6
+2026_07_31_evening,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,15,15
+2026_07_31_evening,raw,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_31_evening,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_31_evening,raw,/Wheels/FR,Warning,Lidar: Calibrating,12,12
+2026_07_31_evening,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,17,17
+2026_07_31_evening,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,raw,/Devices/Joystick,Warning,,3,3
+2026_07_31_evening,raw,/Wheels/BL,Warning,Lidar: Calibrating,9,9
+2026_07_31_evening,raw,/Wheels/BR,Error,Lidar: Calibration failed,6,6
+2026_07_31_evening,raw,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",9,9
+2026_07_31_evening,raw,/Navigation,Warning,Warning,9,9
+2026_07_31_evening,raw,/Devices/Camera,Warning,Frequency too low.,41,41
+2026_07_31_evening,raw,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_31_evening,raw,/Wheels/BR,Warning,Lidar: Calibrating,2,2
+2026_07_31_evening,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,4,4
+2026_07_31_evening,raw,/Navigation,Error,Error,4,4
+2026_07_31_evening,raw,/Wheels/FL,Error,Lidar: Waiting for scans,2,2
+2026_07_31_evening,raw,/Wheels/BR,Error,Lidar: Waiting for scans,2,2
+2026_07_31_evening,raw,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_31_evening,cleaned,/Wheels/BR,Error,Power Input: Not Charging.,1,1
+2026_07_31_evening,cleaned,/Wheels,Error,Error,21,21
+2026_07_31_evening,cleaned,/Devices/Camera,Warning,Frequency too high.,481,481
+2026_07_31_evening,cleaned,/Devices,Warning,Warning,525,525
+2026_07_31_evening,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,16,16
+2026_07_31_evening,cleaned,/Wheels,Warning,Warning,89,89
+2026_07_31_evening,cleaned,/Wheels/BR,Error,Lidar: Calibrating,6,6
+2026_07_31_evening,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,15,15
+2026_07_31_evening,cleaned,/Wheels/FL,Error,Lidar: Calibrating,4,4
+2026_07_31_evening,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_31_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,12,12
+2026_07_31_evening,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,17,17
+2026_07_31_evening,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_evening,cleaned,/Devices/Joystick,Warning,,3,3
+2026_07_31_evening,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,8,8
+2026_07_31_evening,cleaned,/Wheels/BR,Error,Lidar: Calibration failed,6,6
+2026_07_31_evening,cleaned,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",9,9
+2026_07_31_evening,cleaned,/Navigation,Warning,Warning,9,9
+2026_07_31_evening,cleaned,/Devices/Camera,Warning,Frequency too low.,41,41
+2026_07_31_evening,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,3,3
+2026_07_31_evening,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,2,2
+2026_07_31_evening,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,4,4
+2026_07_31_evening,cleaned,/Navigation,Error,Error,4,4
+2026_07_31_evening,cleaned,/Wheels/FL,Error,Lidar: Waiting for scans,2,2
+2026_07_31_evening,cleaned,/Wheels/BR,Error,Lidar: Waiting for scans,2,2
+2026_07_31_evening,cleaned,/Wheels/FR,Warning,Lidar: Calibration failed,2,2
+2026_07_31_morning,raw,/Devices/Joystick,Warning,,4,4
+2026_07_31_morning,raw,/Devices,Warning,Warning,336,336
+2026_07_31_morning,raw,/Devices/Camera,Warning,Frequency too high.,317,317
+2026_07_31_morning,raw,/Wheels/BL,Warning,Lidar: Waiting for scans,15,15
+2026_07_31_morning,raw,/Wheels,Warning,Warning,73,73
+2026_07_31_morning,raw,/Wheels/BR,Warning,Lidar: Calibrating,5,5
+2026_07_31_morning,raw,/Wheels/BR,Error,Lidar: Calibrating,6,6
+2026_07_31_morning,raw,/Wheels,Error,Error,10,10
+2026_07_31_morning,raw,/Wheels/BR,Warning,Lidar: Waiting for scans,16,16
+2026_07_31_morning,raw,/Wheels/FL,Error,Lidar: Calibrating,3,3
+2026_07_31_morning,raw,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_31_morning,raw,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,raw,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,raw,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_31_morning,raw,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,raw,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_morning,raw,/Wheels/FR,Warning,Lidar: Waiting for scans,8,8
+2026_07_31_morning,raw,/Wheels/BL,Warning,Lidar: Calibrating,6,6
+2026_07_31_morning,raw,/Wheels/FL,Warning,Lidar: Calibrating,2,2
+2026_07_31_morning,raw,/Devices/Camera,Warning,Frequency too low.,15,15
+2026_07_31_morning,raw,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",23,23
+2026_07_31_morning,raw,/Navigation,Warning,Warning,23,23
+2026_07_31_morning,raw,/Wheels/FR,Warning,Lidar: Calibrating,2,2
+2026_07_31_morning,raw,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_31_morning,raw,/Navigation/Robot Stuck,Error,: Goal is obstructed. Remove obstacle from goal location.,6,6
+2026_07_31_morning,raw,/Navigation,Error,Error,9,9
+2026_07_31_morning,raw,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,3,3
+2026_07_31_morning,cleaned,/Devices/Joystick,Warning,,4,4
+2026_07_31_morning,cleaned,/Devices,Warning,Warning,330,330
+2026_07_31_morning,cleaned,/Devices/Camera,Warning,Frequency too high.,311,311
+2026_07_31_morning,cleaned,/Wheels/BL,Warning,Lidar: Waiting for scans,15,15
+2026_07_31_morning,cleaned,/Wheels,Warning,Warning,73,73
+2026_07_31_morning,cleaned,/Wheels/BR,Warning,Lidar: Calibrating,5,5
+2026_07_31_morning,cleaned,/Wheels/BR,Error,Lidar: Calibrating,6,6
+2026_07_31_morning,cleaned,/Wheels,Error,Error,10,10
+2026_07_31_morning,cleaned,/Wheels/BR,Warning,Lidar: Waiting for scans,16,16
+2026_07_31_morning,cleaned,/Wheels/FL,Error,Lidar: Calibrating,3,3
+2026_07_31_morning,cleaned,/Wheels/FL,Warning,Lidar: Waiting for scans,14,14
+2026_07_31_morning,cleaned,/Wheels/BL,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,cleaned,/Wheels/BR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,cleaned,/Wheels/FL,Warning,"Lidar: Waiting for scans, Mecanum: RPM feedback mismatch",1,1
+2026_07_31_morning,cleaned,/Wheels/FR,Warning,Mecanum: RPM feedback mismatch,5,5
+2026_07_31_morning,cleaned,/Wheels/FL,Warning,Mecanum: RPM feedback mismatch,4,4
+2026_07_31_morning,cleaned,/Wheels/FR,Warning,Lidar: Waiting for scans,8,8
+2026_07_31_morning,cleaned,/Wheels/BL,Warning,Lidar: Calibrating,6,6
+2026_07_31_morning,cleaned,/Wheels/FL,Warning,Lidar: Calibrating,2,2
+2026_07_31_morning,cleaned,/Devices/Camera,Warning,Frequency too low.,15,15
+2026_07_31_morning,cleaned,/Navigation/Navigation,Warning,"Next goal ignored, robot is initializing, in manual mode, in emergency stop, or experiencing a sensor error.",23,23
+2026_07_31_morning,cleaned,/Navigation,Warning,Warning,23,23
+2026_07_31_morning,cleaned,/Wheels/FR,Warning,Lidar: Calibrating,2,2
+2026_07_31_morning,cleaned,/Wheels/FL,Error,Lidar: Calibration failed,1,1
+2026_07_31_morning,cleaned,/Navigation/Robot Stuck,Error,: Goal is obstructed. Remove obstacle from goal location.,6,6
+2026_07_31_morning,cleaned,/Navigation,Error,Error,9,9
+2026_07_31_morning,cleaned,/Navigation/Robot Stuck,Error,: Blocked by obstacle. Check robot surroundings.,3,3

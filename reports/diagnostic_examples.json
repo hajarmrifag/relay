@@ -1,0 +1,562 @@
+[
+  {
+    "created_at": "2026-07-27T16:36:52.500000+00:00",
+    "level": "Error",
+    "message": "Disconnected",
+    "name": "/Network/MQTT client",
+    "robot_state_id": 16716,
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "created_at": "2026-07-27T20:23:49.470000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 23894,
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "created_at": "2026-07-27T22:40:52.690000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 28307,
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "created_at": "2026-07-28T00:02:27.370000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 30935,
+    "shift": "2026_07_27_evening"
+  },
+  {
+    "created_at": "2026-07-27T13:36:34.470000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 14679,
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "created_at": "2026-07-27T13:36:58.500000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 14697,
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "created_at": "2026-07-27T14:06:54.440000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 15530,
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "created_at": "2026-07-27T14:06:55.390000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 15531,
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "created_at": "2026-07-27T14:07:13.270000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 15543,
+    "shift": "2026_07_27_morning"
+  },
+  {
+    "created_at": "2026-07-28T20:00:24.190000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 54620,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-28T20:00:25.200000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 54621,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-28T21:40:27.460000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 57845,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-28T23:24:47.390000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 61179,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-29T00:05:06.210000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 62409,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-29T00:05:11.320000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 62411,
+    "shift": "2026_07_28_evening"
+  },
+  {
+    "created_at": "2026-07-28T09:23:49.530000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37538,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:50.040000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37539,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:50.570000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37540,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:51.450000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37541,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:52.400000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37542,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:53.650000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37543,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:54.530000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37544,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:55.410000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37545,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:56.650000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37546,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:57.700000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37547,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:58.230000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37548,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:23:59.490000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37549,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:00.420000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37550,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:01.320000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37551,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:02.670000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37552,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:03.580000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37553,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:04.480000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37554,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:05.390000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37555,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:38.190000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37556,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:39.500000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37557,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:40.400000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37558,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:41.290000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37559,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:45.250000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37560,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:46.510000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37561,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:47.410000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37562,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T09:24:48.310000+00:00",
+    "level": "Error",
+    "message": "Not synchronized",
+    "name": "/System/Clock",
+    "robot_state_id": 37563,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T10:56:01.250000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 40591,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T10:56:02.420000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 40592,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T12:31:45.370000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 43721,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T13:59:40.200000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 46572,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T13:59:41.550000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 46573,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T14:00:03.530000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 46590,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-28T14:15:31.480000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 46844,
+    "shift": "2026_07_28_morning"
+  },
+  {
+    "created_at": "2026-07-29T21:54:55.470000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 89332,
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "created_at": "2026-07-29T23:29:53.480000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 92394,
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "created_at": "2026-07-30T00:05:20.290000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 93447,
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "created_at": "2026-07-30T00:05:21.320000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 93448,
+    "shift": "2026_07_29_evening"
+  },
+  {
+    "created_at": "2026-07-30T06:05:24.210000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 93497,
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "created_at": "2026-07-30T10:34:03.300000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 101642,
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "created_at": "2026-07-30T12:10:59.160000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 104796,
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "created_at": "2026-07-30T13:46:14.190000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 107959,
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "created_at": "2026-07-30T13:46:15.430000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 107960,
+    "shift": "2026_07_30_morning"
+  },
+  {
+    "created_at": "2026-07-31T21:52:36.280000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 136020,
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "created_at": "2026-07-31T23:37:39.400000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 139516,
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "created_at": "2026-08-01T00:09:41.150000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 140381,
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "created_at": "2026-08-01T00:09:42.230000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 140382,
+    "shift": "2026_07_31_evening"
+  },
+  {
+    "created_at": "2026-07-31T12:20:03.710000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121132,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T12:20:48.660000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121133,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T12:21:30.790000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121134,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T12:22:47.360000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121135,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T12:25:18.470000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121154,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T12:25:19.370000+00:00",
+    "level": "Error",
+    "message": ": Goal is obstructed. Remove obstacle from goal location.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 121155,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T14:01:06.590000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 124431,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T14:01:30.440000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 124449,
+    "shift": "2026_07_31_morning"
+  },
+  {
+    "created_at": "2026-07-31T14:01:31.370000+00:00",
+    "level": "Error",
+    "message": ": Blocked by obstacle. Check robot surroundings.",
+    "name": "/Navigation/Robot Stuck",
+    "robot_state_id": 124450,
+    "shift": "2026_07_31_morning"
+  }
+]
