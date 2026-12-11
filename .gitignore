@@ -7,3 +7,11 @@ data/
 *.parquet
 *.zip
 *.pdf
+
+# Phase 02 analytical generations and package build artifacts
+*.duckdb
+*.duckdb.wal
+*.egg-info/
+build/
+dist/
+.mypy_cache/

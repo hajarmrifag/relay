@@ -1,63 +1,107 @@
 {
   "milestones": {
     "Phase 01 \u2014 Evidence and review gate": "Source verification, reproducible audit, measured figures, scope and architecture. Stops at human review.",
-    "Phase 02 \u2014 Proposed work after review": "Unimplemented proposals; requires Phase 01 review before work begins."
+    "Phase 02 \u2014 Operational data engine": "Approved scope: typed DuckDB/Parquet engine, atomic verified ingestion, historical/snapshot isolation, evidence retrieval, SQL investigations, actual software benchmarks, tests and CI. Stop at Phase 02 review.",
+    "Deferred \u2014 source clarification and CODECO": "Deferred by explicit Phase 02 review scope. No integration or author contact is authorized by these open issues."
   },
   "issues": [
     {
+      "number": 1,
       "title": "Verify sources and pin the primary dataset",
-      "milestone": "Phase 01 \u2014 Evidence and review gate",
-      "body": "Acceptance: verify KTH latest record, HF refs, paper and toolkit; preserve attribution and redistribution terms; download the archive, verify published MD5 and SHA-256; keep all raw data out of Git. Evidence: provenance/, DATA_SOURCES.md, scripts/download_data.py. Incremental commits c38c08d and 1e0e2ae establish scope and pin the release."
+      "body": "Acceptance: verify KTH latest record, HF refs, paper and toolkit; preserve attribution and redistribution terms; download the archive, verify published MD5 and SHA-256; keep all raw data out of Git. Evidence: provenance/, DATA_SOURCES.md, scripts/download_data.py. Incremental commits c38c08d and 1e0e2ae establish scope and pin the release.",
+      "state": "CLOSED",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
+      "number": 2,
       "title": "Audit all Parquet tables and recorded operational disruptions",
-      "milestone": "Phase 01 \u2014 Evidence and review gate",
-      "body": "Acceptance: count and inspect every schema; test JSON, nulls, duplicates, timestamps, dependency DAGs and referential integrity; reconcile event logs with final snapshots; publish deterministic reports and figures. Record uncertainty and actual incidents. No invented retries or benchmark scores."
+      "body": "Acceptance: count and inspect every schema; test JSON, nulls, duplicates, timestamps, dependency DAGs and referential integrity; reconcile event logs with final snapshots; publish deterministic reports and figures. Record uncertainty and actual incidents. No invented retries or benchmark scores.",
+      "state": "CLOSED",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
+      "number": 3,
       "title": "Audit reference-time leakage and define temporal access rules",
-      "milestone": "Phase 01 \u2014 Evidence and review gate",
-      "body": "Acceptance: quantify records after the inclusive 2026-07-31T23:00:00Z QA reference time; document final-state leakage; test cutoff boundaries and conservative feature projection; separate benchmark labels from operational evidence."
+      "body": "Acceptance: quantify records after the inclusive 2026-07-31T23:00:00Z QA reference time; document final-state leakage; test cutoff boundaries and conservative feature projection; separate benchmark labels from operational evidence.",
+      "state": "CLOSED",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
+      "number": 4,
       "title": "Document evidence-based scope and architecture",
-      "milestone": "Phase 01 \u2014 Evidence and review gate",
-      "body": "Acceptance: README, data dictionary, audit, scope and architecture grounded in measured data; incident detectability matrix; distinguish observed robot signals from generated workloads and label gaps. No frontend, chatbot or backend implementation."
+      "body": "Acceptance: README, data dictionary, audit, scope and architecture grounded in measured data; incident detectability matrix; distinguish observed robot signals from generated workloads and label gaps. No frontend, chatbot or backend implementation.",
+      "state": "CLOSED",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
+      "number": 5,
       "title": "Phase 01 review gate: approve supported scope and resolve limitations",
-      "milestone": "Phase 01 \u2014 Evidence and review gate",
-      "body": "Human review required before Phase 02. Review DATA_SOURCES.md, DATA_DICTIONARY.md, docs/DATA_AUDIT.md, docs/PROJECT_SCOPE.md, docs/ARCHITECTURE_PROPOSAL.md and test results. Decide how to handle two missing terminal dispatch events, sparse timeout evidence, irregular observations, unproven clock alignment and unavailable independent ground truth. Phase 01 milestone remains open until review."
+      "body": "Human review required before Phase 02. Review DATA_SOURCES.md, DATA_DICTIONARY.md, docs/DATA_AUDIT.md, docs/PROJECT_SCOPE.md, docs/ARCHITECTURE_PROPOSAL.md and test results. Decide how to handle two missing terminal dispatch events, sparse timeout evidence, irregular observations, unproven clock alignment and unavailable independent ground truth. Phase 01 milestone remains open until review.",
+      "state": "CLOSED",
+      "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
-      "title": "Specify event-time replay and uncertain state handling",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "PROPOSAL ONLY; blocked on Phase 01 review. Design deterministic operation replay with stable timestamp ties, explicit unknown state for missing terminal events, and provenance on every transition. Never copy final snapshot outcomes into earlier replay times. Define observed_time separately from embedded controller time."
+      "number": 6,
+      "title": "Implement cutoff-safe observation queries and explicit unknown states",
+      "body": "Approved Phase 02 scope. Historical API opens observation-only storage, uses parameterised UTC inclusive cutoffs and deterministic source-row tie ordering, and returns typed availability statuses. Missing terminal events cannot be completed from snapshots. Final snapshots, dependencies with unknown availability and QA labels are excluded. Test against actual pinned records.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
-      "title": "Define and evaluate evidence-based incident rules",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "PROPOSAL ONLY; blocked on review. Start with timeout events, reported obstacles, dispatcher controls and diagnostic status transitions. Pre-register thresholds and episode gap policy; manually adjudicate evidence records independently of rules. No predictive claims from eight timeouts or same-field label circularity."
+      "number": 7,
+      "title": "Investigate recorded timeout, denied-start and diagnostic evidence in SQL",
+      "body": "Approved Phase 02 scope is deterministic SQL investigation, not detector accuracy or predictive modelling. Reproduce eight timeout operations, 39 denied start requests, selected diagnostics and two missing terminal events with exact source evidence. No independent fault labels, outage durations or root-cause claims.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
-      "title": "Design a minimal evidence store and incident API",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "PROPOSAL ONLY; blocked on review. Prefer immutable Parquet plus embedded analytical SQL, with dataset version/shift/entity/source-file/source-row keys. Add SQLite or Postgres only when required for incident annotations. Do not introduce streaming infrastructure until a real live input exists."
+      "number": 8,
+      "title": "Implement atomic versioned DuckDB/Parquet evidence engine",
+      "body": "Approved Phase 02 scope. Implement reusable typed source package, verified contract ingestion, atomic immutable generations, idempotency, structured errors/logs and evidence retrieval. Use separate observations/snapshot databases and preserve dataset/file/row/transform provenance. No server API or frontend in this phase.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
+      "number": 9,
       "title": "Resolve upstream documentation and lifecycle discrepancies",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "Investigate without contacting authors automatically: dataset card lists nonexistent dispatch job_id; two successful charging operations lack terminal events; paper references 1.0.1 and toolkit v1.0.0 while actual toolkit Git tag is 1.0.0. Clarify QA descriptor methodology and curation criteria. Record upstream responses only if contact is separately authorized."
+      "body": "Investigate without contacting authors automatically: dataset card lists nonexistent dispatch job_id; two successful charging operations lack terminal events; paper references 1.0.1 and toolkit v1.0.0 while actual toolkit Git tag is 1.0.0. Clarify QA descriptor methodology and curation criteria. Record upstream responses only if contact is separately authorized.",
+      "state": "OPEN",
+      "milestone": "Deferred \u2014 source clarification and CODECO"
     },
     {
+      "number": 10,
       "title": "Investigate CODECO as a separate future adapter",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "PROPOSAL ONLY. Verify Zenodo 19694579 and Eclipse manufacturing-amr access, actual downloadable data, schema, licences and provenance. Keep namespace and metrics separate from MoRoOp. Zenodo currently lists README.html only; do not claim that robot telemetry has been downloaded or audited."
+      "body": "PROPOSAL ONLY. Verify Zenodo 19694579 and Eclipse manufacturing-amr access, actual downloadable data, schema, licences and provenance. Keep namespace and metrics separate from MoRoOp. Zenodo currently lists README.html only; do not claim that robot telemetry has been downloaded or audited.",
+      "state": "OPEN",
+      "milestone": "Deferred \u2014 source clarification and CODECO"
     },
     {
-      "title": "Plan leakage-safe evaluation and portfolio claims",
-      "milestone": "Phase 02 \u2014 Proposed work after review",
-      "body": "PROPOSAL ONLY; blocked on review. Separate shifts chronologically; avoid random row splits and near-duplicate windows; reserve QA gold/trap/expected-response fields for evaluation. Report label provenance, denominators, censoring and confidence limits. No results until deterministic evaluation is executed."
+      "number": 11,
+      "title": "Enforce temporal and QA isolation without predictive benchmarks",
+      "body": "Approved Phase 02 scope: tested historical/snapshot separation, inclusive timezone-aware cutoffs and QA label isolation. No predictive failure models or QA accuracy scores. Software performance measurements belong to a separate measured benchmark issue.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 12,
+      "title": "Validate ingestion failure recovery and evidence contracts",
+      "body": "Real-data tests must cover repeat ingestion, SIGKILL/controlled interruptions, corruption, schema drift, references, cross-job edges, equal timestamps, inclusive boundaries, offsets/naive cutoffs, future-state leakage, missing terminal events, evidence provenance and raw/cleaned/QA isolation. Artificial fixtures are labelled software-only and never contribute to findings.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 13,
+      "title": "Measure ingestion and representative query performance",
+      "body": "Record actual machine/hardware, source/database sizes, dependency versions, thread count, wall-clock methodology, repeat counts and observed samples. Distinguish new-generation/process-cold/warm measurements from OS-cache-cold; do not claim dropped OS caches or robotics operational performance.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 14,
+      "title": "Phase 02 review gate: operational data engine",
+      "body": "Stop after source package, atomic ingestion, typed views/query/evidence interfaces, reproducible SQL investigations, actual software benchmarks, ADRs, automated tests/CI, updated README and handoff. No complete frontend/chatbot/predictive model/live controller. Review atomicity, epistemic semantics, provenance, isolation, test evidence and limitations before Phase 03.",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     }
   ]
 }

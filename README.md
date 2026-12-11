@@ -2,87 +2,104 @@
 
 **Robotics Operations Intelligence and Incident Response**
 
-An engineering portfolio project investigating how recorded robot telemetry, job dependencies and dispatcher events can support reliable operational troubleshooting. Phase 01 establishes a reproducible evidence base and stops at the review gate.
+A robotics operations investigation platform built around traceable evidence, explicit uncertainty and reproducible engineering. Phase 02 delivers the typed operational data engine: verified Parquet ingestion, versioned DuckDB analysis, historical observation queries and source-linked retrospective investigations.
 
-The source is **one physical wheel.me AMR in a KTH laboratory**, executing **experimentally generated jobs and station waiting times**. It is not commercial Geek+ warehouse data, a robot fleet deployment, or representative industrial reliability evidence. No frontend, chatbot or complete backend is implemented.
+The source is **one physical wheel.me AMR in a KTH laboratory**, executing **experimentally generated jobs, deadlines and station waiting times**. It is not commercial Geek+ warehouse data or a fleet deployment. No frontend, chatbot, predictive failure model or live robot controller is implemented.
 
-## Verified findings
+## Phase 02 capabilities
 
-Computed from the pinned **MoRoOp 1.1.0** archive, across all **47 Parquet files**:
+- Atomic publication of immutable DuckDB generations, with archive/file checksums, schema/count/reference validation, idempotent reuse, writer locking and interrupted-ingestion recovery.
+- Physically separate observations and retrospective snapshots. Historical queries cannot access final snapshot fields, job/dependency associations with unproven historical availability, or QA labels.
+- Typed jobs, operations, events, dependencies, robot observations and expanded diagnostics, preserving dataset/version, source hashes/IDs/rows, shifts and transformation identity.
+- Parameterised UTC queries with explicit timezone-aware inclusive cutoffs, deterministic source-row ordering and mandatory raw/cleaned selection.
+- Reusable Python query and evidence interfaces, a documented JSON CLI, reproducible SQL investigations and actual software performance measurements.
 
-| Evidence | Actual result |
-|---|---:|
-| Jobs | 1,382 |
-| Operations | 4,815 |
-| Dispatch events | 19,352 |
-| Robot observations: raw / cleaned | 140,386 / 137,427 |
-| Failed jobs / operations | 8 / 8 |
-| Operations with recorded retries | 0 |
-| Obstruction observations retained in cleaned data | 207 |
-| Successful operations missing terminal dispatch events | 2 |
-| Duplicate source keys / unresolved references | 0 / 0 |
-| Validated dependency edges / cross-job edges | 3,488 / 55 |
+[Engine architecture, CLI and API documentation](docs/ENGINE.md) · [Architecture decisions](docs/adr/) · [Phase 02 review handoff](docs/PHASE02_REVIEW.md)
 
-The distinction between lifecycle and outcome matters: every job is `COMPLETED`, including failed jobs. All failed operations have `TIMEOUT` termination reasons. Denied start requests are not recorded retries. The missing terminal events prevent completely certain event-only replay.
+Phase 01 was approved in [gate #5](https://github.com/hajarmrifag/relay/issues/5). Phase 02 stops at [review gate #14](https://github.com/hajarmrifag/relay/issues/14). Review work is on `codex/phase02-operational-engine`; main retains Phase 01 until the pull request is reviewed and merged.
 
-A documented case on **31 July 2026** has `GoalObstructed` observations during operation `a0d6009d-6aea-4d3d-9f73-641f28711fdc`, which ends with `TIMEOUT`. Sparse observation times establish reported obstruction and temporal overlap; they do not prove a continuously blocked interval or root cause.
+## Reproduce the engine
 
-![Recorded timeout evidence](figures/04_recorded_timeout.png)
-
-## Read the evidence
-
-- [Data sources, versions, licences and attribution](DATA_SOURCES.md)
-- [Actual schemas and field dictionary](DATA_DICTIONARY.md)
-- [Complete audit, measured statistics and incident records](docs/DATA_AUDIT.md)
-- [Supported incident categories, evaluation limits and scope](docs/PROJECT_SCOPE.md)
-- [Architecture proposal](docs/ARCHITECTURE_PROPOSAL.md)
-- [Phase 01 review handoff and limitations](docs/PHASE01_REVIEW.md)
-- [GitHub milestones and backlog](docs/BACKLOG.md)
-- [Machine-readable reports](reports/) and [generated PNG/SVG figures](figures/)
-
-Every measured table and figure comes from deterministic Python analysis. No LLM generates operational labels, fills missing records or computes metrics. The QA table is inspected as benchmark metadata; no benchmark accuracy or predictive model result is claimed.
-
-## Reproduce Phase 01
-
-Use Python **3.14** and Git. Run from this repository root:
+Python **3.14**, Git and a local macOS/Linux filesystem are required. From the review branch:
 
 ```bash
-git clone https://github.com/hajarmrifag/relay.git
+git clone --branch codex/phase02-operational-engine https://github.com/hajarmrifag/relay.git
 cd relay
 make setup
 make download
-make reproduce
+make engine-ingest
+make engine-investigate
 make test
-make verify-reproducibility
+make lint typecheck build
 ```
 
-`make setup` creates `.venv` and installs the exact package versions in `requirements.lock.txt`. `make download` retrieves the 14.9 MB archival ZIP and verifies both the published MD5 and locked SHA-256 before extraction. Default storage is ignored `.local/datasets/moroop-1.1.0/`. No authentication token is needed for the primary dataset. Network access is required for setup and download; analysis and tests run locally afterward.
-
-Individual commands:
+Source data and analytical generations remain under ignored `.local/`. The downloader uses the approved KTH archive and requires no dataset token. Ingestion requires that archive and its exact verified Parquet extraction; it does not fetch a moving release or manufacture replacement data.
 
 ```bash
-.venv/bin/python scripts/download_data.py
-.venv/bin/python scripts/audit_data.py
-.venv/bin/python scripts/extended_checks.py
-MPLCONFIGDIR=.local/matplotlib .venv/bin/python scripts/plot_eda.py
-.venv/bin/python scripts/render_docs.py
-.venv/bin/python -m pytest -q --junitxml=reports/tests.xml
+# Unknown terminal outcome remains unknown despite a successful final snapshot.
+.venv/bin/relay history --shift 2026_07_29_morning \
+  --operation 5cb16259-896d-4bac-93b0-ea40080f5ef8 \
+  --cutoff 2026-08-01T00:10:00Z
+
+# Retrieve an actual reported diagnostic condition with original-record evidence.
+.venv/bin/relay diagnostics --shift 2026_07_27_evening --variant cleaned \
+  --name '/Network/MQTT client' --level Error --cutoff 2026-07-31T23:00:00Z
 ```
 
-The scripts fail on inaccessible sources, invalid archives or hash mismatches. They do not substitute invented data. `scripts/verify_sources.py` is an explicit **upstream metadata refresh**, separate from reproducing the pinned release; inspect its changes before updating provenance. `scripts/sync_backlog.py` requires an authenticated `gh` CLI and writes to the project's GitHub milestones/issues; it is not part of data reproduction.
+The CLI emits JSON results and structured stderr logs/errors. Historical cutoffs are inclusive and must include a timezone. Original nanosecond robot-clock values are retained exactly. Future values inside already observed records are distinct from future record availability. Raw and cleaned observations are overlapping variants, not independent data to add together.
 
-## Time and evidence boundaries
+## Measured operational evidence
 
-The QA benchmark reference time is **2026-07-31T23:00:00Z, inclusive**. The downloaded campaign extends beyond it: 21 jobs, 70 operations, 280 dispatch events and 2,197 raw robot observations were created later. Final-state fields also leak later outcomes during earlier replay. The audit quantifies this, and tests cover inclusive cutoffs and conservative creation-time feature projection.
+All 47 Parquet files are pinned to **MoRoOp 1.1.0** and individually hashed.
 
-Robot observations are irregular because the source stored only changes. The longest within-shift raw interval is 189.99 seconds. A telemetry gap is not proof of an outage. Raw and cleaned tables are overlapping representations of the same experiment. Generated deadlines and station times are not measured commercial service levels or worker productivity.
+| Source evidence | Actual count |
+|---|---:|
+| Jobs / operations | 1,382 / 4,815 |
+| Dispatch events | 19,352 |
+| Raw / cleaned robot observations | 140,386 / 137,427 |
+| Failed jobs / operations | 8 / 8 |
+| Obstruction observations preserved in cleaned data | 207 |
+| Successful operation snapshots missing terminal dispatch events | 2 |
+| Dependency edges / cross-job edges | 3,488 / 55 |
 
-## Validation and review gate
+The Phase 02 SQL investigations reproduce **8 timeout operations**, **39 denied-start events**, and **70 selected leaf diagnostic reports**. Denied-start metadata contains request-retry counters; these are preserved separately from final operation retry counts, which are all zero. No execution retry/recovery history is invented.
 
-The local suite passed **18 tests** at delivery. It checks archive/file hashes, actual row counts, schema consistency, keys, JSON parsing, references, dependency graphs/order, timestamps, cleaned physical ranges, preserved obstruction evidence, failures/retries, known lifecycle gaps and temporal access boundaries. See [test output](reports/test_output.txt). The known-gap test explicitly characterises two missing terminal events; passing it does not make the event log complete. The GitHub workflow independently runs download, reproduction and validation; inspect the [Actions page](https://github.com/hajarmrifag/relay/actions) for its actual status.
+Historical queries expose last reported state and an unknown terminal outcome for the two missing-event cases. They do not fabricate completion transitions or assert that a robot remained physically running. Snapshot context is explicitly retrospective. The MQTT disconnect example supports a report at one observation, not a network-outage interval.
 
-[Phase 01 review gate: issue #5](https://github.com/hajarmrifag/relay/issues/5) remains open. Proposed Phase 02 work is tracked separately and has not begun. Remaining limitations include missing terminal events, uncalibrated clocks, sparse failure evidence, incomplete upstream QA-methodology documentation and no independent physical incident ground truth. Hugging Face mirror byte identity could not be established after interrupted metadata transfers; the verified KTH download is the audited source.
+[SQL investigations and evidence](docs/SQL_INVESTIGATIONS.md) · [Generated findings](reports/phase02/investigations.json)
+
+## Actual software measurements and verification
+
+On the recorded **Apple M5, 16 GiB** host, three end-to-end ingestion runs measured a median **2.569 seconds**; verified idempotent reuse measured **88.436 ms**. New-process and warm-connection queries were measured separately, with every sample retained. OS caches were not flushed or controlled. These are software timings for this small archive, not industrial robotics performance or scalability claims.
+
+[Hardware, methodology and complete timing results](docs/BENCHMARKS.md) · [Raw benchmark samples](reports/phase02/benchmark.json)
+
+The local combined suite passed **52 tests**, including original Phase 01 checks and real-data engine tests for idempotency, SIGKILL recovery, controlled publication failure, corruption/schema drift, references, cross-job edges, timestamp ties, inclusive boundaries/timezones, future-state protection, missing terminal events, evidence provenance and raw/cleaned/QA isolation. Artificial mutations appear exclusively in labelled software failure tests. Static typing, lint, formatting and wheel smoke checks pass. See [recorded test output](reports/phase02/test_output.txt) and [actual CI status](https://github.com/hajarmrifag/relay/actions).
+
+```bash
+make reproduce                 # Preserve the original Phase 01 analysis and figures
+make verify-reproducibility    # Exact hashes for 29 original measured artifacts
+make benchmark                 # Rerun real software timings; values will vary
+```
+
+## Evidence and review limits
+
+Final snapshots are not event histories. Missing events, unavailable associations and unknown outcomes remain explicit. Sparse observations do not establish continuous obstruction/outage duration or root cause. The dataset lacks independent physical fault ground truth and sufficient failures for predictive modelling. CODECO remains deferred and separate.
+
+Atomic publication targets a local POSIX filesystem. Distributed coordination, physical power-loss guarantees, a production HTTP service and automatic old-generation cleanup are outside this phase. A post-pointer fsync failure reports uncertain durability, not a false rollback. API separation protects against accidental temporal leakage; it is not a sandbox against the local file owner.
+
+## Preserved Phase 01 evidence
+
+- [Sources, licences and provenance](DATA_SOURCES.md)
+- [Every-field source dictionary](DATA_DICTIONARY.md)
+- [Frozen Phase 01 audit and original findings](docs/DATA_AUDIT.md)
+- [Original scope and detectability matrix](docs/PROJECT_SCOPE.md)
+- [Original architecture proposal](docs/ARCHITECTURE_PROPOSAL.md)
+- [Approved Phase 01 review record](docs/PHASE01_REVIEW.md)
+- [GitHub milestones and backlog](docs/BACKLOG.md)
+
+The original audit reflects Phase 01 as delivered; subsequent approval and implementation are recorded in the review gates and ADRs. Deterministic analysis and SQL compute the findings. No LLM substitutes for parsing, arithmetic, operational labels or evaluation.
 
 ## Attribution
 
-Based on **MoRoOp 1.1.0**, Jan-Felix Klein and contributors, KTH Royal Institute of Technology, [version DOI](https://doi.org/10.71775/kth.sng0b-6s915), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). RELAY adds aggregate audits, incident evidence selection and visualisations; source data is unchanged. See the [paper](https://arxiv.org/abs/2610.02428v1), [full provenance](DATA_SOURCES.md) and [file manifest](provenance/files.sha256.json). RELAY code is [MIT licensed](LICENSE); data-derived outputs retain CC BY 4.0. No endorsement is implied.
+Based on **MoRoOp 1.1.0**, Jan-Felix Klein and contributors, KTH Royal Institute of Technology, [version DOI](https://doi.org/10.71775/kth.sng0b-6s915), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). RELAY adds normalized analytical caches, audits, evidence selection, SQL investigations and visualisations; original source bytes are unchanged. See the [paper](https://arxiv.org/abs/2610.02428v1), [source documentation](DATA_SOURCES.md) and [file manifest](provenance/files.sha256.json). RELAY code is [MIT licensed](LICENSE); source-derived data outputs retain CC BY 4.0. No endorsement is implied. Software timing measurements describe RELAY's execution environment.
