@@ -17,7 +17,7 @@ Local suite: **52 tests**, 0 failures, 0 errors, 0 skipped, recorded by pytest i
 
 The original Phase 01 reports/figures/dictionary/audit remain reproducible. Original source hashes, schemas and counts are reused rather than re-estimated. The new engine retains the same 1,382 jobs, 4,815 operations, 19,352 events, 140,386 raw and 137,427 cleaned observations. Expanded diagnostic entries total 2,391,072 raw and 2,340,883 cleaned; these overlapping variants are never added as independent incidents.
 
-SQL investigations reproduce 8 timeout operations, 39 denied-start events, 70 selected leaf diagnostic reports and 2 missing terminal events. See [SQL_INVESTIGATIONS.md](SQL_INVESTIGATIONS.md). Median measured new-generation ingestion is 2.462 seconds and verified reuse is 88.403 ms on the recorded host. See [BENCHMARKS.md](BENCHMARKS.md) for all samples and limitations.
+SQL investigations reproduce 8 timeout operations, 39 denied-start events, 70 selected leaf diagnostic reports and 2 missing terminal events. See [SQL_INVESTIGATIONS.md](SQL_INVESTIGATIONS.md). Median measured new-generation ingestion is 2.569 seconds and verified reuse is 88.436 ms on the recorded host. See [BENCHMARKS.md](BENCHMARKS.md) for all samples and limitations.
 
 ## Decisions and review limits
 
@@ -30,3 +30,9 @@ Atomicity is local POSIX-filesystem atomic publication, not distributed coordina
 Benchmark cold samples are process-cold, not OS-cache-cold. Small campaign, few repetitions and uncontrolled host background load limit performance generalisation. Current interfaces are synchronous and use one connection per reader; sharing a reader across threads is not a promised contract. This release has no HTTP service, annotation store or automatic remediation.
 
 Review should approve the availability/status vocabulary, snapshot/historical separation, evidence contract, atomic-publication behaviour, benchmark interpretation and minimal next scope before any Phase 03 work. CI and the pull request are linked from the [repository](https://github.com/hajarmrifag/relay) and review-gate issue. The gate remains open for human review.
+
+## Pull request and work history
+
+[Draft PR #15](https://github.com/hajarmrifag/relay/pull/15) targets main from `codex/phase02-operational-engine`. Implementation issues #6, #7, #8, #11, #12 and #13 are linked for closure on merge; they remain open during review. Gate #14 remains open. Source clarification and CODECO issues #9 and #10 are explicitly deferred. See `provenance/phase02_delivery.json`.
+
+The incremental implementation commits are `c8c77a8` (verified atomic ingestion), `93cfd87` (typed queries and SQL evidence), `0f4d7d4` (failure/temporal/provenance tests), `541d295` (actual performance measurements and CI), and `b8be88b` (engine documentation and review). The final handoff commit fixes reader cutoff immutability and records the final measured artifacts. Use `git log main..HEAD --oneline --reverse` for the complete current branch history; previous history is unchanged.

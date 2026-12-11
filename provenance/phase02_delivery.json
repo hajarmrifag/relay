@@ -1,0 +1,30 @@
+{
+  "branch": "codex/phase02-operational-engine",
+  "base_branch": "main",
+  "phase01_base_commit": "2222a9c4969cfbb5d4e1a575cb366f59cfc3d37b",
+  "pull_request": "https://github.com/hajarmrifag/relay/pull/15",
+  "pull_request_state": "draft",
+  "phase01_review": {
+    "issue": 5,
+    "state": "approved_and_closed",
+    "approval_url": "https://github.com/hajarmrifag/relay/issues/5#issuecomment-7617874579"
+  },
+  "phase02_review": {
+    "issue": 14,
+    "state": "open_awaiting_human_review",
+    "url": "https://github.com/hajarmrifag/relay/issues/14"
+  },
+  "implementation_issues": [
+    6,
+    7,
+    8,
+    11,
+    12,
+    13
+  ],
+  "deferred_issues": [
+    9,
+    10
+  ],
+  "note": "Implementation issues are linked with Closes directives in the draft PR and remain open until review/merge. No Phase 03 implementation is authorized."
+}

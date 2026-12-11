@@ -105,11 +105,16 @@ class HistoricalEngine(_Reader):
         *,
         _generation: tuple[Path, dict[str, Any]] | None = None,
     ) -> None:
-        self.cutoff = utc_cutoff(cutoff)
+        self._cutoff = utc_cutoff(cutoff)
         super().__init__(store, "observations", _generation=_generation)
         self.evidence = EvidenceResolver(
             self._generation, self._manifest, frozenset(OBSERVATIONS), self.cutoff
         )
+
+    @property
+    def cutoff(self) -> datetime:
+        """A reader's availability boundary is fixed for its lifetime."""
+        return self._cutoff
 
     @staticmethod
     def _event(row: dict[str, Any]) -> DispatchEvent:

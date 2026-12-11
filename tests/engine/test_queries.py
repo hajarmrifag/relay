@@ -65,6 +65,8 @@ def test_inclusive_cutoffs_and_timezone_equivalence(engine_store, root):
         HistoricalEngine(engine_store, "2026-07-31T23:00:00Z") as utc,
         HistoricalEngine(engine_store, "2026-08-01T07:00:00+08:00") as shanghai,
     ):
+        with pytest.raises(AttributeError):
+            utc.cutoff = datetime(2027, 1, 1, tzinfo=UTC)
         actual = utc.events(SHIFT, limit=10000)
         assert actual == shanghai.events(SHIFT, limit=10000)
         assert len(actual.items) == 2137 - 280

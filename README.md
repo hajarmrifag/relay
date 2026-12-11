@@ -70,7 +70,7 @@ Historical queries expose last reported state and an unknown terminal outcome fo
 
 ## Actual software measurements and verification
 
-On the recorded **Apple M5, 16 GiB** host, three end-to-end ingestion runs measured a median **2.462 seconds**; verified idempotent reuse measured **88.403 ms**. New-process and warm-connection queries were measured separately, with every sample retained. OS caches were not flushed or controlled. These are software timings for this small archive, not industrial robotics performance or scalability claims.
+On the recorded **Apple M5, 16 GiB** host, three end-to-end ingestion runs measured a median **2.569 seconds**; verified idempotent reuse measured **88.436 ms**. New-process and warm-connection queries were measured separately, with every sample retained. OS caches were not flushed or controlled. These are software timings for this small archive, not industrial robotics performance or scalability claims.
 
 [Hardware, methodology and complete timing results](docs/BENCHMARKS.md) · [Raw benchmark samples](reports/phase02/benchmark.json)
 

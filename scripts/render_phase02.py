@@ -160,6 +160,7 @@ Benchmark cold samples are process-cold, not OS-cache-cold. Small campaign, few 
 
 Review should approve the availability/status vocabulary, snapshot/historical separation, evidence contract, atomic-publication behaviour, benchmark interpretation and minimal next scope before any Phase 03 work. CI and the pull request are linked from the [repository](https://github.com/hajarmrifag/relay) and review-gate issue. The gate remains open for human review.
 """
+    review += "\n## Pull request and work history\n\n[Draft PR #15](https://github.com/hajarmrifag/relay/pull/15) targets main from `codex/phase02-operational-engine`. Implementation issues #6, #7, #8, #11, #12 and #13 are linked for closure on merge; they remain open during review. Gate #14 remains open. Source clarification and CODECO issues #9 and #10 are explicitly deferred. See `provenance/phase02_delivery.json`.\n\nThe incremental implementation commits are `c8c77a8` (verified atomic ingestion), `93cfd87` (typed queries and SQL evidence), `0f4d7d4` (failure/temporal/provenance tests), `541d295` (actual performance measurements and CI), and `b8be88b` (engine documentation and review). The final handoff commit fixes reader cutoff immutability and records the final measured artifacts. Use `git log main..HEAD --oneline --reverse` for the complete current branch history; previous history is unchanged.\n"
     Path("docs/PHASE02_REVIEW.md").write_text(review)
     print(
         "Rendered Phase 02 benchmark, SQL investigation and review documents from actual artifacts"
