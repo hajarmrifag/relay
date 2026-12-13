@@ -1,0 +1,1696 @@
+{
+  "case": "charging_unknown",
+  "context": {
+    "cross_source_order": "observation_time_then_dispatch_before_robot_then_source_file_row; serialization_not_proven_causal_order",
+    "dataset": "MoRoOp",
+    "fingerprint": "d7221d675fa02358f21e9287bfc55d4a6ba753a5daebba2df6a168eca8363eb2",
+    "generation": "d7221d675fa02358-7751e599891b",
+    "reducer_version": "relay-replay-1",
+    "shift": "2026_07_29_morning",
+    "telemetry_policy": "raw_archived_postprocessed_recording_not_complete_live_ingress",
+    "variant": "raw",
+    "version": "1.1.0"
+  },
+  "interpretation": "recorded temporal overlap only; no root cause, continuous obstruction/outage duration, or physical outcome inferred",
+  "recording_metadata": {
+    "end": "2026-07-29T14:01:59.220000+00:00",
+    "recorded_end": "2026-07-29T14:01:59.220000+00:00",
+    "semantics": "archive_bounds_not_historical_knowledge",
+    "start": "2026-07-29T06:00:04.619999+00:00"
+  },
+  "trace": [
+    {
+      "command": {
+        "action": "seek",
+        "at": "2026-07-29T14:00:03.290000+00:00",
+        "label": "first_observed"
+      },
+      "frame": {
+        "context": {
+          "cross_source_order": "observation_time_then_dispatch_before_robot_then_source_file_row; serialization_not_proven_causal_order",
+          "dataset": "MoRoOp",
+          "fingerprint": "d7221d675fa02358f21e9287bfc55d4a6ba753a5daebba2df6a168eca8363eb2",
+          "generation": "d7221d675fa02358-7751e599891b",
+          "reducer_version": "relay-replay-1",
+          "shift": "2026_07_29_morning",
+          "telemetry_policy": "raw_archived_postprocessed_recording_not_complete_live_ingress",
+          "variant": "raw",
+          "version": "1.1.0"
+        },
+        "cutoff": "2026-07-29T14:00:03.290000+00:00",
+        "dispatcher": {
+          "last_reported_control": {
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "fc425e75-ff75-4282-9b3f-cc3e1da2bb0e",
+                "source_row": 4,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "observed_at": "2026-07-29T06:00:09.320000+00:00",
+            "reason": "explicit_dispatcher_control_event",
+            "status": "observed",
+            "value": "resumed"
+          }
+        },
+        "last_dispatch_evidence": {
+          "dataset": "MoRoOp",
+          "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+          "fragment": null,
+          "shift": "2026_07_29_morning",
+          "source_id": "2044ae38-8614-4d90-bcc7-872f99f20a5e",
+          "source_row": 2160,
+          "table": "dispatch_events",
+          "transform_version": "relay-moroop-2.0.0",
+          "version": "1.1.0"
+        },
+        "notices": [],
+        "operation_filter": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+        "operations": [
+          {
+            "denied_start_count": 0,
+            "denied_start_evidence": [],
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "2044ae38-8614-4d90-bcc7-872f99f20a5e",
+                "source_row": 2160,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "first_observed_at": "2026-07-29T14:00:03.290000+00:00",
+            "id": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+            "last_reported_request_retry_count": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_denied_start_metadata_observed",
+              "status": "unavailable",
+              "value": null
+            },
+            "lifecycle": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_explicit_lifecycle_change_observed",
+              "status": "unknown",
+              "value": null
+            },
+            "outcome": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_explicit_terminal_outcome_observed",
+              "status": "unknown",
+              "value": null
+            }
+          }
+        ],
+        "physical_state": {
+          "evidence": [],
+          "observed_at": null,
+          "reason": "last_observed_values_do_not_establish_current_physical_state",
+          "status": "unknown",
+          "value": null
+        },
+        "robot": {
+          "current_position_id": 137,
+          "diagnostics": [
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[0]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 0,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Brake State",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[1]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 1,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Camera",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[2]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 2,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Charging",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[3]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 3,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Joystick",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[4]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 4,
+              "level": "Ok",
+              "message": "Disabled",
+              "name": "/Devices/Lift",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[5]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 5,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Power Distributor",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[6]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 6,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[7]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 7,
+              "level": "Ok",
+              "message": "",
+              "name": "/Localization/Perception",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[8]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 8,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Navigation/Navigation",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[9]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 9,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/System/CAN",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[10]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 10,
+              "level": "Ok",
+              "message": "",
+              "name": "/System/Low Power Mode",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[11]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 11,
+              "level": "Ok",
+              "message": "2026-07-29 15:59:47",
+              "name": "/System/Clock",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[12]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 12,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BL",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[13]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 13,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BR",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[14]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 14,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FL",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[15]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 15,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FR",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[16]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77882",
+                "source_row": 15465,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 16,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Wheels",
+              "observation_id": 77882,
+              "observed_at": "2026-07-29T13:59:57.260000+00:00",
+              "values": {},
+              "variant": "raw"
+            }
+          ],
+          "evidence": {
+            "dataset": "MoRoOp",
+            "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+            "fragment": null,
+            "shift": "2026_07_29_morning",
+            "source_id": "77882",
+            "source_row": 15465,
+            "table": "robot_state_raw",
+            "transform_version": "relay-moroop-2.0.0",
+            "version": "1.1.0"
+          },
+          "interpretation": "last_recorded_values_only; no_interpolation_or_continuously_verified_current_state",
+          "is_robot_charging": false,
+          "last_navigated_position_id": 137,
+          "navigating_to_position_id": null,
+          "next_goal_epoch_ns": 1785333556215927500,
+          "observation_id": 77882,
+          "observed_at": "2026-07-29T13:59:57.260000+00:00",
+          "operating_mode": "Autonomous",
+          "position": [
+            7.6580176,
+            0.30474582,
+            -3.1269484
+          ],
+          "robot_uptime": 277391.88,
+          "state": "Idle",
+          "stuck_reason": "None",
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wheel_charging": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "wheel_soc": [
+            40,
+            67,
+            51,
+            65
+          ]
+        },
+        "robot_age_seconds": 6.03,
+        "semantics": "historical_operational_knowledge_from_admitted_observations_only"
+      },
+      "playback": {
+        "cutoff": "2026-07-29T14:00:03.290000+00:00",
+        "playing": false,
+        "reached_end": false,
+        "speed": 1.0
+      }
+    },
+    {
+      "command": {
+        "action": "seek",
+        "at": "2026-07-29T14:01:38.790000+00:00",
+        "label": "start_observed"
+      },
+      "frame": {
+        "context": {
+          "cross_source_order": "observation_time_then_dispatch_before_robot_then_source_file_row; serialization_not_proven_causal_order",
+          "dataset": "MoRoOp",
+          "fingerprint": "d7221d675fa02358f21e9287bfc55d4a6ba753a5daebba2df6a168eca8363eb2",
+          "generation": "d7221d675fa02358-7751e599891b",
+          "reducer_version": "relay-replay-1",
+          "shift": "2026_07_29_morning",
+          "telemetry_policy": "raw_archived_postprocessed_recording_not_complete_live_ingress",
+          "variant": "raw",
+          "version": "1.1.0"
+        },
+        "cutoff": "2026-07-29T14:01:38.790000+00:00",
+        "dispatcher": {
+          "last_reported_control": {
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "fc425e75-ff75-4282-9b3f-cc3e1da2bb0e",
+                "source_row": 4,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "observed_at": "2026-07-29T06:00:09.320000+00:00",
+            "reason": "explicit_dispatcher_control_event",
+            "status": "observed",
+            "value": "resumed"
+          }
+        },
+        "last_dispatch_evidence": {
+          "dataset": "MoRoOp",
+          "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+          "fragment": null,
+          "shift": "2026_07_29_morning",
+          "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+          "source_row": 2169,
+          "table": "dispatch_events",
+          "transform_version": "relay-moroop-2.0.0",
+          "version": "1.1.0"
+        },
+        "notices": [],
+        "operation_filter": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+        "operations": [
+          {
+            "denied_start_count": 0,
+            "denied_start_evidence": [],
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "2044ae38-8614-4d90-bcc7-872f99f20a5e",
+                "source_row": 2160,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "d9c57d51-ebdc-427e-82f6-cf94b9147cd4",
+                "source_row": 2168,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+                "source_row": 2169,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "first_observed_at": "2026-07-29T14:00:03.290000+00:00",
+            "id": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+            "last_reported_request_retry_count": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_denied_start_metadata_observed",
+              "status": "unavailable",
+              "value": null
+            },
+            "lifecycle": {
+              "evidence": [
+                {
+                  "dataset": "MoRoOp",
+                  "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                  "fragment": null,
+                  "shift": "2026_07_29_morning",
+                  "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+                  "source_row": 2169,
+                  "table": "dispatch_events",
+                  "transform_version": "relay-moroop-2.0.0",
+                  "version": "1.1.0"
+                }
+              ],
+              "observed_at": "2026-07-29T14:01:38.790000+00:00",
+              "reason": "explicit_reported_lifecycle_change",
+              "status": "observed",
+              "value": "RUNNING"
+            },
+            "outcome": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_explicit_terminal_outcome_observed",
+              "status": "unknown",
+              "value": null
+            }
+          }
+        ],
+        "physical_state": {
+          "evidence": [],
+          "observed_at": null,
+          "reason": "last_observed_values_do_not_establish_current_physical_state",
+          "status": "unknown",
+          "value": null
+        },
+        "robot": {
+          "current_position_id": 136,
+          "diagnostics": [
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[0]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 0,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Brake State",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[1]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 1,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Camera",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[2]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 2,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Charging",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[3]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 3,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Joystick",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[4]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 4,
+              "level": "Ok",
+              "message": "Disabled",
+              "name": "/Devices/Lift",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[5]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 5,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Power Distributor",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[6]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 6,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[7]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 7,
+              "level": "Ok",
+              "message": "",
+              "name": "/Localization/Perception",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[8]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 8,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Navigation/Navigation",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[9]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 9,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/System/CAN",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[10]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 10,
+              "level": "Ok",
+              "message": "",
+              "name": "/System/Low Power Mode",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[11]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 11,
+              "level": "Ok",
+              "message": "2026-07-29 16:00:47",
+              "name": "/System/Clock",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[12]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 12,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BL",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[13]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 13,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BR",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[14]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 14,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FL",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[15]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 15,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FR",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[16]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77948",
+                "source_row": 15531,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 16,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Wheels",
+              "observation_id": 77948,
+              "observed_at": "2026-07-29T14:01:37.640000+00:00",
+              "values": {},
+              "variant": "raw"
+            }
+          ],
+          "evidence": {
+            "dataset": "MoRoOp",
+            "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+            "fragment": null,
+            "shift": "2026_07_29_morning",
+            "source_id": "77948",
+            "source_row": 15531,
+            "table": "robot_state_raw",
+            "transform_version": "relay-moroop-2.0.0",
+            "version": "1.1.0"
+          },
+          "interpretation": "last_recorded_values_only; no_interpolation_or_continuously_verified_current_state",
+          "is_robot_charging": false,
+          "last_navigated_position_id": 136,
+          "navigating_to_position_id": null,
+          "next_goal_epoch_ns": 1785333653957647200,
+          "observation_id": 77948,
+          "observed_at": "2026-07-29T14:01:37.640000+00:00",
+          "operating_mode": "Autonomous",
+          "position": [
+            4.686206,
+            -1.2849127,
+            -0.025271313
+          ],
+          "robot_uptime": 277491.88,
+          "state": "Idle",
+          "stuck_reason": "None",
+          "velocity": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "wheel_charging": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "wheel_soc": [
+            40,
+            67,
+            51,
+            65
+          ]
+        },
+        "robot_age_seconds": 1.15,
+        "semantics": "historical_operational_knowledge_from_admitted_observations_only"
+      },
+      "playback": {
+        "cutoff": "2026-07-29T14:01:38.790000+00:00",
+        "playing": false,
+        "reached_end": false,
+        "speed": 1.0
+      }
+    },
+    {
+      "command": {
+        "action": "seek",
+        "at": "2026-07-29T14:01:59.220000+00:00",
+        "label": "recording_horizon"
+      },
+      "frame": {
+        "context": {
+          "cross_source_order": "observation_time_then_dispatch_before_robot_then_source_file_row; serialization_not_proven_causal_order",
+          "dataset": "MoRoOp",
+          "fingerprint": "d7221d675fa02358f21e9287bfc55d4a6ba753a5daebba2df6a168eca8363eb2",
+          "generation": "d7221d675fa02358-7751e599891b",
+          "reducer_version": "relay-replay-1",
+          "shift": "2026_07_29_morning",
+          "telemetry_policy": "raw_archived_postprocessed_recording_not_complete_live_ingress",
+          "variant": "raw",
+          "version": "1.1.0"
+        },
+        "cutoff": "2026-07-29T14:01:59.220000+00:00",
+        "dispatcher": {
+          "last_reported_control": {
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "fc425e75-ff75-4282-9b3f-cc3e1da2bb0e",
+                "source_row": 4,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "observed_at": "2026-07-29T06:00:09.320000+00:00",
+            "reason": "explicit_dispatcher_control_event",
+            "status": "observed",
+            "value": "resumed"
+          }
+        },
+        "last_dispatch_evidence": {
+          "dataset": "MoRoOp",
+          "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+          "fragment": null,
+          "shift": "2026_07_29_morning",
+          "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+          "source_row": 2169,
+          "table": "dispatch_events",
+          "transform_version": "relay-moroop-2.0.0",
+          "version": "1.1.0"
+        },
+        "notices": [],
+        "operation_filter": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+        "operations": [
+          {
+            "denied_start_count": 0,
+            "denied_start_evidence": [],
+            "evidence": [
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "2044ae38-8614-4d90-bcc7-872f99f20a5e",
+                "source_row": 2160,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "d9c57d51-ebdc-427e-82f6-cf94b9147cd4",
+                "source_row": 2168,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              {
+                "dataset": "MoRoOp",
+                "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                "fragment": null,
+                "shift": "2026_07_29_morning",
+                "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+                "source_row": 2169,
+                "table": "dispatch_events",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              }
+            ],
+            "first_observed_at": "2026-07-29T14:00:03.290000+00:00",
+            "id": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+            "last_reported_request_retry_count": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_denied_start_metadata_observed",
+              "status": "unavailable",
+              "value": null
+            },
+            "lifecycle": {
+              "evidence": [
+                {
+                  "dataset": "MoRoOp",
+                  "file_sha256": "394d9ffb6ff72ea3359fded0f7972c47df8982fb98961240867f86608d4cf96a",
+                  "fragment": null,
+                  "shift": "2026_07_29_morning",
+                  "source_id": "c6398fae-895c-4d70-8121-c15447ff94dd",
+                  "source_row": 2169,
+                  "table": "dispatch_events",
+                  "transform_version": "relay-moroop-2.0.0",
+                  "version": "1.1.0"
+                }
+              ],
+              "observed_at": "2026-07-29T14:01:38.790000+00:00",
+              "reason": "explicit_reported_lifecycle_change",
+              "status": "observed",
+              "value": "RUNNING"
+            },
+            "outcome": {
+              "evidence": [],
+              "observed_at": null,
+              "reason": "no_explicit_terminal_outcome_observed",
+              "status": "unknown",
+              "value": null
+            }
+          }
+        ],
+        "physical_state": {
+          "evidence": [],
+          "observed_at": null,
+          "reason": "last_observed_values_do_not_establish_current_physical_state",
+          "status": "unknown",
+          "value": null
+        },
+        "robot": {
+          "current_position_id": 136,
+          "diagnostics": [
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[0]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 0,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Brake State",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[1]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 1,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Camera",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[2]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 2,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices/Charging",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[3]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 3,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Joystick",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[4]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 4,
+              "level": "Ok",
+              "message": "Disabled",
+              "name": "/Devices/Lift",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[5]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 5,
+              "level": "Ok",
+              "message": "",
+              "name": "/Devices/Power Distributor",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[6]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 6,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Devices",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[7]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 7,
+              "level": "Ok",
+              "message": "",
+              "name": "/Localization/Perception",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[8]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 8,
+              "level": "Ok",
+              "message": "Next goal received",
+              "name": "/Navigation/Navigation",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[9]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 9,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/System/CAN",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[10]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 10,
+              "level": "Ok",
+              "message": "",
+              "name": "/System/Low Power Mode",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[11]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 11,
+              "level": "Ok",
+              "message": "2026-07-29 16:01:47",
+              "name": "/System/Clock",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[12]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 12,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BL",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[13]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 13,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/BR",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[14]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 14,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FL",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[15]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 15,
+              "level": "Ok",
+              "message": "",
+              "name": "/Wheels/FR",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            },
+            {
+              "evidence": {
+                "dataset": "MoRoOp",
+                "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+                "fragment": "diagnostics.statuses[16]",
+                "shift": "2026_07_29_morning",
+                "source_id": "77962",
+                "source_row": 15545,
+                "table": "robot_state_raw",
+                "transform_version": "relay-moroop-2.0.0",
+                "version": "1.1.0"
+              },
+              "hardware_id": "",
+              "index": 16,
+              "level": "Ok",
+              "message": "OK",
+              "name": "/Wheels",
+              "observation_id": 77962,
+              "observed_at": "2026-07-29T14:01:59.220000+00:00",
+              "values": {},
+              "variant": "raw"
+            }
+          ],
+          "evidence": {
+            "dataset": "MoRoOp",
+            "file_sha256": "401c56df2e7a24dfec3b94fed9cc268f0c62c5ea48733943e9fe733044e7bf94",
+            "fragment": null,
+            "shift": "2026_07_29_morning",
+            "source_id": "77962",
+            "source_row": 15545,
+            "table": "robot_state_raw",
+            "transform_version": "relay-moroop-2.0.0",
+            "version": "1.1.0"
+          },
+          "interpretation": "last_recorded_values_only; no_interpolation_or_continuously_verified_current_state",
+          "is_robot_charging": false,
+          "last_navigated_position_id": 136,
+          "navigating_to_position_id": 135,
+          "next_goal_epoch_ns": 1785333698838851800,
+          "observation_id": 77962,
+          "observed_at": "2026-07-29T14:01:59.220000+00:00",
+          "operating_mode": "Autonomous",
+          "position": [
+            4.4763484,
+            -0.20166707,
+            2.6766357
+          ],
+          "robot_uptime": 277513.88,
+          "state": "Navigating",
+          "stuck_reason": "None",
+          "velocity": [
+            0.34107256,
+            -0.00048293459,
+            0.29182544
+          ],
+          "wheel_charging": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "wheel_soc": [
+            40,
+            67,
+            51,
+            65
+          ]
+        },
+        "robot_age_seconds": 0.0,
+        "semantics": "historical_operational_knowledge_from_admitted_observations_only"
+      },
+      "playback": {
+        "cutoff": "2026-07-29T14:01:59.220000+00:00",
+        "playing": false,
+        "reached_end": true,
+        "speed": 1.0
+      }
+    }
+  ]
+}

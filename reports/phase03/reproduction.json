@@ -1,0 +1,17 @@
+{
+  "compared": [
+    "evaluation.json",
+    "charging_unknown.json",
+    "charging_unknown_observations.json",
+    "index.json",
+    "july27_timeout.json",
+    "july27_timeout_observations.json",
+    "july31_obstruction_timeout.json",
+    "july31_obstruction_timeout_observations.json",
+    "normal_success.json",
+    "normal_success_observations.json"
+  ],
+  "different_artifacts": [],
+  "normalization": "Only ingestion generation/fingerprint and demo output-directory paths; all dataset versions, source hashes, identifiers, timestamps, values and reducer versions compared exactly.",
+  "figures": "Regenerated from the compared actual observations; raster/font bytes are not portable golden values."
+}

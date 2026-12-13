@@ -41,7 +41,33 @@ jobs:
       - run: make download
       - run: make engine-ingest engine-investigate
       - run: make test-engine
+      - run: .venv/bin/python scripts/smoke_wheel.py
       - name: Check deterministic SQL evidence outputs
         run: git diff --exit-code -- reports/phase02/investigations.json
       - name: Exercise measured benchmark without treating CI timings as golden results
         run: .venv/bin/relay benchmark --store .local/ci-benchmark --runs 1 --warm-runs 1 --output .local/ci-benchmark.json
+
+  replay-validation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: |
+            requirements.lock.txt
+            requirements-engine.lock.txt
+      - run: make setup download engine-ingest
+      - run: make test-replay verify-phase03 verify-phase02
+      - name: Exercise replay benchmark without asserting timing thresholds
+        run: .venv/bin/relay replay-benchmark --runs 1 --seek-samples 10 --output .local/ci-replay-benchmark.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replay-validation
+          path: |
+            .local/test-reports/replay.xml
+            .local/phase03-verification/
+            .local/ci-replay-benchmark.json

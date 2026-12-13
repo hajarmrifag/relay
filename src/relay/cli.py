@@ -74,10 +74,18 @@ def parser() -> argparse.ArgumentParser:
         if name == "benchmark":
             s.add_argument("--runs", type=int, default=3)
             s.add_argument("--warm-runs", type=int, default=5)
+    from .replay.cli import add_parsers
+
+    add_parsers(sub)
     return p
 
 
 def dispatch(a: argparse.Namespace) -> Any:
+    from .replay.cli import NAMES
+    from .replay.cli import dispatch as replay_dispatch
+
+    if a.command in NAMES:
+        return replay_dispatch(a)
     if a.command == "ingest":
         return ingest(a.source, a.store, Contract.load(a.project), rebuild=a.rebuild)
     if a.command in ["history", "events", "robots", "diagnostics"]:
@@ -167,7 +175,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         result = dispatch(args)
         encoded = (
-            json.dumps(result, default=json_default, indent=2, sort_keys=True, allow_nan=False)
+            json.dumps(
+                result,
+                default=json_default,
+                indent=None if getattr(args, "interactive", False) else 2,
+                sort_keys=True,
+                allow_nan=False,
+            )
             + "\n"
         )
         output = getattr(args, "output", None)

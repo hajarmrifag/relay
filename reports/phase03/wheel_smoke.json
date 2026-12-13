@@ -1,0 +1,23 @@
+{
+  "wheel": "relay_robotics-0.3.0-py3-none-any.whl",
+  "sha256": "67983900423fbda7648aaefe4a3aaf1c8426dfaedc56977e53906fbd14e9bf8e",
+  "version": "0.3.0",
+  "sql_resources": 6,
+  "dataset_files_in_wheel": 0,
+  "isolated_target_import_verified": true,
+  "actual_replay_outcome": "FAILURE",
+  "evidence": [
+    {
+      "dataset": "MoRoOp",
+      "file_sha256": "96e3ea26630bc415c5eacad6b460ee4a4bff5a089ae1fb32f5ebbcf26c4e0769",
+      "fragment": null,
+      "shift": "2026_07_27_evening",
+      "source_id": "800f9074-9985-483a-82e5-38bf05bb6dfa",
+      "source_row": 832,
+      "table": "dispatch_events",
+      "transform_version": "relay-moroop-2.0.0",
+      "version": "1.1.0"
+    }
+  ],
+  "method": "Offline --no-deps temporary target; existing locked runtime dependencies; actual source-backed inclusive terminal boundary."
+}

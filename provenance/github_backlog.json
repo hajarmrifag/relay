@@ -11,12 +11,18 @@
       "number": 2,
       "title": "Phase 02 \u2014 Operational data engine",
       "html_url": "https://github.com/hajarmrifag/relay/milestone/2",
-      "state": "open"
+      "state": "closed"
     },
     {
       "number": 3,
       "title": "Deferred \u2014 source clarification and CODECO",
       "html_url": "https://github.com/hajarmrifag/relay/milestone/3",
+      "state": "open"
+    },
+    {
+      "number": 4,
+      "title": "Phase 03 \u2014 Historical replay engine",
+      "html_url": "https://github.com/hajarmrifag/relay/milestone/4",
       "state": "open"
     }
   ],
@@ -60,21 +66,21 @@
       "number": 6,
       "title": "Implement cutoff-safe observation queries and explicit unknown states",
       "url": "https://github.com/hajarmrifag/relay/issues/6",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 7,
       "title": "Investigate recorded timeout, denied-start and diagnostic evidence in SQL",
       "url": "https://github.com/hajarmrifag/relay/issues/7",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 8,
       "title": "Implement atomic versioned DuckDB/Parquet evidence engine",
       "url": "https://github.com/hajarmrifag/relay/issues/8",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
@@ -95,29 +101,78 @@
       "number": 11,
       "title": "Enforce temporal and QA isolation without predictive benchmarks",
       "url": "https://github.com/hajarmrifag/relay/issues/11",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 12,
       "title": "Validate ingestion failure recovery and evidence contracts",
       "url": "https://github.com/hajarmrifag/relay/issues/12",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 13,
       "title": "Measure ingestion and representative query performance",
       "url": "https://github.com/hajarmrifag/relay/issues/13",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 14,
       "title": "Phase 02 review gate: operational data engine",
       "url": "https://github.com/hajarmrifag/relay/issues/14",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 16,
+      "title": "Implement deterministic replay sessions and unified timeline",
+      "url": "https://github.com/hajarmrifag/relay/issues/16",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 17,
+      "title": "Implement evidence-backed operation and dispatcher reduction",
+      "url": "https://github.com/hajarmrifag/relay/issues/17",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 18,
+      "title": "Reconcile and evaluate all nine shifts and 4815 operations",
+      "url": "https://github.com/hajarmrifag/relay/issues/18",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 19,
+      "title": "Measure replay buffering checkpoint and memory tradeoffs",
+      "url": "https://github.com/hajarmrifag/relay/issues/19",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 20,
+      "title": "Publish recorded replay CLI demonstrations and timeline figures",
+      "url": "https://github.com/hajarmrifag/relay/issues/20",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 21,
+      "title": "Validate replay boundaries isolation checkpoints and source evidence",
+      "url": "https://github.com/hajarmrifag/relay/issues/21",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 22,
+      "title": "Phase 03 review gate: historical replay engine",
+      "url": "https://github.com/hajarmrifag/relay/issues/22",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
     }
   ]
 }

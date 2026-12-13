@@ -1,0 +1,541 @@
+{
+  "case": "july31_obstruction_timeout",
+  "samples": [
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121121",
+        "source_row": 12614,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:15:35.820000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121122",
+        "source_row": 12615,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:16:36.320000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121123",
+        "source_row": 12616,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:16:53.160000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121124",
+        "source_row": 12617,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:16:59.190000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121125",
+        "source_row": 12618,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:17:15.400000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121126",
+        "source_row": 12619,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:17:20.060000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121127",
+        "source_row": 12620,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:17:48.400000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121128",
+        "source_row": 12621,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:18:25.660000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121129",
+        "source_row": 12622,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:18:26.720000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121130",
+        "source_row": 12623,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:18:27.240000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121131",
+        "source_row": 12624,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:18:37.410000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "GoalObstructed"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121132",
+        "source_row": 12625,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:20:03.710000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "GoalObstructed"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121133",
+        "source_row": 12626,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:20:48.660000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "GoalObstructed"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121134",
+        "source_row": 12627,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:21:30.790000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "GoalObstructed"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121135",
+        "source_row": 12628,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:47.360000+00:00",
+      "reported_speed_m_s_paper_convention": 0.11964923292191172,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121136",
+        "source_row": 12629,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:48.250000+00:00",
+      "reported_speed_m_s_paper_convention": 0.09719598277227735,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121137",
+        "source_row": 12630,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:49.160000+00:00",
+      "reported_speed_m_s_paper_convention": 0.08946656275289212,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121138",
+        "source_row": 12631,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:50.410000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0012805737126159904,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121139",
+        "source_row": 12632,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:51.300000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0004268579079294259,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121140",
+        "source_row": 12633,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:52.180000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0010798745629817183,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121141",
+        "source_row": 12634,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:53.450000+00:00",
+      "reported_speed_m_s_paper_convention": 0.04913992887462582,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121142",
+        "source_row": 12635,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:54.340000+00:00",
+      "reported_speed_m_s_paper_convention": 0.1718264198892054,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121143",
+        "source_row": 12636,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:55.290000+00:00",
+      "reported_speed_m_s_paper_convention": 0.05571861270140992,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121144",
+        "source_row": 12637,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:22:56.570000+00:00",
+      "reported_speed_m_s_paper_convention": 0.12190661154832114,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121145",
+        "source_row": 12638,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:00.130000+00:00",
+      "reported_speed_m_s_paper_convention": 0.417859994658044,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121146",
+        "source_row": 12639,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:01.060000+00:00",
+      "reported_speed_m_s_paper_convention": 0.5902073321958998,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121147",
+        "source_row": 12640,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:01.710000+00:00",
+      "reported_speed_m_s_paper_convention": 0.39238852921937706,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121148",
+        "source_row": 12641,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:02.320000+00:00",
+      "reported_speed_m_s_paper_convention": 0.20475026385446593,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121149",
+        "source_row": 12642,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:03.360000+00:00",
+      "reported_speed_m_s_paper_convention": 0.20186587519687146,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121150",
+        "source_row": 12643,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:04.300000+00:00",
+      "reported_speed_m_s_paper_convention": 0.20678022421241973,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121151",
+        "source_row": 12644,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:05.200000+00:00",
+      "reported_speed_m_s_paper_convention": 0.21125851999964387,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121152",
+        "source_row": 12645,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:06.480000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "None"
+    },
+    {
+      "evidence": {
+        "dataset": "MoRoOp",
+        "file_sha256": "92608b1477ebb5284a05f6e7e8cfdc85aea8bfb063baf98003ba692dfb630be2",
+        "fragment": null,
+        "shift": "2026_07_31_morning",
+        "source_id": "121153",
+        "source_row": 12646,
+        "table": "robot_state_raw",
+        "transform_version": "relay-moroop-2.0.0",
+        "version": "1.1.0"
+      },
+      "observed_at": "2026-07-31T12:23:11.370000+00:00",
+      "reported_speed_m_s_paper_convention": 0.0,
+      "stuck_reason": "GoalObstructed"
+    }
+  ],
+  "semantics": "plotted_actual_samples; temporal_overlap_not_causation_or_continuous_duration",
+  "shift": "2026_07_31_morning",
+  "variant": "raw",
+  "window": {
+    "inclusive": true,
+    "since": "2026-07-31T12:15:23.960000+00:00",
+    "until": "2026-07-31T12:23:35.520000+00:00"
+  }
+}

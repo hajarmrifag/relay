@@ -27,7 +27,7 @@ reproduce:
 	$(MAKE) figures
 	$(MAKE) docs
 
-test: test-phase01 test-engine
+test: test-phase01 test-engine test-replay
 
 test-phase01:
 	$(PYTHON) -m pytest -q tests/test_data_contract.py --junitxml=.local/test-reports/phase01.xml
@@ -56,3 +56,24 @@ benchmark:
 
 build:
 	$(PYTHON) -m build --wheel --no-isolation
+
+.PHONY: test-replay replay-evaluate replay-examples replay-benchmark verify-phase03 verify-phase02
+
+test-replay:
+	$(PYTHON) -m pytest -q tests/replay --junitxml=.local/test-reports/replay.xml
+
+replay-evaluate:
+	.venv/bin/relay replay-evaluate --store $(STORE) --output .local/phase03-evaluation.json
+
+replay-examples:
+	.venv/bin/relay replay-examples --store $(STORE)
+
+replay-benchmark:
+	.venv/bin/relay replay-benchmark --store $(STORE) --runs 3 --seek-samples 120 --output .local/phase03-benchmark.json
+
+verify-phase03:
+	$(PYTHON) scripts/verify_phase03.py --store $(STORE)
+
+verify-phase02:
+	.venv/bin/relay investigations --store $(STORE) --cutoff 2026-08-01T00:10:00Z --variant cleaned --output .local/phase02-verification.json
+	cmp reports/phase02/investigations.json .local/phase02-verification.json

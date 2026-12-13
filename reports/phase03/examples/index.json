@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "case": "normal_success",
+      "events": 4,
+      "figure": "figures/phase03/normal_success.png",
+      "observation_path": "reports/phase03/examples/normal_success_observations.json",
+      "operation_id": "82d877e5-2ffb-4204-a9f5-b6416d67d710",
+      "shift": "2026_07_27_morning",
+      "telemetry_points_in_figure": 65,
+      "terminal_outcome": "SUCCESS",
+      "terminal_outcome_status": "observed",
+      "trace_path": "reports/phase03/examples/normal_success.json"
+    },
+    {
+      "case": "july27_timeout",
+      "events": 4,
+      "figure": "figures/phase03/july27_timeout.png",
+      "observation_path": "reports/phase03/examples/july27_timeout_observations.json",
+      "operation_id": "26515ac5-cdb6-4001-aca2-5ecc89466bdf",
+      "shift": "2026_07_27_evening",
+      "telemetry_points_in_figure": 23,
+      "terminal_outcome": "FAILURE",
+      "terminal_outcome_status": "observed",
+      "trace_path": "reports/phase03/examples/july27_timeout.json"
+    },
+    {
+      "case": "july31_obstruction_timeout",
+      "events": 4,
+      "figure": "figures/phase03/july31_obstruction_timeout.png",
+      "observation_path": "reports/phase03/examples/july31_obstruction_timeout_observations.json",
+      "operation_id": "a0d6009d-6aea-4d3d-9f73-641f28711fdc",
+      "shift": "2026_07_31_morning",
+      "telemetry_points_in_figure": 33,
+      "terminal_outcome": "FAILURE",
+      "terminal_outcome_status": "observed",
+      "trace_path": "reports/phase03/examples/july31_obstruction_timeout.json"
+    },
+    {
+      "case": "charging_unknown",
+      "events": 3,
+      "figure": "figures/phase03/charging_unknown.png",
+      "observation_path": "reports/phase03/examples/charging_unknown_observations.json",
+      "operation_id": "5cb16259-896d-4bac-93b0-ea40080f5ef8",
+      "shift": "2026_07_29_morning",
+      "telemetry_points_in_figure": 80,
+      "terminal_outcome": null,
+      "terminal_outcome_status": "unknown",
+      "trace_path": "reports/phase03/examples/charging_unknown.json"
+    }
+  ],
+  "dataset": "MoRoOp",
+  "semantics": "recorded playback examples, not independently adjudicated incidents",
+  "version": "1.1.0"
+}
