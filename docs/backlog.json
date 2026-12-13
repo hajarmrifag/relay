@@ -2,7 +2,8 @@
   "milestones": {
     "Phase 01 \u2014 Evidence and review gate": "Source verification, reproducible audit, measured figures, scope and architecture. Stops at human review.",
     "Phase 02 \u2014 Operational data engine": "Approved scope: typed DuckDB/Parquet engine, atomic verified ingestion, historical/snapshot isolation, evidence retrieval, SQL investigations, actual software benchmarks, tests and CI. Stop at Phase 02 review.",
-    "Deferred \u2014 source clarification and CODECO": "Deferred by explicit Phase 02 review scope. No integration or author contact is authorized by these open issues."
+    "Deferred \u2014 source clarification and CODECO": "Deferred by explicit Phase 02 review scope. No integration or author contact is authorized by these open issues.",
+    "Phase 03 \u2014 Historical replay engine": "Generation-pinned historical knowledge replay, deterministic reduction, explicit uncertainty, separate reconciliation, measured optimizations, real-data demonstrations and review gate. No full frontend or live control."
   },
   "issues": [
     {
@@ -44,21 +45,21 @@
       "number": 6,
       "title": "Implement cutoff-safe observation queries and explicit unknown states",
       "body": "Approved Phase 02 scope. Historical API opens observation-only storage, uses parameterised UTC inclusive cutoffs and deterministic source-row tie ordering, and returns typed availability statuses. Missing terminal events cannot be completed from snapshots. Final snapshots, dependencies with unknown availability and QA labels are excluded. Test against actual pinned records.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 7,
       "title": "Investigate recorded timeout, denied-start and diagnostic evidence in SQL",
       "body": "Approved Phase 02 scope is deterministic SQL investigation, not detector accuracy or predictive modelling. Reproduce eight timeout operations, 39 denied start requests, selected diagnostics and two missing terminal events with exact source evidence. No independent fault labels, outage durations or root-cause claims.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 8,
       "title": "Implement atomic versioned DuckDB/Parquet evidence engine",
       "body": "Approved Phase 02 scope. Implement reusable typed source package, verified contract ingestion, atomic immutable generations, idempotency, structured errors/logs and evidence retrieval. Use separate observations/snapshot databases and preserve dataset/file/row/transform provenance. No server API or frontend in this phase.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
@@ -79,29 +80,78 @@
       "number": 11,
       "title": "Enforce temporal and QA isolation without predictive benchmarks",
       "body": "Approved Phase 02 scope: tested historical/snapshot separation, inclusive timezone-aware cutoffs and QA label isolation. No predictive failure models or QA accuracy scores. Software performance measurements belong to a separate measured benchmark issue.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 12,
       "title": "Validate ingestion failure recovery and evidence contracts",
       "body": "Real-data tests must cover repeat ingestion, SIGKILL/controlled interruptions, corruption, schema drift, references, cross-job edges, equal timestamps, inclusive boundaries, offsets/naive cutoffs, future-state leakage, missing terminal events, evidence provenance and raw/cleaned/QA isolation. Artificial fixtures are labelled software-only and never contribute to findings.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 13,
       "title": "Measure ingestion and representative query performance",
       "body": "Record actual machine/hardware, source/database sizes, dependency versions, thread count, wall-clock methodology, repeat counts and observed samples. Distinguish new-generation/process-cold/warm measurements from OS-cache-cold; do not claim dropped OS caches or robotics operational performance.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 14,
       "title": "Phase 02 review gate: operational data engine",
       "body": "Stop after source package, atomic ingestion, typed views/query/evidence interfaces, reproducible SQL investigations, actual software benchmarks, ADRs, automated tests/CI, updated README and handoff. No complete frontend/chatbot/predictive model/live controller. Review atomicity, epistemic semantics, provenance, isolation, test evidence and limitations before Phase 03.",
-      "state": "OPEN",
+      "state": "CLOSED",
       "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 16,
+      "title": "Implement deterministic replay sessions and unified timeline",
+      "body": "Pin one verified generation and one shift/variant. Implement play/pause/seek/forward/back/reset and finite virtual speed. Inclusive timestamp batches; stable within/cross-source serialization order without causal claims. Historical payloads exclude snapshots/QA; age and raw/cleaned curation qualifications are explicit.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 17,
+      "title": "Implement evidence-backed operation and dispatcher reduction",
+      "body": "Reduce actual observed changes, terminal outcomes, dispatcher controls and denied starts; preserve embedded versus observation clocks. Unknown events/records/transitions produce explicit notices. Current physical state remains unknown; no snapshot completion synthesis.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 18,
+      "title": "Reconcile and evaluate all nine shifts and 4815 operations",
+      "body": "Deliberately separate retrospective interface pinned to same generation. Measure terminal coverage, agreement/differences and two end-of-recording unresolved outcomes. Distinguish intermediate unfinished/unresolved histories from end-of-shift reconciliation discrepancies, not physical diagnostic accuracy.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 19,
+      "title": "Measure replay buffering checkpoint and memory tradeoffs",
+      "body": "Record actual initialization, sequential reduction/timeline throughput, forward/back seek, frame latency and memory; compare baseline versus optional session-local checkpoints on identical real workloads. Use checkpoints only when measured benefit justifies them. Record hardware/software/sizes/samples/cache methodology.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 20,
+      "title": "Publish recorded replay CLI demonstrations and timeline figures",
+      "body": "Normal success; 27 July timeout at observed outcome boundary; 31 July obstruction/timeout without causation; charging operation with unknown terminal outcome. Machine-readable traces and actual timestamp scatter figures; investigate published coordinate/velocity units. No invented floor plans/interpolation.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 21,
+      "title": "Validate replay boundaries isolation checkpoints and source evidence",
+      "body": "Real pinned data: all shifts/operations, exact timestamp boundaries/ties, seek-from-beginning equivalence, deterministic forward/back controls, all eight timeouts and two gaps, no early outcome leakage, shift/raw-cleaned/generation isolation, checkpoint correctness/invalidation, evidence resolution. Software-only artificial fixtures clearly labelled.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
+    },
+    {
+      "number": 22,
+      "title": "Phase 03 review gate: historical replay engine",
+      "body": "Stop after replay package/CLI, real-data evaluation, measured benchmarks, source-backed demo traces and timeline figures, ADR/contracts/docs/tests/CI, reviewable draft PR and handoff. No Phase 04 work, frontend, chatbot, predictive ML, controller, remediation, CODECO or fabricated metrics/geometry.",
+      "state": "OPEN",
+      "milestone": "Phase 03 \u2014 Historical replay engine"
     }
   ]
 }

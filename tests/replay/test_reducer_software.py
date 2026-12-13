@@ -72,3 +72,14 @@ def test_nonterminal_outcome_is_not_a_terminal_fact():
     )
     assert r.operations["SOFTWARE_TEST_OPERATION"].outcome.value is None
     assert r.notices[-1].code == "outcome_without_terminal_event"
+
+
+def test_software_dispatcher_controls_do_not_create_robot_or_operation_state():
+    reducer = Reducer()
+    for control in ("started", "paused", "resumed", "stopped"):
+        event = software_event("operation_dispatcher_" + control, operation=None)
+        reducer.apply(event)
+        report = reducer.dispatcher.last_reported_control
+        assert report.value == control and report.status == Availability.OBSERVED
+        assert report.evidence == (event.evidence,) and report.observed_at == event.observed_at
+        assert not reducer.operations and not reducer.notices
