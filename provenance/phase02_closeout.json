@@ -1,0 +1,21 @@
+{
+  "reviewed_commit": "7ab1219a29be8f215a0f53167216503ac7a9187a",
+  "intervening_changes": 0,
+  "correction_commit": "575c8a042b10c072277044f48ecc16d5dc4d18db",
+  "merge_commit": "b2b6b578eff7b56b8bfcb8e0d2b39e49f1ee35d2",
+  "merge_method": "merge_commit",
+  "pull_request": "https://github.com/hajarmrifag/relay/pull/15",
+  "phase02_gate": 14,
+  "phase02_gate_state": "approved_and_closed",
+  "decision_comment": "https://github.com/hajarmrifag/relay/issues/14#issuecomment-7667740170",
+  "validation": {
+    "tests_passed": 71,
+    "original_artifacts_identical": 29,
+    "original_phase02_full_horizon_findings_unchanged": true,
+    "ci_runs": [
+      49078362441,
+      49078358431
+    ]
+  },
+  "phase03_branch": "codex/phase03-historical-replay"
+}

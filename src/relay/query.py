@@ -321,8 +321,10 @@ class HistoricalEngine(_Reader):
 class SnapshotEngine(_Reader):
     """Explicitly retrospective context; never available via HistoricalEngine."""
 
-    def __init__(self, store: Path) -> None:
-        super().__init__(store, "snapshots")
+    def __init__(
+        self, store: Path, *, _generation: tuple[Path, dict[str, Any]] | None = None
+    ) -> None:
+        super().__init__(store, "snapshots", _generation=_generation)
         self._store = store
         self.evidence = EvidenceResolver(
             self._generation, self._manifest, frozenset(SNAPSHOTS | OBSERVATIONS), None
