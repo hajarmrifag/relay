@@ -228,7 +228,7 @@ def test_access_ceiling_future_evidence_and_no_retrospective_payload(engine_stor
 
 
 def test_timeline_mutation_cannot_change_future_reduction(engine_store):
-    with ReplaySession(engine_store, SHIFTS[0], "raw") as s:
+    with ReplaySession(engine_store, SHIFTS[0], "raw", checkpoint_interval=0) as s:
         s.seek(s.end)
         expected = s.frame()
         items = s.timeline(kind="dispatch", limit=10000).entries
