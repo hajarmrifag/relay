@@ -55,7 +55,7 @@ class ReplaySession:
         variant: Variant | str,
         *,
         access_cutoff: str | datetime | None = None,
-        checkpoint_interval: int = 0,
+        checkpoint_interval: int = 128,
     ) -> None:
         if type(checkpoint_interval) is not int or checkpoint_interval < 0:
             raise RelayError(
@@ -226,8 +226,9 @@ class ReplaySession:
 
     def _move(self, at: datetime) -> None:
         target = bisect.bisect_right(self._event_times, at)
-        if target < self._event_index:
-            index = max(i for i in self._checkpoints if i <= target)
+        index = max(i for i in self._checkpoints if i <= target)
+        if target < self._event_index or index > self._event_index:
+            # Reuse only an already computed prefix at or before the inclusive target.
             self._restore(self._checkpoints[index])
         while self._event_index < target:
             self._reducer.apply(self._events[self._event_index])

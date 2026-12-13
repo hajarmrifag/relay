@@ -45,7 +45,7 @@ def test_all_shifts_operations_and_exact_event_boundaries(engine_store):
 def test_seek_equals_replay_from_beginning_and_checkpoint_restore(engine_store, shift, variant):
     with (
         ReplaySession(engine_store, shift, variant, checkpoint_interval=128) as cached,
-        ReplaySession(engine_store, shift, variant) as baseline,
+        ReplaySession(engine_store, shift, variant, checkpoint_interval=0) as baseline,
     ):
         times = list(cached._times)
         targets = [times[i] for i in range(0, len(times), max(1, len(times) // 16))] + [times[-1]]
