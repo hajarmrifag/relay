@@ -122,3 +122,5 @@ Ordinary pre-publication failures preserve the existing current generation. SIGK
 Reader creation verifies generation artifact hashes; evidence lookup rechecks source Parquet identity. This integrity cost is included in reported open/reuse timings. Old generations are deliberately retained. Inspect reader use before manually removing old generations; the project has no automatic garbage collector or distributed filesystem guarantee.
 
 See [ADRs](adr/), [measured investigations](SQL_INVESTIGATIONS.md), [benchmarks](BENCHMARKS.md), and the [Phase 02 review handoff](PHASE02_REVIEW.md).
+
+Cleaned-telemetry qualification from the Phase 02 targeted review: cleaned rows form an upstream retrospectively curated subset. Their membership is not proven available to a live operator at each observation time. A cleaned-data cutoff query is retrospective replay of that selected subset, not an exact reconstruction of the live operator information set. Raw data is also an archived/postprocessed recording. See [closeout decisions](PHASE02_CLOSEOUT.md).

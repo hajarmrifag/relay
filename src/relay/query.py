@@ -501,10 +501,26 @@ class SnapshotEngine(_Reader):
             findings.append(
                 Finding({k: v for k, v in r.items() if not k.startswith("_")}, tuple(refs))
             )
+        semantics = (
+            "explicit_retrospective_investigation; eligible_observations_only; snapshots_are_final"
+        )
+        if name == "missing_terminals":
+            horizon = scalar(
+                self._conn, "SELECT max(created_at) FROM observations.source.robot_state_raw"
+            )
+            if cutoff < horizon:
+                semantics = "intermediate_cutoff_unfinished_or_unresolved; absence_is_not_a_missing_record_or_failure; snapshots_are_final"
+                findings = [
+                    Finding(
+                        dict(f.values, history_classification="unfinished_or_unresolved_by_cutoff"),
+                        f.evidence,
+                    )
+                    for f in findings
+                ]
         return Investigation(
             name,
             cutoff,
-            "explicit_retrospective_investigation; eligible_observations_only; snapshots_are_final",
+            semantics,
             hashlib.sha256(sql.encode()).hexdigest(),
             tuple(findings),
         )

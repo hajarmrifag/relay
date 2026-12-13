@@ -1,6 +1,7 @@
 """Resolve source references against immutable, hash-verified Parquet rows."""
 
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -113,20 +114,35 @@ class EvidenceResolver:
                 "Source observation is later than this reader's cutoff.",
                 "Use an eligible observation or explicitly open a later historical cutoff.",
             )
-        if ref.fragment:
+        if ref.fragment is not None:
             try:
-                field, fragment_index = ref.fragment.removesuffix("]").split("[")
-                if field == "diagnostics.statuses":
-                    json.loads(record["diagnostics"])["statuses"][int(fragment_index)]
-                elif field == "dependencies" and self._cutoff is None:
-                    json.loads(record["dependencies"])[int(fragment_index)]
+                if not isinstance(ref.fragment, str) or len(ref.fragment) > 128:
+                    raise ValueError("invalid fragment type/length")
+                match = re.fullmatch(
+                    r"(diagnostics\.statuses|dependencies)\[(0|[1-9][0-9]*)\]", ref.fragment
+                )
+                if match is None:
+                    raise ValueError("fragment must use canonical nonnegative array syntax")
+                field, digits = match.groups()
+                if field == "diagnostics.statuses" and ref.table in {
+                    "robot_state_raw",
+                    "robot_state_cleaned",
+                }:
+                    array = json.loads(record["diagnostics"])["statuses"]
+                elif field == "dependencies" and ref.table == "operations" and self._cutoff is None:
+                    array = json.loads(record["dependencies"])
                 else:
-                    raise ValueError("unsupported fragment")
+                    raise ValueError("unsupported fragment for this source type/interface")
+                if not isinstance(array, list) or len(digits) > len(str(len(array))):
+                    raise ValueError("fragment index outside source array")
+                fragment_index = int(digits)
+                if not 0 <= fragment_index < len(array):
+                    raise ValueError("fragment index outside source array")
             except (KeyError, ValueError, IndexError, TypeError) as exc:
                 raise RelayError(
                     "EVIDENCE_FRAGMENT",
                     "Evidence fragment does not resolve.",
-                    "Use the diagnostic/dependency fragment returned by the engine.",
+                    "Use canonical diagnostics.statuses[N] or retrospective dependencies[N], with an in-range nonnegative integer.",
                 ) from exc
         semantics = (
             "historically_observed_record"
