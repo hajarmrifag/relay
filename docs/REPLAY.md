@@ -8,7 +8,7 @@ RELAY 0.3.0 replays recorded operational knowledge from MoRoOp 1.1.0. A session 
 make setup download engine-ingest
 .venv/bin/relay replay --shift 2026_07_27_evening --variant raw \
   --operation 26515ac5-cdb6-4001-aca2-5ecc89466bdf \
-  --seek 2026-07-27T14:00:00Z
+  --seek 2026-07-27T19:08:26.300000Z
 
 # A deterministic virtual clock: advance supplies elapsed seconds explicitly.
 printf '%s\n' 'forward 5' 'play 2' 'advance 0.5' 'pause' 'backward 1' 'reset' 'quit' | \
@@ -26,7 +26,7 @@ Interactive mode returns one JSON line per command and a final close message. It
 For scripted replay, `--commands path.json` accepts an array such as:
 
 ```json
-[{"action":"seek","at":"2026-07-27T14:00:00Z"},
+[{"action":"seek","at":"2026-07-27T19:03:26.190000Z"},
  {"action":"play","speed":2},
  {"action":"advance","elapsed_seconds":0.5},
  {"action":"pause"}, {"action":"backward","count":1}]

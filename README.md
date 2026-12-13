@@ -6,7 +6,7 @@ An evidence-backed robotics operations investigation platform. Phase 03 adds det
 
 The source is **one physical wheel.me AMR in a KTH laboratory**, executing **experimentally generated jobs, deadlines and station waiting times**. It is not commercial Geek+ warehouse data or a fleet deployment. Cleaned telemetry is an upstream retrospectively curated subset; raw telemetry is also an archived/postprocessed recording. Neither is guaranteed to reproduce the exact live operator information set.
 
-Phase 02 corrections were validated and [PR #15](https://github.com/hajarmrifag/relay/pull/15) merged with development history preserved; [gate #14](https://github.com/hajarmrifag/relay/issues/14) is approved and closed. Phase 03 is on `codex/phase03-historical-replay` and stops at [review gate #22](https://github.com/hajarmrifag/relay/issues/22). Main retains the merged Phase 02 implementation until Phase 03 review.
+Phase 02 corrections were validated and [PR #15](https://github.com/hajarmrifag/relay/pull/15) merged with development history preserved; [gate #14](https://github.com/hajarmrifag/relay/issues/14) is approved and closed. Phase 03 [draft PR #23](https://github.com/hajarmrifag/relay/pull/23) is on `codex/phase03-historical-replay` and stops at [review gate #22](https://github.com/hajarmrifag/relay/issues/22). Main retains the merged Phase 02 implementation until Phase 03 review.
 
 ## Replay capabilities
 

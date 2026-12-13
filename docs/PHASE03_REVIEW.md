@@ -1,6 +1,6 @@
 # Phase 03 review handoff
 
-Status: implementation complete; **stop at [review gate #22](https://github.com/hajarmrifag/relay/issues/22)**. The Phase 03 branch is `codex/phase03-historical-replay`. Do not merge or begin another phase without review. The draft PR linked at the gate contains the exact review head and CI checks.
+Status: implementation complete; **stop at [review gate #22](https://github.com/hajarmrifag/relay/issues/22)**. The Phase 03 branch is `codex/phase03-historical-replay`. Do not merge or begin another phase without review. [Draft PR #23](https://github.com/hajarmrifag/relay/pull/23) contains the exact review head and CI checks.
 
 ## Phase 02 closeout
 
