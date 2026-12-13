@@ -5,92 +5,119 @@
       "number": 1,
       "title": "Phase 01 \u2014 Evidence and review gate",
       "html_url": "https://github.com/hajarmrifag/relay/milestone/1",
-      "state": "open"
+      "state": "closed"
     },
     {
       "number": 2,
-      "title": "Phase 02 \u2014 Proposed work after review",
+      "title": "Phase 02 \u2014 Operational data engine",
       "html_url": "https://github.com/hajarmrifag/relay/milestone/2",
+      "state": "open"
+    },
+    {
+      "number": 3,
+      "title": "Deferred \u2014 source clarification and CODECO",
+      "html_url": "https://github.com/hajarmrifag/relay/milestone/3",
       "state": "open"
     }
   ],
   "issues": [
     {
       "number": 1,
-      "state": "CLOSED",
       "title": "Verify sources and pin the primary dataset",
       "url": "https://github.com/hajarmrifag/relay/issues/1",
+      "state": "CLOSED",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
       "number": 2,
-      "state": "CLOSED",
       "title": "Audit all Parquet tables and recorded operational disruptions",
       "url": "https://github.com/hajarmrifag/relay/issues/2",
+      "state": "CLOSED",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
       "number": 3,
-      "state": "CLOSED",
       "title": "Audit reference-time leakage and define temporal access rules",
       "url": "https://github.com/hajarmrifag/relay/issues/3",
+      "state": "CLOSED",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
       "number": 4,
-      "state": "CLOSED",
       "title": "Document evidence-based scope and architecture",
       "url": "https://github.com/hajarmrifag/relay/issues/4",
+      "state": "CLOSED",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
       "number": 5,
-      "state": "OPEN",
       "title": "Phase 01 review gate: approve supported scope and resolve limitations",
       "url": "https://github.com/hajarmrifag/relay/issues/5",
+      "state": "CLOSED",
       "milestone": "Phase 01 \u2014 Evidence and review gate"
     },
     {
       "number": 6,
-      "state": "OPEN",
-      "title": "Specify event-time replay and uncertain state handling",
+      "title": "Implement cutoff-safe observation queries and explicit unknown states",
       "url": "https://github.com/hajarmrifag/relay/issues/6",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 7,
-      "state": "OPEN",
-      "title": "Define and evaluate evidence-based incident rules",
+      "title": "Investigate recorded timeout, denied-start and diagnostic evidence in SQL",
       "url": "https://github.com/hajarmrifag/relay/issues/7",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 8,
-      "state": "OPEN",
-      "title": "Design a minimal evidence store and incident API",
+      "title": "Implement atomic versioned DuckDB/Parquet evidence engine",
       "url": "https://github.com/hajarmrifag/relay/issues/8",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     },
     {
       "number": 9,
-      "state": "OPEN",
       "title": "Resolve upstream documentation and lifecycle discrepancies",
       "url": "https://github.com/hajarmrifag/relay/issues/9",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Deferred \u2014 source clarification and CODECO"
     },
     {
       "number": 10,
-      "state": "OPEN",
       "title": "Investigate CODECO as a separate future adapter",
       "url": "https://github.com/hajarmrifag/relay/issues/10",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Deferred \u2014 source clarification and CODECO"
     },
     {
       "number": 11,
-      "state": "OPEN",
-      "title": "Plan leakage-safe evaluation and portfolio claims",
+      "title": "Enforce temporal and QA isolation without predictive benchmarks",
       "url": "https://github.com/hajarmrifag/relay/issues/11",
-      "milestone": "Phase 02 \u2014 Proposed work after review"
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 12,
+      "title": "Validate ingestion failure recovery and evidence contracts",
+      "url": "https://github.com/hajarmrifag/relay/issues/12",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 13,
+      "title": "Measure ingestion and representative query performance",
+      "url": "https://github.com/hajarmrifag/relay/issues/13",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
+    },
+    {
+      "number": 14,
+      "title": "Phase 02 review gate: operational data engine",
+      "url": "https://github.com/hajarmrifag/relay/issues/14",
+      "state": "OPEN",
+      "milestone": "Phase 02 \u2014 Operational data engine"
     }
   ]
 }

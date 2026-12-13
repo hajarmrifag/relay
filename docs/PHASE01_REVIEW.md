@@ -1,6 +1,6 @@
 # Phase 01 review handoff
 
-Phase 01 is ready for review. No Phase 02 implementation has begun. The [review gate](https://github.com/hajarmrifag/relay/issues/5) remains open.
+Phase 01 was reviewed and approved on 11 December 2026 for the defined Phase 02 engine scope. [Gate #5 is closed as approved](https://github.com/hajarmrifag/relay/issues/5#issuecomment-7617874579). The original delivery record below describes Phase 01 as delivered; the subsequent decisions are in [ADR 001](adr/001-phase02-boundaries.md).
 
 ## Delivered and validated
 
