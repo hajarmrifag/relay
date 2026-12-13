@@ -1,0 +1,315 @@
+{
+  "dataset": "MoRoOp",
+  "fingerprint": "d7221d675fa02358f21e9287bfc55d4a6ba753a5daebba2df6a168eca8363eb2",
+  "generation": "d7221d675fa02358-7751e599891b",
+  "semantics": "same_campaign_evaluated_per_variant; do_not_add_variants; agreement_not_diagnostic_accuracy",
+  "shifts": [
+    {
+      "dispatch_events": 2145,
+      "dispatch_source_rows_checked": 2145,
+      "event_boundary_checks": 2144,
+      "notices": 0,
+      "operations": 535,
+      "reconciliation": {
+        "recorded_outcome_agrees": 535
+      },
+      "robot_observations": 15389,
+      "shift": "2026_07_27_evening",
+      "terminal_boundary_checks": 535,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2149,
+      "dispatch_source_rows_checked": 2149,
+      "event_boundary_checks": 2148,
+      "notices": 0,
+      "operations": 536,
+      "reconciliation": {
+        "recorded_outcome_agrees": 536
+      },
+      "robot_observations": 15549,
+      "shift": "2026_07_27_morning",
+      "terminal_boundary_checks": 536,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2159,
+      "dispatch_source_rows_checked": 2159,
+      "event_boundary_checks": 2158,
+      "notices": 0,
+      "operations": 538,
+      "reconciliation": {
+        "recorded_outcome_agrees": 538
+      },
+      "robot_observations": 15566,
+      "shift": "2026_07_28_evening",
+      "terminal_boundary_checks": 538,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2173,
+      "dispatch_source_rows_checked": 2173,
+      "event_boundary_checks": 2172,
+      "notices": 0,
+      "operations": 540,
+      "reconciliation": {
+        "recorded_outcome_agrees": 540
+      },
+      "robot_observations": 15912,
+      "shift": "2026_07_28_morning",
+      "terminal_boundary_checks": 540,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2167,
+      "dispatch_source_rows_checked": 2167,
+      "event_boundary_checks": 2166,
+      "notices": 0,
+      "operations": 539,
+      "reconciliation": {
+        "recorded_outcome_agrees": 539
+      },
+      "robot_observations": 15491,
+      "shift": "2026_07_29_evening",
+      "terminal_boundary_checks": 539,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2170,
+      "dispatch_source_rows_checked": 2170,
+      "event_boundary_checks": 2167,
+      "notices": 0,
+      "operations": 541,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 1,
+        "recorded_outcome_agrees": 540
+      },
+      "robot_observations": 15546,
+      "shift": "2026_07_29_morning",
+      "terminal_boundary_checks": 540,
+      "unknown_terminal_operation_ids": [
+        "5cb16259-896d-4bac-93b0-ea40080f5ef8"
+      ],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2103,
+      "dispatch_source_rows_checked": 2103,
+      "event_boundary_checks": 2097,
+      "notices": 0,
+      "operations": 520,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 1,
+        "recorded_outcome_agrees": 519
+      },
+      "robot_observations": 15053,
+      "shift": "2026_07_30_morning",
+      "terminal_boundary_checks": 519,
+      "unknown_terminal_operation_ids": [
+        "58eb0306-e0ba-433e-82ae-7a67d0981979"
+      ],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2137,
+      "dispatch_source_rows_checked": 2137,
+      "event_boundary_checks": 2136,
+      "notices": 0,
+      "operations": 533,
+      "reconciliation": {
+        "recorded_outcome_agrees": 533
+      },
+      "robot_observations": 15931,
+      "shift": "2026_07_31_evening",
+      "terminal_boundary_checks": 533,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2149,
+      "dispatch_source_rows_checked": 2149,
+      "event_boundary_checks": 2145,
+      "notices": 0,
+      "operations": 533,
+      "reconciliation": {
+        "recorded_outcome_agrees": 533
+      },
+      "robot_observations": 15949,
+      "shift": "2026_07_31_morning",
+      "terminal_boundary_checks": 533,
+      "unknown_terminal_operation_ids": [],
+      "variant": "raw"
+    },
+    {
+      "dispatch_events": 2145,
+      "dispatch_source_rows_checked": 2145,
+      "event_boundary_checks": 2144,
+      "notices": 0,
+      "operations": 535,
+      "reconciliation": {
+        "recorded_outcome_agrees": 535
+      },
+      "robot_observations": 15038,
+      "shift": "2026_07_27_evening",
+      "terminal_boundary_checks": 535,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2149,
+      "dispatch_source_rows_checked": 2149,
+      "event_boundary_checks": 2148,
+      "notices": 0,
+      "operations": 536,
+      "reconciliation": {
+        "recorded_outcome_agrees": 536
+      },
+      "robot_observations": 15194,
+      "shift": "2026_07_27_morning",
+      "terminal_boundary_checks": 536,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2159,
+      "dispatch_source_rows_checked": 2159,
+      "event_boundary_checks": 2158,
+      "notices": 0,
+      "operations": 538,
+      "reconciliation": {
+        "recorded_outcome_agrees": 538
+      },
+      "robot_observations": 15252,
+      "shift": "2026_07_28_evening",
+      "terminal_boundary_checks": 538,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2173,
+      "dispatch_source_rows_checked": 2173,
+      "event_boundary_checks": 2172,
+      "notices": 0,
+      "operations": 540,
+      "reconciliation": {
+        "recorded_outcome_agrees": 540
+      },
+      "robot_observations": 15553,
+      "shift": "2026_07_28_morning",
+      "terminal_boundary_checks": 540,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2167,
+      "dispatch_source_rows_checked": 2167,
+      "event_boundary_checks": 2166,
+      "notices": 0,
+      "operations": 539,
+      "reconciliation": {
+        "recorded_outcome_agrees": 539
+      },
+      "robot_observations": 15168,
+      "shift": "2026_07_29_evening",
+      "terminal_boundary_checks": 539,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2170,
+      "dispatch_source_rows_checked": 2170,
+      "event_boundary_checks": 2167,
+      "notices": 0,
+      "operations": 541,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 1,
+        "recorded_outcome_agrees": 540
+      },
+      "robot_observations": 15182,
+      "shift": "2026_07_29_morning",
+      "terminal_boundary_checks": 540,
+      "unknown_terminal_operation_ids": [
+        "5cb16259-896d-4bac-93b0-ea40080f5ef8"
+      ],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2103,
+      "dispatch_source_rows_checked": 2103,
+      "event_boundary_checks": 2097,
+      "notices": 0,
+      "operations": 520,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 1,
+        "recorded_outcome_agrees": 519
+      },
+      "robot_observations": 14711,
+      "shift": "2026_07_30_morning",
+      "terminal_boundary_checks": 519,
+      "unknown_terminal_operation_ids": [
+        "58eb0306-e0ba-433e-82ae-7a67d0981979"
+      ],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2137,
+      "dispatch_source_rows_checked": 2137,
+      "event_boundary_checks": 2136,
+      "notices": 0,
+      "operations": 533,
+      "reconciliation": {
+        "recorded_outcome_agrees": 533
+      },
+      "robot_observations": 15694,
+      "shift": "2026_07_31_evening",
+      "terminal_boundary_checks": 533,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    },
+    {
+      "dispatch_events": 2149,
+      "dispatch_source_rows_checked": 2149,
+      "event_boundary_checks": 2145,
+      "notices": 0,
+      "operations": 533,
+      "reconciliation": {
+        "recorded_outcome_agrees": 533
+      },
+      "robot_observations": 15635,
+      "shift": "2026_07_31_morning",
+      "terminal_boundary_checks": 533,
+      "unknown_terminal_operation_ids": [],
+      "variant": "cleaned"
+    }
+  ],
+  "totals_by_variant": {
+    "cleaned": {
+      "dispatch_events": 19352,
+      "operations": 4815,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 2,
+        "recorded_outcome_agrees": 4813
+      },
+      "shifts": 9,
+      "terminal_coverage_fraction": 0.9995846313603323,
+      "terminal_observed": 4813
+    },
+    "raw": {
+      "dispatch_events": 19352,
+      "operations": 4815,
+      "reconciliation": {
+        "end_of_recording_terminal_evidence_absent": 2,
+        "recorded_outcome_agrees": 4813
+      },
+      "shifts": 9,
+      "terminal_coverage_fraction": 0.9995846313603323,
+      "terminal_observed": 4813
+    }
+  },
+  "version": "1.1.0"
+}
